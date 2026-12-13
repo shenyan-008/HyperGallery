@@ -1,0 +1,111 @@
+# PURPOSE: Map Gallery product changes to focused checks and define the consolidated static gate.
+# WHEN: The event-driven product runner selects validation for a committed behavior batch.
+# MAINTAIN: Keep argv deterministic, secret-free, non-retrying, and narrower than the full gate.
+# DO NOT: Add network, image build, production data, media inspection, or destructive commands.
+schema_version = 1
+stage = "product-validation"
+always = ["diff-check"]
+full = ["full-pytest", "python-compile", "shell-syntax", "compose-app", "compose-nas", "compose-worker", "compose-p100", "p100-build-contract", "diff-check"]
+
+[commands.diff-check]
+argv = ["git", "diff", "--check"]
+timeout_seconds = 60
+
+[commands.security-focused]
+argv = ["{python}", "-m", "pytest", "tests/test_container_secret_entrypoint.py", "tests/test_galleryctl_controller_tls.py", "tests/test_galleryctl_tls_worker.py", "-q"]
+timeout_seconds = 180
+
+[commands.python-compile]
+argv = ["{python}", "-m", "compileall", "-q", "galleryctl", "routes", "services", "scripts", "cli.py", "worker_app.py", "gpu_worker_runtime.py"]
+timeout_seconds = 300
+
+[commands.shell-syntax]
+argv = ["{python}", "scripts/check_shell_syntax.py", "scripts/build_faiss_p100_sm60.sh", "scripts/build_faiss_sm60.sh", "scripts/build_product_images_p100.sh", "scripts/deploy_gpu_worker_ubuntu.sh", "scripts/fetch_verified_with_resume.sh", "scripts/install_gpu_worker_runtime_ubuntu.sh", "scripts/provision_worker_token.sh", "scripts/run_face_worker_api.sh", "scripts/run_p100_dual_workers.sh", "scripts/run_p100_profile_worker.sh"]
+timeout_seconds = 120
+
+[commands.compose-app]
+argv = ["docker", "compose", "-f", "compose.yaml", "config", "--quiet"]
+timeout_seconds = 60
+
+[commands.compose-app.env]
+GALLERY_APP_IMAGE_ID = "registry.invalid/gallery/app@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+
+[commands.compose-nas]
+argv = ["docker", "compose", "-f", "Gallery-App/docker-compose.yml", "config", "--quiet"]
+timeout_seconds = 60
+
+[commands.compose-nas.env]
+GALLERY_APP_IMAGE = "gallery-app:validation"
+
+[commands.compose-worker]
+argv = ["docker", "compose", "-f", "compose.worker.yaml", "config", "--quiet"]
+timeout_seconds = 60
+
+[commands.compose-worker.env]
+GALLERY_GPU_WORKER_IMAGE_ID = "registry.invalid/gallery/worker@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+GALLERY_WORKER_RELEASE = "validation"
+GALLERY_WORKER_MODEL_VERSION = "validation"
+GALLERY_WORKER_CERT_FILE = "secrets/worker.crt"
+GALLERY_WORKER_KEY_FILE = "secrets/worker.key"
+GALLERY_WORKER_CONTROLLER_CA_FILE = "secrets/controller-ca.crt"
+
+[commands.compose-p100]
+argv = ["docker", "compose", "-f", "compose.p100-dual.yaml", "--profile", "cluster", "config", "--quiet"]
+timeout_seconds = 60
+
+[commands.compose-p100.env]
+GALLERY_GPU_WORKER_IMAGE_ID = "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+GALLERY_WORKER_TOKEN_FILE = "secrets/worker.token"
+GALLERY_MODEL_DIR = "./models"
+
+[commands.p100-build-contract]
+argv = ["{python}", "-m", "pytest", "tests/test_p100_product_build.py", "-q"]
+timeout_seconds = 120
+
+[commands.product-runner-tests]
+argv = ["{python}", "-m", "pytest", "tests/test_product_execution.py", "-q"]
+timeout_seconds = 120
+
+[commands.worker-fleet-tests]
+argv = ["{python}", "-m", "pytest", "tests/test_worker_fleet_spec_fixes.py", "tests/test_gpu_remote_inference.py", "tests/test_face_remote_inference.py", "tests/test_read_once_fanout.py", "tests/test_universal_worker_product.py", "tests/test_run_with_worker_token.py", "-q"]
+timeout_seconds = 900
+
+[commands.delivery-tests]
+argv = ["{python}", "-m", "pytest", "tests/test_galleryctl_install.py", "tests/test_galleryctl_controller_tls.py", "tests/test_galleryctl_tls_worker.py", "tests/test_compute_pairing_download.py", "tests/test_compute_pairing_and_models.py", "tests/test_compute_registry_tls.py", "tests/test_compute_registry_recovery.py", "tests/test_compute_security_gaps.py", "tests/test_compute_nodes_ui.py", "tests/test_model_pack_release.py", "tests/test_model_manifest_policy.py", "tests/test_offline_release_bundle.py", "-q"]
+timeout_seconds = 1200
+
+[commands.app-delivery-tests]
+argv = ["{python}", "-m", "pytest", "tests/test_profile_snapshot.py", "tests/test_nas_existing_data_bootstrap.py", "tests/test_galleryctl_profile.py", "tests/test_nas_compose_contract.py", "tests/test_package_gallery_app_nas.py", "tests/test_one_click_deployment.py", "tests/test_container_secret_entrypoint.py", "tests/test_app_tls_health_contract.py", "tests/test_app_cross_host_search.py", "tests/test_gallery_app_oracle.py", "tests/test_gallery_app_browser_contract.py", "-q"]
+timeout_seconds = 180
+
+[commands.full-pytest]
+argv = ["{python}", "-m", "pytest", "-q"]
+timeout_seconds = 3600
+
+[[impact_rules]]
+patterns = ["compose*.yaml", "docker/**", "galleryctl/**", "routes/compute.py", "services/**", "scripts/container_secret_entrypoint.py", "tests/test_container_secret_entrypoint.py", "tests/test_galleryctl_controller_tls.py", "tests/test_galleryctl_tls_worker.py"]
+checks = ["security-focused", "python-compile", "compose-app", "compose-worker"]
+
+[[impact_rules]]
+patterns = ["scripts/build_product_images_p100.sh", "tests/test_p100_product_build.py"]
+checks = ["p100-build-contract"]
+
+[[impact_rules]]
+patterns = ["scripts/product_execution.py", "requirements/product-validation.toml", "tests/test_product_execution.py"]
+checks = ["product-runner-tests"]
+
+[[impact_rules]]
+patterns = ["services/worker_fleet_scheduler.py", "services/gpu_remote_inference.py", "services/face_remote_inference.py", "services/converge_run.py", "scripts/run_with_worker_token.py", "scripts/manage_p100_dual_containers.py", "compose.p100-dual.yaml", "tests/test_worker_fleet_spec_fixes.py", "tests/test_gpu_remote_inference.py", "tests/test_face_remote_inference.py", "tests/test_read_once_fanout.py", "tests/test_universal_worker_product.py", "tests/test_run_with_worker_token.py"]
+checks = ["worker-fleet-tests", "compose-p100"]
+
+[[impact_rules]]
+patterns = ["galleryctl/**", "routes/compute.py", "services/compute_pairing.py", "services/worker_registry.py", "services/model_manifest.py", "services/model_pack.py", "services/offline_release.py", "scripts/build_galleryctl.py", "scripts/package_offline_release.py", "scripts/verify_model_pack.py", "static/js/compute_nodes.js", "static/css/compute_nodes.css", "templates/index.html", "tests/test_galleryctl_*.py", "tests/test_compute_*.py", "tests/test_model_*.py", "tests/test_offline_release_bundle.py"]
+checks = ["delivery-tests"]
+
+[[impact_rules]]
+patterns = ["compose.yaml", "compose.local-gpu.yaml", "Gallery-App/**", "deploy/nas/**", "docker/app.Dockerfile", "requirements/app.txt", "services/image_search.py", "scripts/app_healthcheck.py", "scripts/gallery_app_oracle.py", "scripts/playwright_gallery_app_numeric.js", "scripts/package_gallery_app_nas.py", "tests/test_package_gallery_app_nas.py", "tests/test_nas_compose_contract.py", "tests/test_one_click_deployment.py", "tests/test_container_secret_entrypoint.py", "tests/test_app_tls_health_contract.py", "tests/test_app_cross_host_search.py", "tests/test_gallery_app_oracle.py", "tests/test_gallery_app_browser_contract.py"]
+checks = ["app-delivery-tests", "compose-app", "compose-nas"]
+
+[[impact_rules]]
+patterns = ["*.py", "**/*.py"]
+checks = ["python-compile"]

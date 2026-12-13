@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "wd": [
+      {"key": "general", "name_en": "General", "name_zh": "通用"},
+      {"key": "character", "name_en": "Character", "name_zh": "角色"},
+      {"key": "rating", "name_en": "Rating", "name_zh": "分级"}
+    ],
+    "ram": [
+      {"key": "people", "name_en": "People", "name_zh": "人物"},
+      {"key": "animal", "name_en": "Animal", "name_zh": "动物"},
+      {"key": "plant", "name_en": "Plant", "name_zh": "植物"},
+      {"key": "food", "name_en": "Food", "name_zh": "食物"},
+      {"key": "clothing", "name_en": "Clothing", "name_zh": "服饰"},
+      {"key": "accessory", "name_en": "Accessory", "name_zh": "配饰"},
+      {"key": "vehicle", "name_en": "Vehicle", "name_zh": "交通工具"},
+      {"key": "building_place", "name_en": "Building / Place", "name_zh": "建筑与地点"},
+      {"key": "indoor_object", "name_en": "Indoor Object", "name_zh": "室内物品"},
+      {"key": "outdoor_object", "name_en": "Outdoor Object", "name_zh": "室外物品"},
+      {"key": "activity", "name_en": "Activity", "name_zh": "活动"},
+      {"key": "nature", "name_en": "Nature", "name_zh": "自然"},
+      {"key": "attribute", "name_en": "Attribute", "name_zh": "属性"},
+      {"key": "text_symbol", "name_en": "Text / Symbol", "name_zh": "文字与符号"},
+      {"key": "general", "name_en": "General", "name_zh": "通用"}
+    ],
+    "scene": [
+      {"key": "indoor_home", "name_en": "Indoor Home", "name_zh": "室内住宅"},
+      {"key": "indoor_public", "name_en": "Indoor Public", "name_zh": "室内公共场所"},
+      {"key": "commercial", "name_en": "Commercial", "name_zh": "商业场所"},
+      {"key": "education_culture", "name_en": "Education / Culture", "name_zh": "教育与文化"},
+      {"key": "transport", "name_en": "Transport", "name_zh": "交通"},
+      {"key": "industrial", "name_en": "Industrial", "name_zh": "工业"},
+      {"key": "sports_entertainment", "name_en": "Sports / Entertainment", "name_zh": "体育与娱乐"},
+      {"key": "urban", "name_en": "Urban", "name_zh": "城市"},
+      {"key": "rural", "name_en": "Rural", "name_zh": "乡村"},
+      {"key": "natural", "name_en": "Natural", "name_zh": "自然环境"},
+      {"key": "water_coast", "name_en": "Water / Coast", "name_zh": "水域与海岸"},
+      {"key": "religious_historic", "name_en": "Religious / Historic", "name_zh": "宗教与历史"},
+      {"key": "military_security", "name_en": "Military / Security", "name_zh": "军事与安防"}
+    ]
+  }
+}

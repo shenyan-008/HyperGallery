@@ -1,0 +1,68 @@
+# PURPOSE: Add the universal NVIDIA Worker to the local Gallery deployment.
+# WHEN: deploy_local.ps1 proves Docker can access at least one NVIDIA GPU.
+# MAINTAIN: Add one immutable, single-GPU Worker exposed as logical GPU 0.
+# DO NOT: Build images, expose all GPUs, or add CPU fallback for broken GPU runtimes.
+services:
+  app:
+    environment:
+      AISMART_FACE_PROCESS_TRANSPORT: worker-api
+      AISMART_FACE_PROCESS_WORKER_URL: http://worker:8787
+      AISMART_FACE_PROCESS_WORKER_TOKEN_FILE: /run/secrets/worker_token
+      AISMART_GPU_PROCESS_TRANSPORT: worker-api
+      AISMART_GPU_PROCESS_WORKER_URL: http://worker:8787
+      AISMART_GPU_PROCESS_WORKER_TOKEN_FILE: /run/secrets/worker_token
+      AISMART_WORKER_ALLOW_INSECURE_LAN: "1"
+      GALLERY_SECRET_ENV_NAMES: AISMART_FACE_PROCESS_WORKER_TOKEN_FILE,AISMART_GPU_PROCESS_WORKER_TOKEN_FILE
+    secrets:
+      - source: worker_token
+        target: worker_token
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+    depends_on:
+      worker:
+        condition: service_healthy
+  worker:
+    image: ${GALLERY_GPU_WORKER_IMAGE_ID:?set immutable GALLERY_GPU_WORKER_IMAGE_ID}
+    environment:
+      CUDA_VISIBLE_DEVICES: "0"
+      AISMART_WORKER_ROLE: gpu-only
+      AISMART_WORKER_TOKEN_FILE: /run/secrets/worker_token
+      AISMART_WORKER_ID: ${GALLERY_WORKER_ID:-worker-1}
+      AISMART_WORKER_DATA_DIR: /data/jobs
+      AISMART_WORKER_MAX_CONCURRENT: "1"
+      AISMART_WORKER_FACE_GPU_IDS: "0"
+      AISMART_FACE_MAX_CONCURRENT: "1"
+      AISMART_MEDIA_MAX_CONCURRENT: "1"
+      AISMART_FACE_MODEL_ROOT: /data/models
+      AISMART_GPU_MODEL_ROOT: /data/models
+    volumes:
+      - worker_jobs:/data/jobs
+      - ${GALLERY_MODEL_DIR:-./models}:/data/models:ro
+    secrets:
+      - source: worker_token
+        target: worker_token
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+    ports:
+      - "127.0.0.1:8787:8787"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8787/ready', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 30s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["${GALLERY_WORKER_GPU_ID:-0}"]
+              capabilities: [gpu]
+secrets:
+  worker_token:
+    file: ${GALLERY_WORKER_TOKEN_FILE:-./secrets/worker_token.txt}

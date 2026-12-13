@@ -1,0 +1,967 @@
+/* === 图库布局样式 === */
+
+/* 宫格布局（正方形） */
+.layout-square {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: var(--spacing-md);
+    padding: var(--spacing-sm) 0;
+}
+
+/* 瀑布流布局 — CSS columns 实现 */
+.layout-waterfall {
+    display: block;
+    column-count: auto;
+    column-width: 200px;
+    column-gap: var(--spacing-md);
+    padding: var(--spacing-sm) 0;
+}
+
+/* Justified 时间流布局 */
+.layout-justified {
+    display: block;
+    padding: 0;
+}
+
+.justified-date-header {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    padding: 20px 2px 8px;
+    letter-spacing: 0.3px;
+    border-left: 3px solid var(--accent);
+    padding-left: 10px;
+    margin-left: 0;
+}
+
+.layout-justified > .justified-date-header:first-child {
+    padding-top: 8px;
+}
+
+.justified-group {
+    margin-bottom: 2px;
+}
+
+/* Justified 模式下隐藏文件名，色块作为底部覆盖层保留 */
+.justified-group .thumb-name {
+    display: none !important;
+}
+
+.justified-group .thumb-colors {
+    display: flex !important;
+    position: static;
+    width: 100%;
+    min-width: 18px;
+    height: 22px;
+    gap: 3px;
+    padding: 4px 4px;
+    box-sizing: border-box;
+    border-radius: 0;
+    background: var(--bg-card);
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    container-type: inline-size;
+}
+
+.justified-group .thumb-item:has(.thumb-colors) > img {
+    height: calc(100% - 22px) !important;
+}
+
+/* 方案 B 进阶：全站统一 10px 大圆点，按容器宽度分级保留 10/8/6/4/3/2/1 个（最少 1 个完整点），悬停弹出完整 10 色浮条 */
+.justified-group .thumb-color-dot {
+    width: 10px;
+    height: 10px;
+    flex: 0 0 10px;
+}
+
+@container (max-width: 136px) {
+    .thumb-color-dot:nth-child(n+9) { display: none; }
+}
+@container (max-width: 110px) {
+    .thumb-color-dot:nth-child(n+7) { display: none; }
+}
+@container (max-width: 84px) {
+    .thumb-color-dot:nth-child(n+5) { display: none; }
+}
+@container (max-width: 58px) {
+    .thumb-color-dot:nth-child(n+4) { display: none; }
+}
+@container (max-width: 45px) {
+    .thumb-color-dot:nth-child(n+3) { display: none; }
+}
+@container (max-width: 32px) {
+    .thumb-color-dot:nth-child(n+2) { display: none; }
+}
+
+/* Justified 模式下卡片最小宽度兜底：极窄图也保证完整放得下至少 1 个 10px 色点 */
+.justified-group .thumb-item {
+    min-width: 24px;
+    border-radius: 2px;
+    background: transparent;
+}
+
+.justified-group .thumb-item:hover {
+    transform: none;
+    box-shadow:
+        0 8px 24px color-mix(in srgb, var(--card-glow, var(--accent)) 46%, transparent),
+        0 0 0 1.5px color-mix(in srgb, var(--card-glow, var(--accent)) 72%, transparent);
+    z-index: 4;
+}
+
+.justified-group .thumb-item:hover img {
+    filter: brightness(1.15);
+    transition: filter 0.2s ease;
+}
+
+/* Justified 模式下破损图片隐藏 alt 文本 */
+.justified-group .thumb-item img {
+    font-size: 0;
+    color: transparent;
+}
+
+/* Justified 模式下占位符填满卡片 */
+.justified-group .thumb-placeholder {
+    height: 100% !important;
+    border-radius: 2px;
+}
+
+/* 缩略图空缺占位：库刚扫描、缩略图未生成/生成失败时的明确状态（加载成功后由 JS 移除） */
+.thumb-missing {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    background: var(--bg-hover);
+    color: var(--text-secondary);
+    font-size: 12px;
+    text-align: center;
+    padding: 6px;
+    pointer-events: none;
+}
+
+.thumb-missing-label {
+    opacity: 0.85;
+}
+
+.thumb-missing-ext {
+    font-size: 10px;
+    opacity: 0.5;
+    text-transform: uppercase;
+}
+
+/* === 缩略图卡片 === */
+.thumb-item {
+    background: var(--bg-card);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    position: relative;
+}
+
+.thumb-item:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 10px 28px color-mix(in srgb, var(--card-glow, var(--accent)) 46%, transparent),
+        0 0 0 1.5px color-mix(in srgb, var(--card-glow, var(--accent)) 70%, transparent);
+    z-index: 4;
+}
+
+/* 选中状态 */
+.thumb-item.selected {
+    outline: 3px solid var(--accent);
+    outline-offset: -3px;
+}
+
+/* === 选择圆圈（Synology Photos 风格） === */
+.thumb-select-circle {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 5;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.15s ease, background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    line-height: 1;
+    color: transparent;
+}
+
+.thumb-select-circle:hover {
+    transform: scale(1.15);
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* 悬浮缩略图时 → 显示圆圈 */
+.thumb-item:hover .thumb-select-circle {
+    opacity: 1;
+}
+
+/* 选择模式下 → 始终显示圆圈 */
+.selection-mode .thumb-select-circle {
+    opacity: 1;
+}
+
+/* 选中状态 → 蓝色圆圈 + 白色对勾 */
+.thumb-item.selected .thumb-select-circle {
+    opacity: 1;
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.thumb-item.selected .thumb-select-circle::after {
+    content: '✓';
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* 收藏角标在选择模式下让位给圆圈 */
+.selection-mode .thumb-fav-badge {
+    left: 32px;
+}
+
+/* === 选择工具栏（底部浮动） === */
+.selection-toolbar {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--glass-bg-elevated, rgba(22, 22, 32, 0.68));
+    background-image: var(--liquid-glass-sheen);
+    backdrop-filter: var(--liquid-glass-filter);
+    -webkit-backdrop-filter: var(--liquid-glass-filter);
+    border: 1px solid var(--glass-border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    z-index: 960;
+    box-shadow: var(--liquid-glass-shadow);
+    animation: sel-slide-up 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    white-space: nowrap;
+}
+
+@keyframes sel-slide-up {
+    from { transform: translateX(-50%) translateY(24px); opacity: 0; }
+    to   { transform: translateX(-50%) translateY(0); opacity: 1; }
+}
+
+.selection-toolbar .sel-count {
+    color: var(--glass-text);
+    text-shadow: var(--glass-text-shadow);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 0 8px;
+    min-width: 90px;
+    text-align: center;
+}
+
+.selection-toolbar .sel-btn {
+    background: var(--glass-chip-bg);
+    border: none;
+    color: var(--glass-text);
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s, color 0.15s, transform 0.1s;
+    position: relative;
+}
+
+.selection-toolbar .sel-btn.sel-describe {
+    width: auto;
+    padding: 0 10px;
+    gap: 6px;
+}
+
+.selection-toolbar .sel-btn:disabled {
+    cursor: wait;
+    opacity: 0.55;
+    transform: none;
+}
+
+.selection-toolbar .sel-label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.selection-toolbar .sel-btn:hover {
+    background: var(--glass-bg-control-hover);
+    color: var(--glass-text);
+    transform: scale(1.08);
+}
+
+.selection-toolbar .sel-btn:active {
+    transform: scale(0.95);
+}
+
+.selection-toolbar .sel-btn.sel-close {
+    color: var(--glass-text-muted);
+    font-size: 18px;
+}
+
+.selection-toolbar .sel-btn.sel-close:hover {
+    color: var(--danger);
+    background: color-mix(in srgb, var(--danger) 15%, transparent);
+}
+
+.selection-toolbar .sel-btn.sel-danger:hover {
+    color: var(--danger);
+    background: color-mix(in srgb, var(--danger) 15%, transparent);
+}
+
+.selection-toolbar .sel-divider {
+    width: 1px;
+    height: 24px;
+    background: var(--glass-border-subtle);
+    margin: 0 2px;
+}
+
+/* 工具提示 */
+.selection-toolbar .sel-btn[title]::before {
+    content: attr(title);
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%) scale(0.8);
+    background: rgba(0, 0, 0, 0.85);
+    color: #fff;
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s, transform 0.15s;
+}
+
+.selection-toolbar .sel-btn:hover[title]::before {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+}
+
+/* 宫格模式下的图片 */
+.layout-square .thumb-item img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+/* 宫格隐藏文件名（纯视觉浏览） */
+.layout-square .thumb-name {
+    display: none;
+}
+
+/* 瀑布流模式下的图片 */
+.layout-waterfall .thumb-item {
+    break-inside: avoid;
+    margin-bottom: var(--spacing-md);
+}
+
+.layout-waterfall .thumb-item img {
+    width: 100%;
+    display: block;
+}
+
+/* 文件名标签 */
+.thumb-item .thumb-name {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 色调色块（小圆点） */
+.thumb-colors {
+    display: flex;
+    gap: 2px;
+    padding: 2px 4px 4px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.thumb-color-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.15s, box-shadow 0.15s;
+    flex-shrink: 0;
+}
+
+.thumb-color-dot:hover {
+    transform: scale(1.6);
+    z-index: 2;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* ============================================================
+   7 大设计流派专属缩略图色调条形态（全部支持窄图自适应零截断）
+   ============================================================ */
+
+/* 1. 液态玻璃：轻透毛玻璃底槽 + 珠光圆点 */
+:root[data-theme="liquid-glass"] .justified-group .thumb-colors {
+    background: color-mix(in srgb, var(--glass-bg) 74%, transparent);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+:root[data-theme="liquid-glass"] .thumb-color-dot {
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.32);
+}
+
+/* 2. 瑞士极简 · 扁平：零圆角无缝印刷色谱条（Pantone 色带） */
+:root[data-theme="swiss-flat"] .justified-group .thumb-colors {
+    background: transparent;
+    padding: 4px 0 0;
+    gap: 0;
+}
+:root[data-theme="swiss-flat"] .justified-group .thumb-color-dot,
+:root[data-theme="swiss-flat"] .thumb-color-dot {
+    flex: 1 1 0;
+    min-width: 2px;
+    max-width: none;
+    aspect-ratio: auto;
+    height: 5px;
+    max-height: 5px;
+    border-radius: 0;
+    border: none;
+}
+:root[data-theme="swiss-flat"] .thumb-color-dot:hover {
+    transform: scaleY(1.8);
+    box-shadow: none;
+}
+
+/* 3. 新拟物 · 实体：浅内凹软槽 + 微凸实体指示珠 */
+:root[data-theme="skeuo-modern"] .justified-group .thumb-colors {
+    background: var(--bg-secondary);
+    box-shadow: var(--skeuo-well-shadow);
+    border-radius: 0 0 8px 8px;
+    padding: 3px 6px;
+}
+:root[data-theme="skeuo-modern"] .thumb-color-dot {
+    border: none;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.26), -1px -1px 2px rgba(255, 255, 255, 0.45);
+}
+
+/* 4. 经典复古 · 98：下凹 3D 斜角槽 + Windows 画图板方正色块 */
+:root[data-theme="retro-98"] .justified-group .thumb-colors {
+    background: var(--bg-input);
+    box-shadow: var(--retro-sunken);
+    padding: 3px 3px;
+    gap: 2px;
+}
+:root[data-theme="retro-98"] .justified-group .thumb-color-dot,
+:root[data-theme="retro-98"] .thumb-color-dot {
+    border-radius: 0;
+    border: 1px solid rgba(0, 0, 0, 0.38);
+}
+
+/* 5. 器材暗房 · 金属：校色仪矩形色标刻度条 */
+:root[data-theme="darkroom-pro"] .justified-group .thumb-colors {
+    background: color-mix(in srgb, var(--bg-primary) 92%, #000);
+    border-top: 1px solid var(--glass-border-subtle);
+    padding: 4px 4px;
+    gap: 2px;
+}
+:root[data-theme="darkroom-pro"] .justified-group .thumb-color-dot,
+:root[data-theme="darkroom-pro"] .thumb-color-dot {
+    flex: 1 1 0;
+    min-width: 2px;
+    max-width: 14px;
+    aspect-ratio: auto;
+    height: 6px;
+    max-height: 6px;
+    border-radius: 1px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+:root[data-theme="darkroom-pro"] .thumb-color-dot:hover {
+    transform: scaleY(1.6);
+}
+
+/* 6. 艺术纸质相册：去黑底条，直接印在拍立得暖白底边上的颜料色样点 */
+:root[data-theme="paper-album"] .justified-group .thumb-colors {
+    background: transparent !important;
+    padding: 3px 2px 0;
+    gap: 3px;
+}
+:root[data-theme="paper-album"] .thumb-color-dot {
+    border: 1px solid rgba(42, 33, 27, 0.18);
+}
+
+/* 7. 赛博 HUD 终端：2077 分段 LED 能量条色块 */
+:root[data-theme="cyber-hud"] .justified-group .thumb-colors {
+    background: color-mix(in srgb, var(--bg-primary) 94%, transparent);
+    border-top: 1px solid var(--hud-line);
+    padding: 4px 4px;
+    gap: 2px;
+}
+:root[data-theme="cyber-hud"] .justified-group .thumb-color-dot,
+:root[data-theme="cyber-hud"] .thumb-color-dot {
+    flex: 1 1 0;
+    min-width: 2px;
+    max-width: 14px;
+    aspect-ratio: auto;
+    height: 5px;
+    max-height: 5px;
+    border-radius: 0;
+    border: none;
+}
+:root[data-theme="cyber-hud"] .thumb-color-dot:hover {
+    transform: scaleY(1.8);
+    box-shadow: 0 0 8px currentColor;
+}
+
+/* 鼠标悬停色点条时弹出的完整 10 色悬浮胶囊（挂于 body 顶层，视口边缘防裁切） */
+.thumb-color-popover {
+    position: fixed;
+    z-index: 2600;
+    display: none;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background-color: var(--glass-bg-elevated, var(--bg-card));
+    background-image: var(--liquid-glass-sheen-soft);
+    backdrop-filter: var(--liquid-glass-filter-sm, blur(14px));
+    -webkit-backdrop-filter: var(--liquid-glass-filter-sm, blur(14px));
+    border: 1px solid var(--glass-border, var(--border-color));
+    box-shadow: var(--liquid-glass-shadow-sm, 0 8px 24px rgba(0, 0, 0, 0.35));
+    pointer-events: auto;
+}
+
+.thumb-color-popover.show {
+    display: inline-flex;
+}
+
+.thumb-color-popover .thumb-color-dot {
+    display: inline-block !important;
+    width: 14px !important;
+    height: 14px !important;
+    flex: 0 0 14px !important;
+    max-width: 14px !important;
+    max-height: 14px !important;
+    border-radius: 50% !important;
+    border: 1px solid rgba(255, 255, 255, 0.28) !important;
+    cursor: pointer;
+    transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.thumb-color-popover .thumb-color-dot:hover {
+    transform: scale(1.38) !important;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.55) !important;
+}
+
+:root[data-theme="retro-98"] .thumb-color-popover,
+:root[data-theme="swiss-flat"] .thumb-color-popover,
+:root[data-theme="cyber-hud"] .thumb-color-popover {
+    border-radius: 2px;
+}
+
+:root[data-theme="retro-98"] .thumb-color-popover .thumb-color-dot,
+:root[data-theme="cyber-hud"] .thumb-color-popover .thumb-color-dot {
+    border-radius: 0 !important;
+}
+
+/* 复制色值悬浮提示（带实时色块预览） */
+.color-copy-toast {
+    position: fixed;
+    top: 72px;
+    left: 50%;
+    transform: translate(-50%, -10px);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: var(--glass-bg-elevated, rgba(16, 21, 34, 0.9));
+    color: var(--glass-text, #f8fafc);
+    border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.18));
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
+    backdrop-filter: blur(16px) saturate(160%);
+    -webkit-backdrop-filter: blur(16px) saturate(160%);
+    font-size: 13px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+    z-index: 2600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.color-copy-toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.color-copy-swatch {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 1.5px solid rgba(255, 255, 255, 0.65);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+
+/* 文件类型角标 */
+.thumb-item .thumb-type-badge {
+    position: absolute;
+    top: var(--spacing-xs);
+    right: var(--spacing-xs);
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    text-transform: uppercase;
+}
+
+/* 收藏角标 */
+.thumb-item .thumb-fav-badge {
+    position: absolute;
+    top: var(--spacing-xs);
+    left: var(--spacing-xs);
+    color: var(--favorite-color);
+    font-size: 16px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    display: none;
+}
+
+.thumb-item.is-favorite .thumb-fav-badge {
+    display: block;
+}
+
+/* 标签小标记 */
+.thumb-item .thumb-tags {
+    position: absolute;
+    bottom: 28px;
+    left: var(--spacing-xs);
+    display: flex;
+    gap: 2px;
+    flex-wrap: wrap;
+    max-width: 90%;
+}
+
+.thumb-item .thumb-tags .tag-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+/* 图片加载占位 */
+.thumb-item .thumb-placeholder {
+    width: 100%;
+    height: 200px;
+    background: var(--bg-hover);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: var(--font-size-sm);
+}
+
+/* 骨架屏 */
+.skeleton-item {
+    background: var(--bg-card);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.skeleton-item .skeleton-img {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(
+        90deg,
+        var(--bg-hover) 25%,
+        var(--bg-active) 50%,
+        var(--bg-hover) 75%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s infinite;
+}
+
+.skeleton-item .skeleton-text {
+    height: 14px;
+    margin: var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    background: var(--bg-hover);
+    width: 70%;
+}
+
+@keyframes skeleton-loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* === 虚拟滚动模式 === */
+
+/* 虚拟滚动容器内的卡片使用绝对定位 */
+#gallery-grid .thumb-item[style*="position: absolute"] {
+    will-change: transform;
+    contain: layout style paint;
+}
+
+#gallery-grid .thumb-item[style*="position: absolute"]:hover {
+    contain: layout style;
+    z-index: 4;
+}
+
+/* 虚拟滚动模式下的图片尺寸 */
+#gallery-grid[data-layout="grid"] .thumb-item[style*="position: absolute"] img {
+    width: 100%;
+    height: 200px;
+    display: block;
+    object-fit: cover;
+}
+
+#gallery-grid[data-layout="square"] .thumb-item[style*="position: absolute"] img {
+    width: 100%;
+    aspect-ratio: 1;
+    display: block;
+    object-fit: cover;
+}
+
+#gallery-grid[data-layout="waterfall"] .thumb-item[style*="position: absolute"] img {
+    width: 100%;
+    display: block;
+}
+
+/* === 定位高亮动画 === */
+.thumb-item.locate-highlight {
+    outline: 3px solid #ffd700;
+    outline-offset: -3px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 0 0 40px rgba(255, 215, 0, 0.3);
+    animation: locate-pulse 1.2s ease-in-out 3;
+    z-index: 10;
+}
+
+@keyframes locate-pulse {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 0 0 40px rgba(255, 215, 0, 0.3);
+        outline-color: #ffd700;
+    }
+    50% {
+        box-shadow: 0 0 8px rgba(255, 215, 0, 0.2), 0 0 16px rgba(255, 215, 0, 0.1);
+        outline-color: #ffaa00;
+    }
+}
+
+/* === 伪装文件警告（不覆盖选中/定位高亮）=== */
+.thumb-item.is-disguised:not(.selected):not(.locate-highlight) {
+    outline: 2px solid #ef4444;
+    outline-offset: -2px;
+    box-shadow: 0 0 8px rgba(239, 68, 68, 0.3);
+}
+
+.thumb-item .thumb-disguised-badge {
+    position: absolute;
+    bottom: 32px;
+    right: var(--spacing-xs);
+    background: rgba(239, 68, 68, 0.9);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    z-index: 2;
+    animation: disguised-blink 2s ease-in-out 3;
+}
+
+@keyframes disguised-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* === 0 字节空文件提示（中性灰虚线框，不覆盖选中/定位高亮）=== */
+.thumb-item.is-file-empty:not(.selected):not(.locate-highlight) {
+    outline: 1.5px dashed rgba(148, 163, 184, 0.68);
+    outline-offset: -1.5px;
+}
+
+.thumb-item .thumb-empty-badge {
+    position: absolute;
+    bottom: 32px;
+    right: var(--spacing-xs);
+    background: rgba(15, 23, 42, 0.82);
+    color: #fca5a5;
+    border: 1px solid rgba(248, 113, 113, 0.45);
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.2;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    z-index: 2;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+/* === 良性后缀不一致提示（浅红虚线框 + 红叉错误后缀 → 绿色真实格式）=== */
+.thumb-item.is-ext-mismatch:not(.selected):not(.locate-highlight) {
+    outline: 1.5px dashed rgba(248, 113, 113, 0.72);
+    outline-offset: -1.5px;
+}
+
+.thumb-item .thumb-mismatch-badge {
+    position: absolute;
+    bottom: 32px;
+    right: var(--spacing-xs);
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    background: rgba(12, 16, 26, 0.82);
+    color: rgba(255, 255, 255, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    z-index: 2;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+}
+
+.thumb-item .thumb-mismatch-badge .mismatch-wrong {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    color: #f87171;
+}
+
+.thumb-item .thumb-mismatch-badge .mismatch-cross {
+    font-size: 9px;
+    line-height: 1;
+}
+
+.thumb-item .thumb-mismatch-badge .mismatch-wrong-ext {
+    text-decoration: line-through;
+    text-decoration-thickness: 1.5px;
+    text-decoration-color: rgba(248, 113, 113, 0.9);
+}
+
+.thumb-item .thumb-mismatch-badge .mismatch-arrow {
+    color: rgba(255, 255, 255, 0.52);
+    font-weight: 500;
+}
+
+.thumb-item .thumb-mismatch-badge .mismatch-real {
+    color: #4ade80;
+}
+
+/* === 以图搜图相似度角标 === */
+.thumb-item .thumb-sim-badge {
+    position: absolute;
+    bottom: 4px;
+    left: 4px;
+    background: rgba(16, 185, 129, 0.88);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    z-index: 3;
+    letter-spacing: 0.3px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* === 以图搜视频卡片 === */
+.thumb-item.video-search-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.thumb-item.video-search-card img,
+.thumb-item.video-search-card .thumb-placeholder {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+}
+
+.thumb-video-search-summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 6px 10px 0;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.thumb-video-search-score {
+    color: var(--text-accent);
+    font-weight: 600;
+}
+
+.thumb-video-search-best {
+    color: var(--text-muted);
+}
+
+.thumb-video-search-segments {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px 10px 10px;
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+.thumb-video-search-segment {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background: var(--bg-hover);
+    color: var(--text-primary);
+    padding: 8px 10px;
+    cursor: pointer;
+    text-align: left;
+    transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.thumb-video-search-segment:hover {
+    background: var(--bg-active);
+    border-color: var(--accent);
+}
+
+.thumb-video-search-segment .segment-time {
+    flex: 1;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.thumb-video-search-segment .segment-score {
+    color: var(--text-accent);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}

@@ -1,0 +1,159 @@
+# PURPOSE: Run two isolated P100 inference Workers and one mutually exclusive cluster Worker.
+# WHEN: Deploy one exact universal Worker image on an authorized dual-P100 host.
+# MAINTAIN: Pin one process per inference GPU, use one read-only model root, and isolate jobs.
+# DO NOT: Build images, expose credentials, mount Gallery data, or remove persistent state.
+services:
+  worker-gpu0:
+    image: ${GALLERY_GPU_WORKER_IMAGE_ID:?set immutable GALLERY_GPU_WORKER_IMAGE_ID}
+    container_name: gallery-p100-gpu0
+    environment:
+      CUDA_VISIBLE_DEVICES: "0"
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      AISMART_WORKER_ROLE: gpu-only
+      AISMART_WORKER_ID: p100-gpu0
+      AISMART_WORKER_TOKEN_FILE: /run/secrets/worker_token
+      AISMART_WORKER_DATA_DIR: /data/jobs
+      AISMART_WORKER_FACE_GPU_IDS: "0"
+      AISMART_FACE_MAX_CONCURRENT: "1"
+      AISMART_FACE_MODEL_ROOT: /data/models
+      AISMART_GPU_MODEL_ROOT: /data/models
+      AISMART_WD_ALLOW_CPU_AUXILIARY: "1"
+      AISMART_WD_EXECUTION_BATCH: "32"
+      AISMART_RAM_EXECUTION_BATCH: "64"
+      AISMART_SEARCH_EXECUTION_BATCH: "8"
+      AISMART_SCENE_EXECUTION_BATCH: "32"
+      AISMART_WD_PREPROCESS_WORKERS: "8"
+      AISMART_SCENE_PREPROCESS_WORKERS: "8"
+      AISMART_MEDIA_MAX_CONCURRENT: "1"
+    secrets:
+      - source: worker_token
+        target: worker_token
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+    volumes:
+      - worker_gpu0_jobs:/data/jobs
+      - ${GALLERY_MODEL_DIR}:/data/models:ro
+    ports:
+      - "8788:8787"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8787/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 30s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["0"]
+              capabilities: [gpu]
+
+  worker-gpu1:
+    image: ${GALLERY_GPU_WORKER_IMAGE_ID:?set immutable GALLERY_GPU_WORKER_IMAGE_ID}
+    container_name: gallery-p100-gpu1
+    environment:
+      CUDA_VISIBLE_DEVICES: "0"
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      AISMART_WORKER_ROLE: gpu-only
+      AISMART_WORKER_ID: p100-gpu1
+      AISMART_WORKER_TOKEN_FILE: /run/secrets/worker_token
+      AISMART_WORKER_DATA_DIR: /data/jobs
+      AISMART_WORKER_FACE_GPU_IDS: "0"
+      AISMART_FACE_MAX_CONCURRENT: "1"
+      AISMART_FACE_MODEL_ROOT: /data/models
+      AISMART_GPU_MODEL_ROOT: /data/models
+      AISMART_WD_ALLOW_CPU_AUXILIARY: "1"
+      AISMART_WD_EXECUTION_BATCH: "32"
+      AISMART_RAM_EXECUTION_BATCH: "64"
+      AISMART_SEARCH_EXECUTION_BATCH: "8"
+      AISMART_SCENE_EXECUTION_BATCH: "32"
+      AISMART_WD_PREPROCESS_WORKERS: "8"
+      AISMART_SCENE_PREPROCESS_WORKERS: "8"
+      AISMART_MEDIA_MAX_CONCURRENT: "1"
+    secrets:
+      - source: worker_token
+        target: worker_token
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+    volumes:
+      - worker_gpu1_jobs:/data/jobs
+      - ${GALLERY_MODEL_DIR}:/data/models:ro
+    ports:
+      - "8789:8787"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8787/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 30s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["1"]
+              capabilities: [gpu]
+
+  cluster:
+    profiles: [cluster]
+    image: ${GALLERY_GPU_WORKER_IMAGE_ID:?set immutable GALLERY_GPU_WORKER_IMAGE_ID}
+    container_name: gallery-p100-cluster
+    environment:
+      CUDA_VISIBLE_DEVICES: "0,1"
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      AISMART_WORKER_ROLE: gpu-only
+      AISMART_WORKER_ID: p100-cluster
+      AISMART_WORKER_TOKEN_FILE: /run/secrets/worker_token
+      AISMART_WORKER_DATA_DIR: /data/jobs
+      AISMART_WORKER_FACE_GPU_IDS: "0,1"
+      AISMART_FACE_MAX_CONCURRENT: "1"
+      AISMART_FACE_MODEL_ROOT: /data/models
+      AISMART_GPU_MODEL_ROOT: /data/models
+    secrets:
+      - source: worker_token
+        target: worker_token
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+    volumes:
+      - cluster_jobs:/data/jobs
+      - ${GALLERY_MODEL_DIR}:/data/models:ro
+    ports:
+      - "8790:8787"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8787/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 30s
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["0", "1"]
+              capabilities: [gpu]
+
+secrets:
+  worker_token:
+    file: ${GALLERY_WORKER_TOKEN_FILE}
+
+volumes:
+  worker_gpu0_jobs:
+  worker_gpu1_jobs:
+  cluster_jobs:

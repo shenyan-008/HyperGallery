@@ -1,0 +1,143 @@
+# PURPOSE: Unified one-click Docker Compose for AISmart Gallery supporting 3 deployment modes via profiles:
+#   --profile nas         : Ultra-lightweight CPU-only NAS/Web Controller (zero PyTorch, /library:ro)
+#   --profile worker      : Universal multi-GPU (1-10 GPUs) + CPU media Worker (11/11 workloads, NVENC)
+#   --profile all-in-one  : Single-machine stack combining Web Controller + local multi-GPU Worker
+# WHEN: Run via `bash deploy/docker/deploy.sh` (Linux/NAS) or `deploy/docker/deploy.ps1` (Windows),
+#       or directly with `docker compose -f compose.unified.yaml --env-file deploy/docker/.env --profile <mode> up -d --build`.
+# MAINTAIN: Never mount photo libraries writable by default (:ro), never bake model weights or secrets into images.
+
+x-controller-env: &controller-env
+  TZ: ${TZ:-Asia/Shanghai}
+  PUID: "${PUID:-1000}"
+  PGID: "${PGID:-1000}"
+  SUPPLEMENTARY_GIDS: "${SUPPLEMENTARY_GIDS:-}"
+  AISMART_APP_CPU_ONLY: "1"
+  AISMART_DEFAULT_PROFILE: ${GALLERY_DATABASE_PROFILE:-nas}
+  AISMART_LIBRARY_1_PROFILE: ${GALLERY_DATABASE_PROFILE:-nas}
+  AISMART_LIBRARY_1_DATABASE_PROFILE: ${GALLERY_DATABASE_PROFILE:-nas}
+  AISMART_LIBRARY_1_NAME: ${GALLERY_LIBRARY_NAME:-AISmart Gallery}
+  AISMART_LIBRARY_1_SOURCE_DIR: /library
+  AISMART_LIBRARY_1_DATABASE_DIR: /data
+  AISMART_LIBRARY_1_PORT: "37424"
+  AISMART_REMOTE_COMPUTE_MODE: ${GALLERY_REMOTE_COMPUTE_MODE:-remote_only}
+  AISMART_ALLOW_LAN_HTTP_WORKERS: ${GALLERY_ALLOW_LAN_HTTP_WORKERS:-1}
+  AISMART_LOCAL_SCENE_BACKEND: ${AISMART_LOCAL_SCENE_BACKEND:-onnx}
+  ITOI_MODEL: ${ITOI_MODEL:-clip}
+  CLIP_MODEL_NAME: ${CLIP_MODEL_NAME:-ViT-H-14}
+  CLIP_PRETRAINED: ${CLIP_PRETRAINED:-laion2b_s32b_b79k}
+  AISMART_MEDIA_SSD_CACHE_DIR: ${GALLERY_MEDIA_SSD_CACHE_DIR:-}
+  AISMART_MAX_CONCURRENT_TRANSCODES: ${GALLERY_MAX_CONCURRENT_TRANSCODES:-}
+  AISMART_HLS_MIN_DURATION_SEC: ${GALLERY_HLS_MIN_DURATION_SEC:-}
+
+x-worker-env: &worker-env
+  TZ: ${TZ:-Asia/Shanghai}
+  PUID: "${WORKER_PUID:-1000}"
+  PGID: "${WORKER_PGID:-1000}"
+  CUDA_DEVICE_ORDER: PCI_BUS_ID
+  NVIDIA_VISIBLE_DEVICES: ${GALLERY_WORKER_GPUS:-all}
+  NVIDIA_DRIVER_CAPABILITIES: all
+  AISMART_WORKER_IDLE_PSTATE_TIMEOUT: ${GALLERY_WORKER_IDLE_PSTATE_TIMEOUT:-auto}
+  AISMART_WORKER_ID: ${GALLERY_WORKER_ID:-gpu-worker}
+  AISMART_WORKER_ROLE: ${GALLERY_WORKER_ROLE:-auto}
+  AISMART_WORKER_HOST: 0.0.0.0
+  AISMART_WORKER_PORT: "8790"
+  AISMART_WORKER_DATA_DIR: /app/database/worker/jobs
+  AISMART_WORKER_TOKEN_FILE: /app/database/worker/worker_access.token
+  AISMART_WORKER_ALLOW_INSECURE_LAN: "1"
+  AISMART_WORKER_MEDIA_WORKERS: ${GALLERY_WORKER_MEDIA_WORKERS:-0}
+  AISMART_WORKER_AVIF_SPEED: ${GALLERY_WORKER_AVIF_SPEED:-8}
+  AISMART_ITOI_MODEL: ${ITOI_MODEL:-clip}
+  AISMART_CLIP_MODEL_NAME: ${CLIP_MODEL_NAME:-ViT-H-14}
+  AISMART_CLIP_PRETRAINED: ${CLIP_PRETRAINED:-laion2b_s32b_b79k}
+  HF_HUB_OFFLINE: "${GALLERY_HF_OFFLINE:-1}"
+  TRANSFORMERS_OFFLINE: "${GALLERY_HF_OFFLINE:-1}"
+
+services:
+  # ---------------------------------------------------------------------------
+  # 1. NAS / Weak-Host Controller (--profile nas OR --profile all-in-one)
+  # ---------------------------------------------------------------------------
+  gallery-nas:
+    profiles: ["nas", "all-in-one"]
+    build:
+      context: .
+      dockerfile: docker/nas-app.Dockerfile
+      args:
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-}
+        HTTP_PROXY: ${HTTP_PROXY:-}
+        HTTPS_PROXY: ${HTTPS_PROXY:-}
+        NO_PROXY: ${NO_PROXY:-localhost,127.0.0.1,.edu.cn,mirrors.tuna.tsinghua.edu.cn,pypi.tuna.tsinghua.edu.cn}
+        GALLERY_APP_REVISION: ${GALLERY_APP_REVISION:-unified}
+    image: ${GALLERY_NAS_IMAGE:-aismart-gallery-nas:latest}
+    container_name: ${GALLERY_NAS_CONTAINER_NAME:-aismart-gallery-nas}
+    user: "0:0"
+    restart: ${GALLERY_RESTART_POLICY:-unless-stopped}
+    environment:
+      <<: *controller-env
+    ports:
+      - "${GALLERY_NAS_BIND:-0.0.0.0}:${GALLERY_NAS_PORT:-37424}:37424"
+    volumes:
+      - ${GALLERY_SOURCE_DIR:-./photos}:/library:ro
+      - ${GALLERY_DATA_DIR:-./data}:/data:rw
+    tmpfs:
+      - /run/gallery-secrets:uid=0,gid=0,mode=0700
+      - /app/logs:uid=${PUID:-1000},gid=${PGID:-1000},mode=0700
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - gallery-net
+
+  # ---------------------------------------------------------------------------
+  # 2. Universal Multi-GPU (1-10 GPUs) + CPU Media Worker (--profile worker OR --profile all-in-one)
+  # ---------------------------------------------------------------------------
+  gallery-worker:
+    profiles: ["worker", "all-in-one"]
+    build:
+      context: .
+      dockerfile: docker/worker-all-gpu.Dockerfile
+      args:
+        APT_MIRROR: ${APT_MIRROR:-}
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-}
+        RAM_PACKAGE_SPEC: ${RAM_PACKAGE_SPEC:-https://github.com/xinyu1205/recognize-anything/archive/7cb804a8609e9f4b1a50b7f31436d2df40bb9481.tar.gz}
+        HTTP_PROXY: ${HTTP_PROXY:-}
+        HTTPS_PROXY: ${HTTPS_PROXY:-}
+        NO_PROXY: ${NO_PROXY:-localhost,127.0.0.1,.edu.cn,mirrors.tuna.tsinghua.edu.cn,pypi.tuna.tsinghua.edu.cn}
+        GALLERY_APP_REVISION: ${GALLERY_APP_REVISION:-unified}
+    image: ${GALLERY_WORKER_IMAGE:-aismart-gallery-worker-gpu:latest}
+    container_name: ${GALLERY_WORKER_CONTAINER_NAME:-aismart-gallery-worker}
+    user: "0:0"
+    restart: ${GALLERY_RESTART_POLICY:-unless-stopped}
+    ipc: host
+    shm_size: ${GALLERY_WORKER_SHM_SIZE:-4gb}
+    environment:
+      <<: *worker-env
+    ports:
+      - "${GALLERY_WORKER_BIND:-0.0.0.0}:${GALLERY_WORKER_PORT:-8790}:8790"
+    volumes:
+      # Persistent worker access token + temp job spool (reuses existing bare-metal token cleanly)
+      - ${GALLERY_WORKER_DATA_DIR:-./database/worker}:/app/database/worker:rw
+      # Read-only AI model weight mounts (never shadows /app/models/*.py Python ORM code!)
+      - ${GALLERY_MODELS_SCENE_DIR:-./models/scene}:/app/models/scene:ro
+      - ${GALLERY_MODELS_TAGGING_DIR:-./models/tagging}:/app/models/tagging:ro
+      - ${GALLERY_MODELS_CACHE_DIR:-./models_cache}:/app/models_cache:ro
+      - ${GALLERY_CLIP_CHECKPOINTS_DIR:-./.envs/clip-checkpoints}:/app/.envs/clip-checkpoints:ro
+      - ${GALLERY_TOKENIZERS_DIR:-./.envs/tokenizers}:/app/.envs/tokenizers:ro
+      # Optional read-only host NVAPI library dir on Linux (auto-detected by deploy.sh for Tesla P8/P0 fan coordination)
+      - ${GALLERY_NVAPI_HOST_DIR:-./database/worker}:/host-nvidia-lib:ro
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu, video, compute, utility]
+    networks:
+      - gallery-net
+
+networks:
+  gallery-net:
+    name: aismart-gallery-net
+    driver: bridge

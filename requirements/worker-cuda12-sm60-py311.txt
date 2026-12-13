@@ -1,0 +1,12 @@
+# PURPOSE: Locked Python 3.11 runtime for the CUDA 12.4/cuDNN9 sm60 Worker image.
+# WHEN: Build docker/worker-cuda12-sm60-py311.Dockerfile for Pascal or newer GPUs.
+# MAINTAIN: Keep NumPy below 2 and align with the tested P100 direct runtime.
+# DO NOT: Install a second Torch or cuDNN copy over the pinned PyTorch base image.
+fastapi==0.115.14
+uvicorn==0.34.3
+numpy==1.26.4
+scipy==1.16.3
+onnxruntime-gpu==1.24.4
+insightface==0.7.3
+opencv-python-headless==4.11.0.86
+pillow==11.3.0

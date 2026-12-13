@@ -1,0 +1,7 @@
+# PURPOSE: Preserve platform-required line endings for deployed scripts.
+scripts/run_p100_dual_workers.sh text eol=lf
+scripts/run_p100_profile_worker.sh text eol=lf
+scripts/build_product_images_p100.sh text eol=lf
+scripts/start_worker.sh text eol=lf
+start_docker.sh text eol=lf
+deploy/docker/*.sh text eol=lf

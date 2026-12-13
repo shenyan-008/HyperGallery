@@ -1,0 +1,341 @@
+/* === 搜索栏样式 === */
+
+#search-type {
+    min-width: 110px;
+}
+
+/* 搜索提示悬浮面板 */
+.search-tooltip {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin-top: 6px;
+    background-color: var(--glass-bg-elevated, var(--bg-card));
+    background-image: var(--liquid-glass-sheen);
+    backdrop-filter: var(--liquid-glass-filter);
+    -webkit-backdrop-filter: var(--liquid-glass-filter);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: var(--spacing-md);
+    font-size: var(--font-size-sm);
+    color: var(--glass-text);
+    box-shadow: var(--liquid-glass-shadow-sm);
+    z-index: 200;
+    display: none;
+    line-height: 1.8;
+    text-shadow: var(--glass-text-shadow);
+}
+
+.search-input-wrap:hover .search-tooltip,
+.search-input-wrap:focus-within .search-tooltip {
+    display: block;
+}
+
+.search-input-wrap:focus-within {
+    box-shadow: 0 0 12px var(--glow-color);
+    border-color: var(--accent);
+}
+
+/* 拖拽图片到搜索框的高亮反馈 */
+.search-input-wrap.drag-over {
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 20px var(--glow-color), inset 0 0 12px rgba(255, 255, 255, 0.03) !important;
+    animation: dragPulse 1s ease infinite;
+}
+
+@keyframes dragPulse {
+    0%, 100% { box-shadow: 0 0 12px var(--glow-color); }
+    50% { box-shadow: 0 0 24px var(--glow-color), 0 0 40px var(--glow-color); }
+}
+
+.search-tooltip code {
+    background: var(--bg-hover);
+    padding: 1px 4px;
+    border-radius: 3px;
+    color: var(--text-accent);
+}
+
+/* 搜索历史下拉 */
+.search-history {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin-top: 6px;
+    background-color: var(--glass-bg-elevated, var(--bg-card));
+    background-image: var(--liquid-glass-sheen);
+    backdrop-filter: var(--liquid-glass-filter);
+    -webkit-backdrop-filter: var(--liquid-glass-filter);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    box-shadow: var(--liquid-glass-shadow-sm);
+    overflow: hidden;
+    z-index: 201;
+    display: none;
+    text-shadow: var(--glass-text-shadow);
+}
+
+.search-history.show {
+    display: block;
+}
+
+.search-history-item {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: var(--font-size-sm);
+    color: var(--glass-text);
+    text-shadow: var(--glass-text-shadow);
+    cursor: pointer;
+    transition: background var(--transition-fast);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.search-history-item:hover {
+    background: var(--glass-hover-bg);
+    color: var(--glass-text);
+}
+
+.search-history-item .history-type {
+    font-size: 10px;
+    background: var(--glass-chip-bg);
+    border: 1px solid var(--glass-control-border);
+    padding: 1px 7px;
+    border-radius: 999px;
+    color: var(--glass-text-muted);
+}
+
+/* 旧以图搜图遮罩层已移除，改为搜索框直接拖拽 */
+
+/* === 色调搜索色板 === */
+.color-palette {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 6px;
+    background-color: var(--glass-bg-elevated, var(--bg-card));
+    background-image: var(--liquid-glass-sheen);
+    backdrop-filter: var(--liquid-glass-filter);
+    -webkit-backdrop-filter: var(--liquid-glass-filter);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: var(--spacing-md);
+    z-index: 210;
+    box-shadow: var(--liquid-glass-shadow-sm);
+    display: none;
+    min-width: 280px;
+}
+
+.color-palette.show {
+    display: block;
+}
+
+.palette-close {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    background: transparent !important;
+    border: none !important;
+    color: var(--text-muted) !important;
+    font-size: 14px;
+    cursor: pointer;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all var(--transition-fast);
+}
+
+.palette-close:hover {
+    background: var(--bg-hover) !important;
+    color: var(--text-primary) !important;
+}
+
+.color-custom {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.color-custom label {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.color-custom input[type="color"] {
+    width: 36px;
+    height: 32px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    background: transparent;
+    padding: 2px;
+}
+
+.color-hex-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    font-family: monospace;
+    min-width: 60px;
+}
+
+.color-swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 26px);
+    gap: 7px;
+    margin-top: var(--spacing-sm);
+}
+
+.color-swatch,
+:root[data-theme] .color-palette .color-swatch-grid .color-swatch,
+:root[data-theme] .color-palette .color-swatch-grid .color-swatch:hover,
+:root[data-theme] .color-palette .color-swatch-grid .color-swatch:active {
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    background: var(--swatch) !important;
+    background-color: var(--swatch) !important;
+    background-image: none !important;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    cursor: pointer;
+}
+
+.color-swatch:hover,
+.color-swatch.selected,
+:root[data-theme] .color-palette .color-swatch-grid .color-swatch:hover,
+:root[data-theme] .color-palette .color-swatch-grid .color-swatch.selected {
+    border-color: var(--text-primary);
+    box-shadow: 0 0 0 2px var(--accent) !important;
+}
+
+.color-tolerance {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+    padding-top: var(--spacing-sm);
+    border-top: 1px solid var(--border-color);
+}
+
+.color-tolerance label {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.tol-number {
+    width: 46px;
+    padding: 2px 4px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background: var(--bg-hover);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+    text-align: center;
+    -moz-appearance: textfield;
+}
+
+.tol-number::-webkit-inner-spin-button,
+.tol-number::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.color-tolerance input[type="range"] {
+    flex: 1;
+    height: 4px;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.color-search-btn {
+    width: 100%;
+    margin-top: var(--spacing-sm);
+    background: var(--accent) !important;
+    color: var(--accent-contrast, #fff) !important;
+    border: none !important;
+    padding: 6px var(--spacing-md);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    transition: background var(--transition-fast);
+}
+
+.color-search-btn:hover {
+    background: var(--accent-hover) !important;
+}
+
+/* === 色调搜索结果工具栏 === */
+.color-toolbar {
+    display: none;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 16px;
+    background-color: var(--glass-bg-elevated, var(--bg-card));
+    background-image: var(--liquid-glass-sheen-soft);
+    backdrop-filter: var(--liquid-glass-filter-sm);
+    -webkit-backdrop-filter: var(--liquid-glass-filter-sm);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--liquid-glass-shadow-sm);
+    border-radius: 14px;
+    margin-bottom: 8px;
+}
+
+.ct-color-dot {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid var(--glass-control-border);
+    flex-shrink: 0;
+}
+
+.ct-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.ct-tolerance {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    flex: 1;
+    white-space: nowrap;
+}
+
+.ct-tolerance input[type="range"] {
+    width: 120px;
+    height: 4px;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.ct-close {
+    background: transparent !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-muted) !important;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+    flex-shrink: 0;
+}
+
+.ct-close:hover {
+    background: var(--bg-hover) !important;
+    color: var(--text-primary) !important;
+}

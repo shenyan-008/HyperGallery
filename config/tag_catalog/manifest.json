@@ -1,0 +1,194 @@
+{
+  "catalog_version": "offline-general-zh-v2",
+  "category_definitions_sha256": "731542bf396db8366c887c555bf3ae94dd970858d0ea00510e2b02d7fa225ca4",
+  "canonical_name_passthrough": {
+    "count": 2754,
+    "key_set_sha256": "f6f5be317696ffc40c296496b5c516f193e0670dd2ffd4994ec63da7d9601b53",
+    "shards": [
+      "canonical_name_passthrough/part-000.jsonl",
+      "canonical_name_passthrough/part-001.jsonl",
+      "canonical_name_passthrough/part-002.jsonl",
+      "canonical_name_passthrough/part-003.jsonl"
+    ],
+    "shard_evidence": [
+      {
+        "path": "canonical_name_passthrough/part-000.jsonl",
+        "count": 900,
+        "sha256": "818a3a052901465d055808f57aaa2905001181ecb650f89bbdff38e9a26e9ebf"
+      },
+      {
+        "path": "canonical_name_passthrough/part-001.jsonl",
+        "count": 900,
+        "sha256": "5963737ecbf328e244c4668ab8582c416c996362e9c5c618b78f6a41b9f2f178"
+      },
+      {
+        "path": "canonical_name_passthrough/part-002.jsonl",
+        "count": 900,
+        "sha256": "febb74cf95aa3acff67762c40ca274184f989c7d8ae3e5c31e0f57bccee12375"
+      },
+      {
+        "path": "canonical_name_passthrough/part-003.jsonl",
+        "count": 54,
+        "sha256": "28c5de1e26ce05a46eaa35bd58d12f0eaf2878b2d7da0cebe52d05a81f3262de"
+      }
+    ]
+  },
+  "sources": {
+    "wd": {
+      "model_id": "wd-eva02-large-tagger-v3",
+      "model_sha256": "9e768793060c7939b277ccb382783e8670e8a042d29d77aa736be0c8cc898bfc",
+      "vocabulary_sha256": "298633d94d0031d2081c0893f29c82eab7f0df00b08483ba8f29d1e979441217",
+      "count": 10861,
+      "raw_key_order_sha256": "d65c5515160399071e4bead228331e1150a54c017a134e8d25279944ad9ca8a0",
+      "category_assignment_sha256": "b9848ab14d9ecda98362451c4e4a2f6fc52679c7ad9f5b8a901fa1e9b8ca907e",
+      "shards": [
+        "wd/part-000.jsonl",
+        "wd/part-001.jsonl",
+        "wd/part-002.jsonl",
+        "wd/part-003.jsonl",
+        "wd/part-004.jsonl",
+        "wd/part-005.jsonl",
+        "wd/part-006.jsonl",
+        "wd/part-007.jsonl",
+        "wd/part-008.jsonl",
+        "wd/part-009.jsonl",
+        "wd/part-010.jsonl",
+        "wd/part-011.jsonl",
+        "wd/part-012.jsonl"
+      ],
+      "shard_evidence": [
+        {
+          "path": "wd/part-000.jsonl",
+          "count": 900,
+          "sha256": "6494a1eb9a0458ca99f543ade348e0c46cffc071d4f1a69f02391d6555b9ac27"
+        },
+        {
+          "path": "wd/part-001.jsonl",
+          "count": 900,
+          "sha256": "b3ae9945205e6e2ace5273557b5d8a31536df0df64e91a94ece4bcd58d6607ed"
+        },
+        {
+          "path": "wd/part-002.jsonl",
+          "count": 900,
+          "sha256": "61c06ad7a8b82b5f3ab13e6dc021f77947188beabeb4e313aa1b1935c7e9982f"
+        },
+        {
+          "path": "wd/part-003.jsonl",
+          "count": 900,
+          "sha256": "476a9c5aa5bbc36a8417bc0ac394e2887fdc4875eeb829edc56b0202bc5958f7"
+        },
+        {
+          "path": "wd/part-004.jsonl",
+          "count": 900,
+          "sha256": "e4106622fa648748e738fa6f9bc28fca93fb6fe71fdbf0668fa6f48cd033c417"
+        },
+        {
+          "path": "wd/part-005.jsonl",
+          "count": 900,
+          "sha256": "85efb612b58ef16d8ba563a150484133425f752f3d6713da888ee279f780b2c1"
+        },
+        {
+          "path": "wd/part-006.jsonl",
+          "count": 900,
+          "sha256": "9caedd0e343f1178620d67b30009accae49adad36c7aeadbfdb6c12946b40080"
+        },
+        {
+          "path": "wd/part-007.jsonl",
+          "count": 900,
+          "sha256": "a7f1775ec9873ee834ac28c9c05c532fd22beaaf17333ba3a90890926a634d7a"
+        },
+        {
+          "path": "wd/part-008.jsonl",
+          "count": 900,
+          "sha256": "be2fe57095c4bcc04fea67e4820847d793addf0fc4f00c611f5bdfff023b0c0d"
+        },
+        {
+          "path": "wd/part-009.jsonl",
+          "count": 900,
+          "sha256": "7879ee666f24c081eee19fbcb755f99fec55ee1d049f33587c6fadbebb54ad4a"
+        },
+        {
+          "path": "wd/part-010.jsonl",
+          "count": 900,
+          "sha256": "13bbf8bde4de3ee7712065011a4d04b29a3c5b853b127751fa8c60a619adb6c3"
+        },
+        {
+          "path": "wd/part-011.jsonl",
+          "count": 900,
+          "sha256": "cae82137c64b8cbe4b47b82fc31f96744a1b2f642d4fa4f637f67dead2358946"
+        },
+        {
+          "path": "wd/part-012.jsonl",
+          "count": 61,
+          "sha256": "93f791c8e42c8b90cf554e8b1865f96776174fb78e8022d2a386fef067e3df61"
+        }
+      ]
+    },
+    "ram": {
+      "model_id": "ram-plus",
+      "model_sha256": "497c178836ba66698ca226c7895317e6e800034be986452dbd2593298d50e87d",
+      "vocabulary_sha256": "1ce432a23770e6a8c908e36a085f3435b9bfa2dfe3bcae70537adcf3c50e3a7a",
+      "count": 4585,
+      "raw_key_order_sha256": "b2f8d37dc14bd00b220bcfcd2ad54effa8c04483ad825ea93873be5881bbed4d",
+      "category_assignment_sha256": "d670fba68f7161463d9029c267a997811d0d7598be234bb8d504c08c0200cb1b",
+      "shards": [
+        "ram/part-000.jsonl",
+        "ram/part-001.jsonl",
+        "ram/part-002.jsonl",
+        "ram/part-003.jsonl",
+        "ram/part-004.jsonl",
+        "ram/part-005.jsonl"
+      ],
+      "shard_evidence": [
+        {
+          "path": "ram/part-000.jsonl",
+          "count": 900,
+          "sha256": "f5c5ff3d9a4f350b0e1812596e84577899ab0b1d34d737edcf56461e56fa1477"
+        },
+        {
+          "path": "ram/part-001.jsonl",
+          "count": 900,
+          "sha256": "dd42caabf7ca88e27bbb85522812cbad57bbc7c42990579c9934c139ab7d5721"
+        },
+        {
+          "path": "ram/part-002.jsonl",
+          "count": 900,
+          "sha256": "02b54e44be73ae5e28125de53a817f377a4930eeac579213b2a5223775ff1913"
+        },
+        {
+          "path": "ram/part-003.jsonl",
+          "count": 900,
+          "sha256": "0817aec9114904e76dad2a9191ca577467778a02e8fb9fbdc71d6971bdc9e483"
+        },
+        {
+          "path": "ram/part-004.jsonl",
+          "count": 900,
+          "sha256": "2805981964f5d729b205446b4753ac30d93db3f2eed5c9b70a54e63e54c1f188"
+        },
+        {
+          "path": "ram/part-005.jsonl",
+          "count": 85,
+          "sha256": "e27699ca268aa2477f21a265cc78b185745949f9c7e0c2622fe63ffe2a4548c9"
+        }
+      ]
+    },
+    "scene": {
+      "model_id": "Places365-rope-vit-reg4-b14",
+      "model_sha256": "1f15b8b62947f899bf07c40b49d8b74d8154f93ebe90dd2753344cac8ed097a2",
+      "vocabulary_sha256": "242fe09aaafcb5f56d805cfd3cd1c5b78f8be47a153b88d275335a2383160fd8",
+      "count": 365,
+      "raw_key_order_sha256": "bd19d93891827c83517d675de68063258488069c8b639f7abe99e15d38ce7ce9",
+      "category_assignment_sha256": "1c4712cf623b5fe4b11eba396b34374ad71f6d39c729973c1181a2b31b879fe0",
+      "shards": [
+        "scene/part-000.jsonl"
+      ],
+      "shard_evidence": [
+        {
+          "path": "scene/part-000.jsonl",
+          "count": 365,
+          "sha256": "55c20a84d7aaa43a2541761e451ed01e98a82132db7bed1f220ea642e0fa08ac"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+/* === 分页栏样式 === */
+
+#pagination-bar {
+    flex-wrap: nowrap;
+}
+
+#pagination-bar button {
+    font-weight: bold;
+}
+
+.page-jump, .page-size {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--glass-text);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+}
+
+.page-jump input[type="number"]::-webkit-inner-spin-button,
+.page-jump input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+}
+
+.page-jump input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+#btn-jump {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    font-size: 11px;
+    padding: 2px 8px;
+}
+
+#btn-jump:hover {
+    background: var(--accent-hover);
+}

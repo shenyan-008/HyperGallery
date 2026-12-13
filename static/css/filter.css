@@ -1,0 +1,231 @@
+/* === 筛选控件（嵌入顶部工具栏） === */
+
+/* 类型筛选按钮组 */
+.filter-type-group {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.filter-type-btn {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    height: 32px;
+    padding: 0 10px;
+    border-radius: 999px;
+    font-size: var(--font-size-sm);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    line-height: 1;
+}
+
+.filter-type-btn:hover {
+    border-color: var(--accent);
+    color: var(--text-primary);
+    background: var(--glass-hover-bg);
+}
+
+.filter-type-btn.active {
+    background: var(--bg-active);
+    border-color: var(--accent);
+    color: var(--text-accent);
+    font-weight: 500;
+    box-shadow: 0 0 10px var(--glow-color);
+}
+
+/* 取消类型筛选后，鼠标和焦点仍可能停在刚点击的按钮上；
+   此时保持普通边框，避免把 hover/focus 误认为仍在选中。 */
+.filter-type-btn.selection-cancelled,
+.filter-type-btn.selection-cancelled:hover,
+.filter-type-btn.selection-cancelled:focus {
+    background: transparent;
+    border-color: var(--border-color);
+    color: var(--text-secondary);
+    font-weight: 400;
+    box-shadow: none;
+}
+
+.filter-count {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+/* === 格式筛选下拉 === */
+.filter-ext-group {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.filter-ext-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.filter-ext-trigger {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    height: 32px;
+    padding: 0 10px;
+    border-radius: 999px;
+    font-size: var(--font-size-sm);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    width: 108px;
+    box-sizing: border-box;
+}
+
+.filter-ext-trigger:hover {
+    border-color: var(--accent);
+    color: var(--text-primary);
+}
+
+.filter-ext-trigger.has-selection {
+    background: var(--bg-active);
+    border-color: var(--accent);
+    color: var(--text-accent);
+}
+
+.filter-ext-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    min-width: 320px;
+    max-height: 420px;
+    background-color: var(--glass-bg-elevated, var(--bg-card));
+    background-image: var(--liquid-glass-sheen);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    box-shadow: var(--liquid-glass-shadow-sm);
+    z-index: 500;
+    overflow: hidden;
+    flex-direction: column;
+    backdrop-filter: var(--liquid-glass-filter);
+    -webkit-backdrop-filter: var(--liquid-glass-filter);
+}
+
+.filter-ext-menu.show {
+    display: flex;
+}
+
+/* 下拉菜单顶部操作栏 */
+.filter-ext-actions {
+    display: flex;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-sm);
+    border-bottom: 1px solid var(--border-color);
+    background: var(--glass-chip-bg);
+}
+
+.filter-ext-action-btn {
+    flex: 1;
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: center;
+}
+
+.filter-ext-action-btn:hover {
+    border-color: var(--accent);
+    color: var(--text-primary);
+}
+
+.filter-ext-action-btn.apply {
+    background: var(--bg-active);
+    border-color: var(--accent);
+    color: var(--text-accent);
+    font-weight: 500;
+}
+
+.filter-ext-action-btn.apply:hover {
+    background: var(--accent);
+    color: var(--accent-contrast, #fff);
+    box-shadow: 0 0 12px var(--glow-color);
+}
+
+/* 扩展名列表 */
+.filter-ext-list {
+    overflow-y: auto;
+    max-height: 340px;
+    padding: var(--spacing-sm);
+}
+
+.filter-ext-section {
+    margin-bottom: var(--spacing-sm);
+}
+
+.filter-ext-section-title {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 4px 6px 2px;
+    margin-bottom: 2px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.filter-ext-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding-top: 4px;
+}
+
+.filter-ext-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    user-select: none;
+}
+
+.filter-ext-item:hover {
+    border-color: var(--accent);
+    color: var(--text-primary);
+}
+
+.filter-ext-item.selected {
+    background: var(--bg-active);
+    border-color: var(--accent);
+    color: var(--text-accent);
+}
+
+.filter-ext-item .ext-count {
+    font-size: 10px;
+    opacity: 0.6;
+}
+
+/* === 工具栏分隔线 === */
+.toolbar-separator {
+    width: 1px;
+    height: 20px;
+    background: var(--border-color);
+    margin: 0 2px;
+    flex-shrink: 0;
+}

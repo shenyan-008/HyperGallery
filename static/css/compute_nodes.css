@@ -1,0 +1,488 @@
+/* PURPOSE: Lay out the Compute Nodes operational work page and execution policy controls. */
+/* WHEN: The compute-node page is visible on desktop or mobile. */
+/* MAINTAIN: Keep the table scan-friendly and controls stable across themes. */
+/* DO NOT: Add external assets or display stored secrets. */
+
+#compute-nodes-page {
+    height: 100vh;
+    overflow: auto;
+    padding: calc(var(--header-height) + 22px) var(--spacing-xl) var(--spacing-xl);
+    background: transparent;
+}
+
+#compute-nodes-page[hidden] {
+    display: none;
+}
+
+.compute-nodes-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    max-width: 1600px;
+    margin: 0 auto var(--spacing-md);
+}
+
+.compute-nodes-header h1 {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+#compute-nodes-status {
+    min-height: 21px;
+    color: var(--text-secondary);
+}
+
+#compute-nodes-status[data-state="error"] {
+    color: var(--danger);
+}
+
+#compute-nodes-status[data-state="ready"] {
+    color: var(--success);
+}
+
+.compute-nodes-header button,
+.compute-panel button,
+#compute-nodes-body button {
+    min-width: 72px;
+    min-height: 32px;
+    padding: 6px 12px;
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    color: var(--text-primary);
+    background: var(--bg-tertiary);
+    cursor: pointer;
+    font-size: var(--font-size-sm);
+}
+
+.compute-nodes-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.compute-nodes-header button:hover,
+.compute-panel button:hover,
+#compute-nodes-body button:hover {
+    border-color: var(--accent);
+    background: var(--bg-hover);
+}
+
+.compute-nodes-header button:disabled,
+.compute-panel button:disabled,
+#compute-nodes-body button:disabled {
+    cursor: wait;
+    opacity: 0.55;
+}
+
+.compute-panels-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: var(--spacing-md);
+    max-width: 1600px;
+    margin: 0 auto var(--spacing-md);
+}
+
+.compute-panel {
+    position: relative;
+    background-color: var(--glass-bg);
+    background-image: var(--liquid-glass-sheen);
+    backdrop-filter: var(--liquid-glass-filter);
+    -webkit-backdrop-filter: var(--liquid-glass-filter);
+    border: 1px solid var(--glass-border, var(--border-color));
+    border-radius: 20px;
+    box-shadow: var(--liquid-glass-shadow);
+    padding: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    isolation: isolate;
+}
+
+.compute-panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.compute-panel-head h2 {
+    margin: 0;
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.compute-policy-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.compute-policy-row label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    min-width: 96px;
+}
+
+.compute-policy-row select,
+.compute-workloads-grid select,
+.compute-field input {
+    background: var(--bg-input, var(--bg-tertiary));
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 6px 10px;
+    font-size: var(--font-size-sm);
+}
+
+.compute-policy-row select {
+    flex: 1;
+    min-width: 240px;
+}
+
+.compute-check-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.compute-check-row input {
+    margin-top: 3px;
+}
+
+.compute-workloads-head-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 2px;
+}
+
+.compute-workloads-head {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-top: 2px;
+}
+
+.compute-inline-toggle {
+    min-height: 28px !important;
+    padding: 3px 10px !important;
+    font-size: 12px !important;
+}
+
+.compute-tuning-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.compute-tuning-field {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 4px;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.compute-tuning-field input,
+.compute-tuning-field select {
+    width: 100%;
+    height: 32px;
+    line-height: 1.2;
+    box-sizing: border-box;
+    background: var(--bg-input, var(--bg-tertiary));
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 4px 8px;
+    font-size: var(--font-size-sm);
+}
+
+.compute-workloads-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.compute-workload-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 8px;
+    padding: 6px 8px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background: var(--bg-primary);
+}
+
+.compute-workload-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    flex: 1 1 120px;
+}
+
+.compute-workload-item span {
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.compute-workload-badge {
+    font-size: 11px !important;
+    color: var(--text-accent) !important;
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    border-radius: 999px;
+    padding: 1px 6px;
+    flex: 0 1 auto;
+}
+
+.compute-workload-item > select {
+    padding: 4px 6px;
+    max-width: 145px;
+    height: 30px;
+}
+
+.compute-workload-adv {
+    flex: 1 0 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    padding-top: 6px;
+    margin-top: 2px;
+    border-top: 1px dashed var(--border-color);
+}
+
+.compute-workload-adv[hidden] {
+    display: none;
+}
+
+.compute-wl-sub {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.compute-wl-sub span {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.compute-wl-sub select,
+.compute-wl-sub input {
+    width: 100%;
+    height: 28px;
+    box-sizing: border-box;
+    padding: 2px 6px;
+    font-size: 12px;
+    background: var(--bg-input, var(--bg-tertiary));
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+}
+
+.compute-node-config-row td {
+    background: var(--bg-primary);
+    padding: 12px 14px !important;
+}
+
+.compute-node-config-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.compute-node-config-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.compute-node-config-head strong {
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
+}
+
+.compute-node-config-inputs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.compute-node-gpu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 6px;
+}
+
+.compute-node-gpu-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 8px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background: var(--bg-secondary);
+    font-size: 12px;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.compute-node-config-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.compute-lan-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.compute-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.compute-field input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.compute-lan-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+}
+
+.compute-row-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.compute-btn-danger {
+    border-color: color-mix(in srgb, var(--danger) 48%, transparent) !important;
+    color: var(--danger) !important;
+}
+
+.compute-nodes-table-wrap {
+    max-width: 1600px;
+    margin: 0 auto;
+    overflow-x: auto;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+}
+
+#compute-nodes-page table {
+    width: 100%;
+    min-width: 1120px;
+    border-collapse: collapse;
+    background: var(--bg-secondary);
+}
+
+#compute-nodes-page th,
+#compute-nodes-page td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+#compute-nodes-page th {
+    position: sticky;
+    top: 0;
+    color: var(--text-secondary);
+    background: var(--bg-tertiary);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+#compute-nodes-page tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+#compute-nodes-page tbody tr:hover {
+    background: var(--bg-hover);
+}
+
+.compute-node-name,
+.compute-node-role,
+.compute-node-endpoint,
+.compute-state-enabled,
+.compute-state-disabled {
+    white-space: nowrap;
+}
+
+.compute-state-enabled {
+    color: var(--success);
+}
+
+.compute-state-disabled,
+.compute-node-error {
+    color: var(--danger);
+}
+
+@media (max-width: 1080px) {
+    .compute-panels-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .compute-tuning-grid,
+    .compute-node-config-inputs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    #compute-nodes-page {
+        flex: 1;
+        min-height: 0;
+        height: auto;
+    }
+
+    .compute-workloads-grid,
+    .compute-lan-fields,
+    .compute-tuning-grid,
+    .compute-node-config-inputs {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 720px) {
+    #compute-nodes-page {
+        padding: var(--spacing-md);
+    }
+
+    .compute-nodes-header {
+        align-items: flex-start;
+    }
+
+    .compute-nodes-header button {
+        flex: 0 0 auto;
+    }
+}

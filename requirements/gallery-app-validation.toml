@@ -1,0 +1,35 @@
+# <!-- PURPOSE: Define the one consolidated static gate before the final Gallery App image build. -->
+# WHEN: The main App release batch is committed and ready for its only full static validation.
+# MAINTAIN: Keep this App-only; Worker, P100, image build, network, and real data belong elsewhere.
+# DO NOT: Turn this into a second product manifest or add hardware/deployment side effects.
+schema_version = 1
+stage = "gallery-app-static-gate"
+always = []
+full = ["full-pytest", "python-compile", "compose-app", "compose-nas", "diff-check"]
+impact_rules = []
+
+[commands.full-pytest]
+argv = ["{python}", "-m", "pytest", "-q"]
+timeout_seconds = 3600
+
+[commands.python-compile]
+argv = ["{python}", "-m", "compileall", "-q", "galleryctl", "routes", "services", "scripts", "cli.py"]
+timeout_seconds = 300
+
+[commands.compose-app]
+argv = ["docker", "compose", "-f", "compose.yaml", "config", "--quiet"]
+timeout_seconds = 60
+
+[commands.compose-app.env]
+GALLERY_APP_IMAGE_ID = "registry.invalid/gallery/app@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+
+[commands.compose-nas]
+argv = ["docker", "compose", "-f", "Gallery-App/docker-compose.yml", "config", "--quiet"]
+timeout_seconds = 60
+
+[commands.compose-nas.env]
+GALLERY_APP_IMAGE = "gallery-app:validation"
+
+[commands.diff-check]
+argv = ["git", "diff", "--check"]
+timeout_seconds = 60

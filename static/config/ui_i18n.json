@@ -1,0 +1,3656 @@
+{
+  "strings": {
+    "language.label": {
+      "zh": "语言",
+      "en": "Language"
+    },
+    "language.zh": {
+      "zh": "中文",
+      "en": "Chinese"
+    },
+    "language.en": {
+      "zh": "英文",
+      "en": "English"
+    },
+    "sidebar.tags": {
+      "zh": "标签",
+      "en": "Tags"
+    },
+    "tags.empty": {
+      "zh": "暂无标签",
+      "en": "No tags"
+    },
+    "tags.load_failed": {
+      "zh": "标签加载失败",
+      "en": "Failed to load tags"
+    },
+    "tags.catalog_mismatch": {
+      "zh": "标签目录与模型不匹配",
+      "en": "Tag catalog does not match the model"
+    },
+    "tags.source.user": {
+      "zh": "用户 / LLM",
+      "en": "User / LLM"
+    },
+    "tags.filter.wd_min": {
+      "zh": "WD 最低置信度",
+      "en": "WD minimum confidence"
+    },
+    "tags.filter.ram_min": {
+      "zh": "RAM 最低置信度",
+      "en": "RAM minimum confidence"
+    },
+    "tags.filter.scene_top_k": {
+      "zh": "Scene 前 K 项",
+      "en": "Scene top K"
+    },
+    "pagination.page_info": {
+      "zh": "第 {current} 页 / 共 {total} 页",
+      "en": "Page {current} of {total}"
+    },
+    "pagination.total_files": {
+      "zh": "共 {total} 个文件",
+      "en": "{total} files"
+    },
+    "pagination.page_pending": {
+      "zh": "第 {current} 页 / 总页数统计中",
+      "en": "Page {current} / counting pages"
+    },
+    "pagination.total_pending": {
+      "zh": "正在统计文件总数…",
+      "en": "Counting files…"
+    },
+    "pagination.total_failed": {
+      "zh": "文件总数统计失败",
+      "en": "Failed to count files"
+    },
+    "timeline.unknown": {
+      "zh": "未知时间",
+      "en": "Unknown date"
+    },
+    "panels.expand_sidebar": {
+      "zh": "展开侧边栏",
+      "en": "Expand sidebar"
+    },
+    "panels.collapse_sidebar": {
+      "zh": "收起侧边栏",
+      "en": "Collapse sidebar"
+    },
+    "panels.expand_timeline": {
+      "zh": "展开时间线",
+      "en": "Expand timeline"
+    },
+    "panels.collapse_timeline": {
+      "zh": "收起时间线",
+      "en": "Collapse timeline"
+    },
+    "filter.format.image": {
+      "zh": "🖼 图片格式",
+      "en": "🖼 Image formats"
+    },
+    "filter.format.video": {
+      "zh": "🎬 视频格式",
+      "en": "🎬 Video formats"
+    },
+    "filter.format.other": {
+      "zh": "📄 其他格式",
+      "en": "📄 Other formats"
+    },
+    "filter.format.all": {
+      "zh": "全部格式 ▾",
+      "en": "All formats ▾"
+    },
+    "filter.format.selected": {
+      "zh": "已选 {count} 种 ▾",
+      "en": "{count} selected ▾"
+    },
+    "common.resume": {
+      "zh": "▶ 断点续传",
+      "en": "▶ Resume"
+    },
+    "common.starting": {
+      "zh": "正在启动...",
+      "en": "Starting..."
+    },
+    "common.start_failed": {
+      "zh": "启动失败: {message}",
+      "en": "Failed to start: {message}"
+    },
+    "common.request_failed": {
+      "zh": "请求失败: {message}",
+      "en": "Request failed: {message}"
+    },
+    "common.cancelling": {
+      "zh": "正在取消...",
+      "en": "Cancelling..."
+    },
+    "update.task_identity_lost": {
+      "zh": "任务身份已失效，无法确认后台状态",
+      "en": "Task identity no longer matches; background status is unknown"
+    },
+    "update.cancel_wait_timeout": {
+      "zh": "等待停止超时，后台尚未确认停止",
+      "en": "Stop not confirmed yet; still tracking the task"
+    },
+    "update.not_started": {
+      "zh": "未执行",
+      "en": "Not started"
+    },
+    "update.failure_retrying": {
+      "zh": "本次尝试失败，后台尚未结束：{message}",
+      "en": "Attempt failed; task still active: {message}"
+    },
+    "update.sequence_stopped": {
+      "zh": "已停止提交后续步骤",
+      "en": "No further steps will be submitted"
+    },
+    "common.processing": {
+      "zh": "处理中...",
+      "en": "Processing..."
+    },
+    "common.processing_file": {
+      "zh": "正在处理: {file}",
+      "en": "Processing: {file}"
+    },
+    "batch.description.rebuild_confirm": {
+      "zh": "完全重建描述会覆盖已有 AI 描述并重新生成全部文件描述。继续请输入 yes。",
+      "en": "A full description rebuild overwrites existing AI descriptions and regenerates descriptions for every file. Enter yes to continue."
+    },
+    "batch.description.rebuild_starting": {
+      "zh": "正在启动描述完全重建...",
+      "en": "Starting full description rebuild..."
+    },
+    "common.copied": {
+      "zh": "已复制!",
+      "en": "Copied!"
+    },
+    "common.unknown_error": {
+      "zh": "未知错误",
+      "en": "Unknown error"
+    },
+    "common.no_files": {
+      "zh": "无文件",
+      "en": "No files"
+    },
+    "common.list_separator": {
+      "zh": "、",
+      "en": ", "
+    },
+    "gallery.disguised": {
+      "zh": "⚠ 伪装",
+      "en": "⚠ Disguised"
+    },
+    "gallery.polyglot": {
+      "zh": "⚠ 图种",
+      "en": "⚠ Polyglot"
+    },
+    "gallery.disguised_title": {
+      "zh": "该文件的真实类型与扩展名不匹配",
+      "en": "The file's actual type does not match its extension"
+    },
+    "gallery.empty_file": {
+      "zh": "⚠ 空文件",
+      "en": "⚠ Empty"
+    },
+    "gallery.empty_file_title": {
+      "zh": "0 字节空文件（无实际内容）",
+      "en": "0-byte empty file (no content)"
+    },
+    "gallery.ext_mismatch": {
+      "zh": "后缀不符",
+      "en": "Ext Mismatch"
+    },
+    "gallery.ext_mismatch_title": {
+      "zh": "扩展名与真实媒体格式不一致（同类型正常媒体文件）",
+      "en": "File extension differs from actual media format (same media category)"
+    },
+    "gallery.ext_mismatch_reason": {
+      "zh": "后缀名与真实格式不一致（可正常查看）：{reason}",
+      "en": "Extension mismatch (valid media): {reason}"
+    },
+    "gallery.color_copy_hint": {
+      "zh": "{hex} ({pct}%) — 点击复制色值",
+      "en": "{hex} ({pct}%) — Click to copy hex"
+    },
+    "gallery.color_copied_toast": {
+      "zh": "已复制色值 {hex}",
+      "en": "Copied color {hex}"
+    },
+    "gallery.similarity": {
+      "zh": "相似度 {value}%",
+      "en": "Similarity {value}%"
+    },
+    "gallery.highest_similarity": {
+      "zh": "最高 {value}%",
+      "en": "Highest {value}%"
+    },
+    "gallery.best_match": {
+      "zh": "最佳命中 {time}",
+      "en": "Best match {time}"
+    },
+    "gallery.segment_match": {
+      "zh": "{start} - {end} · 命中 {best}",
+      "en": "{start} - {end} · Match {best}"
+    },
+    "gallery.unknown_date": {
+      "zh": "未知日期",
+      "en": "Unknown date"
+    },
+    "gallery.today": {
+      "zh": "今天",
+      "en": "Today"
+    },
+    "gallery.yesterday": {
+      "zh": "昨天",
+      "en": "Yesterday"
+    },
+    "selection.cancel": {
+      "zh": "取消选择",
+      "en": "Cancel selection"
+    },
+    "selection.favorite": {
+      "zh": "收藏",
+      "en": "Favorite"
+    },
+    "selection.download": {
+      "zh": "下载",
+      "en": "Download"
+    },
+    "selection.tag": {
+      "zh": "打标",
+      "en": "Tag"
+    },
+    "selection.faces": {
+      "zh": "人脸识别",
+      "en": "Face recognition"
+    },
+    "selection.describe": {
+      "zh": "生成 LLM 描述",
+      "en": "Generate LLM descriptions"
+    },
+    "selection.generate_llm_description": {
+      "zh": "生成 LLM 描述",
+      "en": "Generate LLM descriptions"
+    },
+    "selection.description_unavailable": {
+      "zh": "LLM 描述功能尚未加载",
+      "en": "LLM description controls are unavailable"
+    },
+    "selection.image_search": {
+      "zh": "以图搜图",
+      "en": "Image search"
+    },
+    "selection.exclude": {
+      "zh": "排除",
+      "en": "Exclude"
+    },
+    "selection.count": {
+      "zh": "已选 {count} 个",
+      "en": "{count} selected"
+    },
+    "selection.favorite_success": {
+      "zh": "已收藏 {count} 个文件",
+      "en": "Favorited {count} files"
+    },
+    "selection.favorite_failed": {
+      "zh": "收藏失败: {message}",
+      "en": "Failed to favorite: {message}"
+    },
+    "selection.download_failed": {
+      "zh": "下载失败",
+      "en": "Download failed"
+    },
+    "selection.batch_download_failed": {
+      "zh": "批量下载失败: {message}",
+      "en": "Batch download failed: {message}"
+    },
+    "selection.use_batch_tags": {
+      "zh": "批量打标 {count} 个文件 — 请使用顶栏「更新 → 批量打标」功能",
+      "en": "To tag {count} files, use Update → Batch Tags in the top bar"
+    },
+    "selection.use_batch_faces": {
+      "zh": "批量人脸识别 {count} 个文件 — 请使用顶栏「更新 → 人脸扫描」功能",
+      "en": "To scan faces in {count} files, use Update → Face Scan in the top bar"
+    },
+    "selection.use_batch_image_search": {
+      "zh": "批量以图搜图 {count} 个文件 — 请使用顶栏「更新 → 以图搜图」功能",
+      "en": "To index {count} files for image search, use Update → Image Search in the top bar"
+    },
+    "selection.exclude_confirm": {
+      "zh": "确定要排除 {count} 个文件吗？\n\n⚠ 排除 ≠ 删除：源文件不会被删除，只是从图库中隐藏。",
+      "en": "Exclude {count} files?\n\n⚠ Excluding is not deleting: source files remain and are only hidden from the gallery."
+    },
+    "selection.exclude_success": {
+      "zh": "已排除 {count} 个文件（源文件未删除）",
+      "en": "Excluded {count} files (source files were not deleted)"
+    },
+    "selection.exclude_failed": {
+      "zh": "排除失败: {message}",
+      "en": "Failed to exclude: {message}"
+    },
+    "sidebar.root": {
+      "zh": "(根目录)",
+      "en": "(Root)"
+    },
+    "tags.rename": {
+      "zh": "✏️ 重命名",
+      "en": "✏️ Rename"
+    },
+    "tags.delete": {
+      "zh": "🗑️ 删除标签",
+      "en": "🗑️ Delete tag"
+    },
+    "tags.delete_confirm_linked": {
+      "zh": "确定要删除标签「{name}」吗？\n该标签关联了 {count} 个文件，删除后文件本身不会被删除。",
+      "en": "Delete tag \"{name}\"?\nIt is linked to {count} files. Deleting the tag will not delete the files."
+    },
+    "tags.delete_confirm": {
+      "zh": "确定要删除标签「{name}」吗？",
+      "en": "Delete tag \"{name}\"?"
+    },
+    "tags.delete_failed": {
+      "zh": "删除失败: {message}",
+      "en": "Delete failed: {message}"
+    },
+    "tags.delete_failed_console": {
+      "zh": "删除标签失败，请检查控制台",
+      "en": "Failed to delete tag. Check the console."
+    },
+    "tags.rename_failed": {
+      "zh": "重命名失败: {message}",
+      "en": "Rename failed: {message}"
+    },
+    "tags.error.invalid_name": {
+      "zh": "标签名称无效",
+      "en": "Invalid tag name"
+    },
+    "tags.error.not_found": {
+      "zh": "标签不存在或已被删除",
+      "en": "The tag does not exist or was deleted"
+    },
+    "tags.error.name_in_use": {
+      "zh": "该标签名称已存在",
+      "en": "That tag name is already in use"
+    },
+    "tags.error.request_failed": {
+      "zh": "请求失败，请稍后重试",
+      "en": "The request failed. Please try again"
+    },
+    "tags.auto": {
+      "zh": "⚡ 自动标签",
+      "en": "⚡ Auto Tag"
+    },
+    "tags.auto_title": {
+      "zh": "WD Tagger 本地自动标签",
+      "en": "Local automatic tags from WD Tagger"
+    },
+    "tags.add_placeholder": {
+      "zh": "添加标签...",
+      "en": "Add tag..."
+    },
+    "tags.recognizing": {
+      "zh": "识别中...",
+      "en": "Recognizing..."
+    },
+    "tags.extracting_llm": {
+      "zh": "LLM提取中...",
+      "en": "Extracting with LLM..."
+    },
+    "tags.auto_failed": {
+      "zh": "自动标签失败",
+      "en": "Automatic tagging failed"
+    },
+    "tags.added": {
+      "zh": "已添加: {tags}",
+      "en": "Added: {tags}"
+    },
+    "tags.none_extracted": {
+      "zh": "未提取到新标签",
+      "en": "No new tags extracted"
+    },
+    "tags.auto_failed_message": {
+      "zh": "自动标签失败: {message}",
+      "en": "Automatic tagging failed: {message}"
+    },
+    "gallery.load_failed": {
+      "zh": "加载失败，请检查服务是否正常运行",
+      "en": "Loading failed. Check whether the service is running."
+    },
+    "common.querying": {
+      "zh": "查询中...",
+      "en": "Querying..."
+    },
+    "common.query_failed": {
+      "zh": "查询失败",
+      "en": "Query failed"
+    },
+    "common.query_failed_message": {
+      "zh": "查询失败: {message}",
+      "en": "Query failed: {message}"
+    },
+    "common.no_data": {
+      "zh": "无数据",
+      "en": "No data"
+    },
+    "common.status_failed": {
+      "zh": "状态查询失败: {message}",
+      "en": "Status query failed: {message}"
+    },
+    "common.close": {
+      "zh": "■ 关闭",
+      "en": "■ Close"
+    },
+    "common.cancel": {
+      "zh": "■ 取消",
+      "en": "■ Cancel"
+    },
+    "common.cancelled": {
+      "zh": "已取消",
+      "en": "Cancelled"
+    },
+    "common.task_cancelled": {
+      "zh": "任务已取消",
+      "en": "Task cancelled"
+    },
+    "common.executing": {
+      "zh": "▶ 执行中...",
+      "en": "▶ Running..."
+    },
+    "common.running": {
+      "zh": "运行中",
+      "en": "Running"
+    },
+    "common.completed": {
+      "zh": "已完成",
+      "en": "Completed"
+    },
+    "common.pending": {
+      "zh": "待执行",
+      "en": "Pending"
+    },
+    "common.running_ellipsis": {
+      "zh": "执行中…",
+      "en": "Running…"
+    },
+    "common.failed": {
+      "zh": "失败",
+      "en": "Failed"
+    },
+    "common.error_message": {
+      "zh": "错误: {message}",
+      "en": "Error: {message}"
+    },
+    "common.minutes_seconds": {
+      "zh": "{minutes}分{seconds}秒",
+      "en": "{minutes}m {seconds}s"
+    },
+    "common.seconds": {
+      "zh": "{seconds}秒",
+      "en": "{seconds}s"
+    },
+    "common.up_to_date": {
+      "zh": "已是最新",
+      "en": "Up to date"
+    },
+    "common.start": {
+      "zh": "▶ 开始",
+      "en": "▶ Start"
+    },
+    "common.submitted": {
+      "zh": "已提交",
+      "en": "Submitted"
+    },
+    "update.task.scan": {
+      "zh": "扫描文件变化",
+      "en": "Scan file changes"
+    },
+    "update.task.thumbnail": {
+      "zh": "生成缩略图",
+      "en": "Generate thumbnails"
+    },
+    "update.task.description": {
+      "zh": "加载描述+FTS",
+      "en": "Load descriptions + FTS"
+    },
+    "update.task.tags": {
+      "zh": "批量打标（WD / RAM++）",
+      "en": "Batch tagging (WD / RAM++)"
+    },
+    "update.result.tags_work": {
+      "zh": "完成 {success}/{total} 项打标",
+      "en": "Tagged {success}/{total} work items"
+    },
+    "update.task.colors": {
+      "zh": "提取色调",
+      "en": "Extract colors"
+    },
+    "update.task.image_search": {
+      "zh": "以图搜图索引",
+      "en": "Image-search index"
+    },
+    "update.task.video_search": {
+      "zh": "以图搜视频索引",
+      "en": "Video-search index"
+    },
+    "update.task.integrity": {
+      "zh": "伪装文件检测",
+      "en": "Disguised-file detection"
+    },
+    "update.task.face": {
+      "zh": "人脸检测",
+      "en": "Face scan"
+    },
+    "update.task.scene": {
+      "zh": "场景分类（Places365）",
+      "en": "Scene classification (Places365)"
+    },
+    "update.task.caption": {
+      "zh": "LLM 描述",
+      "en": "LLM descriptions"
+    },
+    "update.result.face_work": {
+      "zh": "已处理人脸 {success}/{total} 张",
+      "en": "Face processed {success}/{total} images"
+    },
+    "update.result.scene_work": {
+      "zh": "已分类场景 {success}/{total} 张",
+      "en": "Classified scenes for {success}/{total} images"
+    },
+    "update.result.caption_work": {
+      "zh": "已生成描述 {success}/{total} 条",
+      "en": "Generated {success}/{total} descriptions"
+    },
+    "update.select_hint": {
+      "zh": "这次要跑哪些步骤？勾选后点「断点续传」只跑勾选项（默认七步；想打标、人脸、LLM 描述都可按需勾上）。",
+      "en": "Which steps should run? Tick them, then press Resume; only ticked steps run (seven by default; add tagging, faces or LLM descriptions as needed)."
+    },
+    "update.select_none": {
+      "zh": "请至少勾选一个步骤",
+      "en": "Tick at least one step"
+    },
+    "update.all_selected": {
+      "zh": "📋 全部更新（已勾选 {count}/{total} 步）",
+      "en": "📋 Update All ({count}/{total} steps selected)"
+    },
+    "update.caption_cost_hint": {
+      "zh": "LLM 描述会向已配置的供应商发起真实请求并计费；默认不勾选",
+      "en": "LLM descriptions send real requests to the configured provider and are billed; unticked by default"
+    },
+    "update.force.all": {
+      "zh": "全量重建所有支持的更新任务",
+      "en": "Fully rebuild every supported update task"
+    },
+    "update.force.thumbnail": {
+      "zh": "清除已有缩略图并全部重新生成",
+      "en": "Clear existing thumbnails and regenerate all"
+    },
+    "update.force.colors": {
+      "zh": "清除已有色调数据并全部重新提取",
+      "en": "Clear existing color data and re-extract all"
+    },
+    "update.force.image_search": {
+      "zh": "清除已有特征索引并全量重建",
+      "en": "Clear the existing feature index and fully rebuild it"
+    },
+    "update.force.video_search": {
+      "zh": "清除已有视频帧索引并全量重建",
+      "en": "Clear the existing video-frame index and fully rebuild it"
+    },
+    "update.force.current": {
+      "zh": "完全重建当前任务",
+      "en": "Fully rebuild the current task"
+    },
+    "impact.dimension.thumbnail": {
+      "zh": "缩略图",
+      "en": "Thumbnail"
+    },
+    "impact.dimension.tags_wd": {
+      "zh": "标签·动漫(WD)",
+      "en": "Tags · Anime (WD)"
+    },
+    "impact.dimension.tags_ram": {
+      "zh": "标签·通用(RAM)",
+      "en": "Tags · General (RAM)"
+    },
+    "impact.dimension.color": {
+      "zh": "色调",
+      "en": "Color"
+    },
+    "impact.dimension.scene": {
+      "zh": "场景",
+      "en": "Scene"
+    },
+    "impact.dimension.search": {
+      "zh": "搜索/Embedding",
+      "en": "Search / Embedding"
+    },
+    "impact.dimension.face": {
+      "zh": "人脸",
+      "en": "Face"
+    },
+    "impact.dimension.llm": {
+      "zh": "LLM描述",
+      "en": "LLM description"
+    },
+    "impact.hint.thumbnail": {
+      "zh": "图片预览图。改变最短边/质量后，旧缩略图会显示为冲突。",
+      "en": "Image previews. Existing thumbnails become stale after changing the shortest edge or quality."
+    },
+    "impact.hint.tags_wd": {
+      "zh": "WD 动漫标签。输入源可自由选择原图或缩略图。",
+      "en": "WD anime tags. The input may be the original image or thumbnail."
+    },
+    "impact.hint.tags_ram": {
+      "zh": "RAM 通用标签。输入源可自由选择原图或缩略图。",
+      "en": "RAM general tags. The input may be the original image or thumbnail."
+    },
+    "impact.hint.color": {
+      "zh": "主色调。输入源可自由选择原图或缩略图。",
+      "en": "Dominant colors. The input may be the original image or thumbnail."
+    },
+    "impact.hint.scene": {
+      "zh": "Places365 场景分类。输入源可自由选择原图或缩略图。",
+      "en": "Places365 scene classification. The input may be the original image or thumbnail."
+    },
+    "impact.hint.search": {
+      "zh": "以图搜图 embedding。输入源可自由选择原图或缩略图。",
+      "en": "Image-search embedding. The input may be the original image or thumbnail."
+    },
+    "impact.hint.face": {
+      "zh": "人脸检测/识别。输入源可自由选择原图或缩略图。",
+      "en": "Face detection and recognition. The input may be the original image or thumbnail."
+    },
+    "impact.hint.llm": {
+      "zh": "LLM 描述。输入源可自由选择原图或缩略图。",
+      "en": "LLM description. The input may be the original image or thumbnail."
+    },
+    "impact.source.original": {
+      "zh": "原图",
+      "en": "Original"
+    },
+    "impact.source.thumbnail": {
+      "zh": "缩略图",
+      "en": "Thumbnail"
+    },
+    "impact.source_hint": {
+      "zh": "选择这个维度读取原图还是缩略图",
+      "en": "Choose whether this dimension reads the original image or thumbnail"
+    },
+    "impact.save_source_failed": {
+      "zh": "保存输入源失败: {message}",
+      "en": "Failed to save input source: {message}"
+    },
+    "impact.scope_hint": {
+      "zh": "跳过=不动这个维度 · 仅冲突=只重做旧参数的 · 冲突+未生成=没做过的也一起补 · 全部=不管新旧全部重来",
+      "en": "Skip = leave unchanged · Stale only = redo old parameters · Stale + missing = also fill missing results · All = redo everything"
+    },
+    "impact.scope.skip": {
+      "zh": "跳过",
+      "en": "Skip"
+    },
+    "impact.scope.stale": {
+      "zh": "仅冲突",
+      "en": "Stale only"
+    },
+    "impact.scope.stale_missing": {
+      "zh": "冲突+未生成",
+      "en": "Stale + missing"
+    },
+    "impact.scope.all": {
+      "zh": "全部",
+      "en": "All"
+    },
+    "impact.select_scope_first": {
+      "zh": "请先为要重做的维度选择范围（默认已选「冲突+未生成」）",
+      "en": "Select a scope for at least one dimension to rerun (the default is Stale + missing)."
+    },
+    "converge.already_running": {
+      "zh": "收敛任务已在运行中",
+      "en": "A convergence task is already running"
+    },
+    "converge.running": {
+      "zh": "收敛中",
+      "en": "Converging"
+    },
+    "converge.completed": {
+      "zh": "收敛完成",
+      "en": "Convergence completed"
+    },
+    "converge.plan": {
+      "zh": " · 计划 {plan}",
+      "en": " · Plan {plan}"
+    },
+    "converge.progress": {
+      "zh": "{progress}{plan}",
+      "en": "{progress}{plan}"
+    },
+    "converge.cancelling": {
+      "zh": "正在取消…（当前文件完成后停止）",
+      "en": "Cancelling… (stops after the current file)"
+    },
+    "update.video_search_title": {
+      "zh": "以图搜视频独立帧索引",
+      "en": "Independent frame index for video search"
+    },
+    "update.video_search_button": {
+      "zh": "&#x1F3AC; 搜视频",
+      "en": "&#x1F3AC; Video Search"
+    },
+    "update.all_tasks": {
+      "zh": "📋 全部更新（扫描 → 缩略图 → 标签 → 色调 → 搜图 → 搜视频 → 伪装）",
+      "en": "📋 Update All (Scan → Thumbnails → Tags → Colors → Image Search → Video Search → Integrity)"
+    },
+    "update.force_warning": {
+      "zh": "危险操作：{detail}。需要连续输入 3 次 yes。",
+      "en": "Dangerous operation: {detail}. You must enter yes three times."
+    },
+    "update.force_unsupported": {
+      "zh": "当前任务不支持完全重建",
+      "en": "The current task does not support a full rebuild"
+    },
+    "update.resume_hint": {
+      "zh": "点击「断点续传」只处理未完成/过期",
+      "en": "Resume processes only unfinished or stale items"
+    },
+    "update.task_cancelled": {
+      "zh": "⚠️ 任务已取消",
+      "en": "⚠️ Task cancelled"
+    },
+    "update.force_confirm": {
+      "zh": "完全重建当前任务会执行：{detail}。继续请输入 yes。",
+      "en": "A full rebuild will: {detail}. Enter yes to continue."
+    },
+    "update.task_success": {
+      "zh": "✅ {task} 完成",
+      "en": "✅ {task} completed"
+    },
+    "update.task_failed": {
+      "zh": "❌ {task} 失败",
+      "en": "❌ {task} failed"
+    },
+    "update.all_success": {
+      "zh": "✅ 全部更新完成",
+      "en": "✅ All updates completed"
+    },
+    "update.all_with_errors": {
+      "zh": "⚠️ 更新完成（{errors} 项失败）",
+      "en": "⚠️ Updates completed ({errors} failed)"
+    },
+    "update.elapsed": {
+      "zh": "{state} · 耗时 {duration}",
+      "en": "{state} · Elapsed {duration}"
+    },
+    "update.video_progress": {
+      "zh": "{stage} · 候选 {candidate} · 编码 {encoded}{current}",
+      "en": "{stage} · Candidates {candidate} · Encoded {encoded}{current}"
+    },
+    "update.result.scan": {
+      "zh": "新增 {added}, 删除 {deleted}",
+      "en": "Added {added}, removed {deleted}"
+    },
+    "update.result.success_images": {
+      "zh": "成功 {success}/{total} 张",
+      "en": "Succeeded {success}/{total} images"
+    },
+    "update.result.queued_images": {
+      "zh": "{count} 张排队",
+      "en": "{count} images queued"
+    },
+    "update.result.updated": {
+      "zh": "更新 {count} 条",
+      "en": "Updated {count}"
+    },
+    "update.result.processed_images": {
+      "zh": "处理 {count} 张",
+      "en": "Processed {count} images"
+    },
+    "update.result.search_source_exceptions": {
+      "zh": "{indexed} 张已入索引，{excluded} 个异常源文件未入索引",
+      "en": "{indexed} indexed; {excluded} source exceptions not indexed"
+    },
+    "update.result.added": {
+      "zh": "新增 {count}",
+      "en": "Added {count}"
+    },
+    "update.result.mode_added": {
+      "zh": "{mode} · 新增 {count}",
+      "en": "{mode} · Added {count}"
+    },
+    "build.action.build": {
+      "zh": "建库",
+      "en": "Build"
+    },
+    "build.action.rebuild": {
+      "zh": "重建",
+      "en": "Rebuild"
+    },
+    "build.build_database": {
+      "zh": "🏗️ 建库",
+      "en": "🏗️ Build Database"
+    },
+    "build.rebuild_database": {
+      "zh": "⚠️ 重建数据库",
+      "en": "⚠️ Rebuild Database"
+    },
+    "build.preview_first": {
+      "zh": "先预览计划，再按需开始",
+      "en": "Preview the plan before starting"
+    },
+    "build.submitted": {
+      "zh": "✅ {task} 已提交",
+      "en": "✅ {task} submitted"
+    },
+    "faces.no_hidden_people": {
+      "zh": "没有隐藏的人物",
+      "en": "No hidden people"
+    },
+    "faces.empty_scan_first": {
+      "zh": "暂无人物，请先执行人脸扫描",
+      "en": "No people yet. Run a face scan first."
+    },
+    "faces.load_more": {
+      "zh": "加载更多（{shown}/{total}）",
+      "en": "Load more ({shown}/{total})"
+    },
+    "faces.rename": {
+      "zh": "✏️ 重命名",
+      "en": "✏️ Rename"
+    },
+    "faces.merge_into": {
+      "zh": "🔀 合并到…",
+      "en": "🔀 Merge into…"
+    },
+    "faces.unhide": {
+      "zh": "👁️ 取消隐藏",
+      "en": "👁️ Unhide"
+    },
+    "faces.hide": {
+      "zh": "🙈 隐藏人物",
+      "en": "🙈 Hide person"
+    },
+    "faces.delete_person": {
+      "zh": "🗑️ 删除人物",
+      "en": "🗑️ Delete person"
+    },
+    "faces.delete_person_confirm": {
+      "zh": "确定要删除人物「{name}」吗？\n该人物关联的人脸将变为未分组状态。",
+      "en": "Delete person \"{name}\"?\nFaces linked to this person will become ungrouped."
+    },
+    "faces.toggle_hidden": {
+      "zh": "显示/隐藏 被隐藏的人物",
+      "en": "Show or hide hidden people"
+    },
+    "faces.show_hidden_people": {
+      "zh": "显示被隐藏的人物",
+      "en": "Show hidden people"
+    },
+    "faces.hide_hidden_people": {
+      "zh": "隐藏已隐藏的人物",
+      "en": "Hide hidden people"
+    },
+    "faces.no_merge_targets": {
+      "zh": "没有其他人物可以合并",
+      "en": "There are no other people to merge into"
+    },
+    "faces.merge_picker_title": {
+      "zh": "选择要合并到的目标人物\n「{name}」的所有人脸将合并到目标",
+      "en": "Choose the target person\nAll faces from \"{name}\" will be merged into the target"
+    },
+    "faces.merge_confirm": {
+      "zh": "确认将「{source}」合并到「{target}」？\n合并后「{source}」将被删除。",
+      "en": "Merge \"{source}\" into \"{target}\"?\n\"{source}\" will be deleted after the merge."
+    },
+    "faces.merge_failed": {
+      "zh": "合并失败",
+      "en": "Merge failed"
+    },
+    "faces.merge_failed_message": {
+      "zh": "合并失败: {message}",
+      "en": "Merge failed: {message}"
+    },
+    "faces.recluster": {
+      "zh": "🔄 重新聚类",
+      "en": "🔄 Recluster"
+    },
+    "faces.recluster_confirm": {
+      "zh": "确定要重新聚类吗？\n\n将用新参数重新分组全部人脸。\n手动命名过的人物名字会自动恢复。",
+      "en": "Recluster all faces?\n\nAll faces will be regrouped with the new parameters.\nManually assigned person names will be restored automatically."
+    },
+    "faces.reclustering": {
+      "zh": "🔄 重新聚类中...",
+      "en": "🔄 Reclustering..."
+    },
+    "faces.saving_and_reclustering": {
+      "zh": "正在保存参数并重新聚类...",
+      "en": "Saving parameters and reclustering..."
+    },
+    "faces.saved_reclustering": {
+      "zh": "参数已保存，正在重新聚类...",
+      "en": "Parameters saved. Reclustering..."
+    },
+    "faces.recluster_submitted": {
+      "zh": "已提交后台 CLI 重新聚类任务",
+      "en": "Background CLI reclustering task submitted"
+    },
+    "faces.recluster_submit_failed": {
+      "zh": "重新聚类提交失败: {message}",
+      "en": "Failed to submit reclustering: {message}"
+    },
+    "faces.cluster_failed": {
+      "zh": "聚类失败: {message}",
+      "en": "Clustering failed: {message}"
+    },
+    "faces.full_rebuild_confirm": {
+      "zh": "完全重建人脸会重新处理全部图片的人脸记录并重新聚类。继续请输入 yes。",
+      "en": "A full face rebuild reprocesses face records for every image and reclusters them. Enter yes to continue."
+    },
+    "faces.full_rebuild_starting": {
+      "zh": "正在启动人脸完全重建...",
+      "en": "Starting full face rebuild..."
+    },
+    "faces.scan_starting": {
+      "zh": "正在启动人脸扫描...",
+      "en": "Starting face scan..."
+    },
+    "faces.scan_failed": {
+      "zh": "扫描失败: {message}",
+      "en": "Scan failed: {message}"
+    },
+    "faces.scan_done_clustering": {
+      "zh": "扫描完成! 共检测到 {count} 张人脸，正在聚类...",
+      "en": "Scan complete! Detected {count} faces. Clustering..."
+    },
+    "faces.all_done": {
+      "zh": "全部完成! 聚类生成 {count} 个人物",
+      "en": "All done! Clustering created {count} people"
+    },
+    "faces.unrecognized": {
+      "zh": "未识别",
+      "en": "Unrecognized"
+    },
+    "faces.current_person": {
+      "zh": "当前: {name}",
+      "en": "Current: {name}"
+    },
+    "faces.unrecognized_face": {
+      "zh": "未识别的人脸",
+      "en": "Unrecognized face"
+    },
+    "faces.assign_to": {
+      "zh": "👤 指派到…",
+      "en": "👤 Assign to…"
+    },
+    "faces.create_and_assign": {
+      "zh": "➕ 新建人物并指派",
+      "en": "➕ Create person and assign"
+    },
+    "faces.delete_face": {
+      "zh": "🗑️ 删除此人脸",
+      "en": "🗑️ Delete this face"
+    },
+    "faces.no_people_assign": {
+      "zh": "暂无人物，请先扫描或新建人物",
+      "en": "No people yet. Scan or create a person first."
+    },
+    "faces.assign_picker_title": {
+      "zh": "选择要指派到的人物",
+      "en": "Choose a person to assign"
+    },
+    "faces.assign_failed": {
+      "zh": "指派失败",
+      "en": "Assignment failed"
+    },
+    "faces.assign_failed_message": {
+      "zh": "指派失败: {message}",
+      "en": "Assignment failed: {message}"
+    },
+    "faces.new_person_prompt": {
+      "zh": "请输入新人物的名字:",
+      "en": "Enter a name for the new person:"
+    },
+    "faces.create_failed": {
+      "zh": "创建人物失败",
+      "en": "Failed to create person"
+    },
+    "faces.operation_failed": {
+      "zh": "操作失败: {message}",
+      "en": "Operation failed: {message}"
+    },
+    "faces.delete_face_confirm": {
+      "zh": "确定要删除这张人脸记录吗？\n（不会删除原始图片）",
+      "en": "Delete this face record?\n(The original image will not be deleted.)"
+    },
+    "faces.delete_failed": {
+      "zh": "删除失败",
+      "en": "Delete failed"
+    },
+    "faces.search_people": {
+      "zh": "🔍 搜索人物…",
+      "en": "🔍 Search people…"
+    },
+    "faces.no_matches": {
+      "zh": "无匹配人物",
+      "en": "No matching people"
+    },
+    "faces.image_count": {
+      "zh": "{count} 张",
+      "en": "{count} images"
+    },
+    "common.collapse": {
+      "zh": "收起",
+      "en": "Collapse"
+    },
+    "common.search": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "common.retry": {
+      "zh": "重试",
+      "en": "Retry"
+    },
+    "common.loading": {
+      "zh": "加载中...",
+      "en": "Loading..."
+    },
+    "common.load_failed": {
+      "zh": "加载失败",
+      "en": "Loading failed"
+    },
+    "search.mode.image": {
+      "zh": "以图搜图",
+      "en": "Image Search"
+    },
+    "search.mode.video_image": {
+      "zh": "以图搜视频",
+      "en": "Video Search"
+    },
+    "search.placeholder.image": {
+      "zh": "先选择“以图搜图”，再拖拽图片或点击 📷 选择图片",
+      "en": "Select Image Search, then drop an image or click 📷 to choose one"
+    },
+    "search.placeholder.video": {
+      "zh": "先选择“以图搜视频”，再拖拽图片或点击 📷 选择图片",
+      "en": "Select Video Search, then drop an image or click 📷 to choose one"
+    },
+    "search.placeholder.color": {
+      "zh": "点击下方色块选择颜色...",
+      "en": "Choose a color swatch below..."
+    },
+    "search.placeholder.text": {
+      "zh": "输入搜索关键词...",
+      "en": "Enter search terms..."
+    },
+    "search.select_visual_mode_explicit": {
+      "zh": "请先显式选择“以图搜图”或“以图搜视频”",
+      "en": "Explicitly select Image Search or Video Search first"
+    },
+    "search.select_visual_mode": {
+      "zh": "请先选择“以图搜图”或“以图搜视频”模式",
+      "en": "Select Image Search or Video Search first"
+    },
+    "search.searching_images": {
+      "zh": "正在搜索相似图片...",
+      "en": "Searching for similar images..."
+    },
+    "search.searching_videos": {
+      "zh": "正在搜索相似视频...",
+      "en": "Searching for similar videos..."
+    },
+    "search.select_before_drop": {
+      "zh": "拖拽前请先选择“以图搜图”或“以图搜视频”模式",
+      "en": "Select Image Search or Video Search before dropping an image"
+    },
+    "search.images_found": {
+      "zh": "找到 {count} 张相似图片",
+      "en": "Found {count} similar images"
+    },
+    "search.no_similar_images": {
+      "zh": "未找到相似图片",
+      "en": "No similar images found"
+    },
+    "search.retry_with_image": {
+      "zh": "{message}，可拖入其他图片重试",
+      "en": "{message}. Drop another image to retry."
+    },
+    "search.failed_retry": {
+      "zh": "搜索失败，请重试",
+      "en": "Search failed. Try again."
+    },
+    "search.videos_found": {
+      "zh": "找到 {count} 个相似视频",
+      "en": "Found {count} similar videos"
+    },
+    "search.no_similar_videos": {
+      "zh": "未找到相似视频",
+      "en": "No similar videos found"
+    },
+    "search.color": {
+      "zh": "颜色:",
+      "en": "Color:"
+    },
+    "search.common_colors": {
+      "zh": "常用颜色",
+      "en": "Common colors"
+    },
+    "search.select_color": {
+      "zh": "选择 {color}",
+      "en": "Select {color}"
+    },
+    "search.similarity": {
+      "zh": "相似度:",
+      "en": "Similarity:"
+    },
+    "search.color_request_failed": {
+      "zh": "色调搜索请求失败 ({status})",
+      "en": "Color search request failed ({status})"
+    },
+    "search.no_color_images": {
+      "zh": "未找到 {color} 色调的图片（可能需要先更新文件库提取色调）",
+      "en": "No images with color {color} were found (you may need to update the library and extract colors first)"
+    },
+    "search.color_summary": {
+      "zh": "色调搜索: {color} · {total} 张",
+      "en": "Color search: {color} · {total} images"
+    },
+    "search.close_color": {
+      "zh": "关闭色调搜索",
+      "en": "Close color search"
+    },
+    "viewer.video_loading": {
+      "zh": "视频加载中…",
+      "en": "Loading video…"
+    },
+    "viewer.video_failed": {
+      "zh": "视频加载失败",
+      "en": "Video failed to load"
+    },
+    "viewer.image_loading": {
+      "zh": "图片加载中…",
+      "en": "Loading image…"
+    },
+    "viewer.image_failed": {
+      "zh": "图片加载失败",
+      "en": "Image failed to load"
+    },
+    "viewer.image_too_large": {
+      "zh": "该图 {width}×{height}（约 {megapixels} 百万像素，文件 {size}）超出浏览器解码上限，无法在页面内显示",
+      "en": "This image is {width}×{height} (~{megapixels} megapixels, {size}) and exceeds the browser decode limit, so it cannot be shown here"
+    },
+    "viewer.image_too_large_hint": {
+      "zh": "可下载原图后用系统看图工具打开；文件本身完好，未被修改",
+      "en": "Download the original and open it in a desktop viewer; the file itself is untouched"
+    },
+    "viewer.download_original": {
+      "zh": "下载原图",
+      "en": "Download original"
+    },
+    "viewer.original_loading": {
+      "zh": "原图载入中…",
+      "en": "Loading full image…"
+    },
+    "viewer.file_info": {
+      "zh": "文件信息",
+      "en": "File information"
+    },
+    "viewer.full_path": {
+      "zh": "完整路径",
+      "en": "Full path"
+    },
+    "viewer.description": {
+      "zh": "文件描述",
+      "en": "File description"
+    },
+    "viewer.delete_description": {
+      "zh": "删除描述",
+      "en": "Delete description"
+    },
+    "viewer.generate_llm_description": {
+      "zh": "生成 LLM 描述",
+      "en": "Generate LLM description"
+    },
+    "viewer.regenerate_llm_description": {
+      "zh": "重新生成 LLM 描述",
+      "en": "Regenerate LLM description"
+    },
+    "viewer.generating_llm_description": {
+      "zh": "正在生成 LLM 描述...",
+      "en": "Generating LLM description..."
+    },
+    "viewer.resize_height": {
+      "zh": "拖拽调整高度",
+      "en": "Drag to resize height"
+    },
+    "viewer.no_description": {
+      "zh": "暂无描述",
+      "en": "No description"
+    },
+    "viewer.generating": {
+      "zh": "生成中...",
+      "en": "Generating..."
+    },
+    "viewer.llm_not_configured": {
+      "zh": "LLM 未配置",
+      "en": "LLM is not configured"
+    },
+    "viewer.generation_failed": {
+      "zh": "生成失败",
+      "en": "Generation failed"
+    },
+    "viewer.rotate_counterclockwise": {
+      "zh": "逆时针旋转",
+      "en": "Rotate counterclockwise"
+    },
+    "viewer.rotate_clockwise": {
+      "zh": "顺时针旋转",
+      "en": "Rotate clockwise"
+    },
+    "viewer.slideshow": {
+      "zh": "幻灯片 (Space)",
+      "en": "Slideshow (Space)"
+    },
+    "viewer.slideshow_interval": {
+      "zh": "自定义幻灯片间隔（秒）",
+      "en": "Custom slideshow interval (seconds)"
+    },
+    "viewer.seconds_unit": {
+      "zh": "秒",
+      "en": "s"
+    },
+    "viewer.locate": {
+      "zh": "在新窗口中定位此文件",
+      "en": "Locate this file in a new window"
+    },
+    "viewer.toggle_info": {
+      "zh": "显示/隐藏信息面板",
+      "en": "Show or hide information panel"
+    },
+    "viewer.info": {
+      "zh": "信息",
+      "en": "Info"
+    },
+    "viewer.fullscreen": {
+      "zh": "全屏 (F)",
+      "en": "Fullscreen (F)"
+    },
+    "app.title": {
+      "zh": "AISmart Image V15 - 智能图库",
+      "en": "AISmart Image V15 - Smart Gallery"
+    },
+    "nav.sidebar": {
+      "zh": "侧边栏",
+      "en": "Sidebar"
+    },
+    "nav.home_title": {
+      "zh": "返回首页（重置所有筛选）",
+      "en": "Return home and reset all filters"
+    },
+    "nav.home": {
+      "zh": "首页",
+      "en": "Home"
+    },
+    "search.mode_label": {
+      "zh": "搜索模式",
+      "en": "Search mode"
+    },
+    "search.mode.filename": {
+      "zh": "文件名搜索",
+      "en": "Filename Search"
+    },
+    "search.mode.description": {
+      "zh": "描述搜索",
+      "en": "Description Search"
+    },
+    "search.mode.color": {
+      "zh": "色调搜索",
+      "en": "Color Search"
+    },
+    "filter.type.all": {
+      "zh": "全部",
+      "en": "All"
+    },
+    "filter.type.image": {
+      "zh": "🖼 图片",
+      "en": "🖼 Images"
+    },
+    "filter.type.video": {
+      "zh": "🎬 视频",
+      "en": "🎬 Videos"
+    },
+    "filter.ext.trigger": {
+      "zh": "全部格式 ▾",
+      "en": "All formats ▾"
+    },
+    "filter.ext.select_all": {
+      "zh": "全选",
+      "en": "Select all"
+    },
+    "filter.ext.clear": {
+      "zh": "清空",
+      "en": "Clear"
+    },
+    "filter.ext.apply": {
+      "zh": "应用",
+      "en": "Apply"
+    },
+    "filter.clear_title": {
+      "zh": "清除所有筛选",
+      "en": "Clear all filters"
+    },
+    "filter.clear": {
+      "zh": "✕ 清除",
+      "en": "✕ Clear"
+    },
+    "layout.label": {
+      "zh": "布局切换",
+      "en": "Layout"
+    },
+    "layout.waterfall": {
+      "zh": "瀑布流",
+      "en": "Waterfall"
+    },
+    "layout.grid": {
+      "zh": "宫格",
+      "en": "Grid"
+    },
+    "layout.timeline": {
+      "zh": "时间流",
+      "en": "Timeline"
+    },
+    "sort.label": {
+      "zh": "排序方式",
+      "en": "Sort order"
+    },
+    "sort.filename_asc": {
+      "zh": "文件名 A→Z",
+      "en": "Filename A→Z"
+    },
+    "sort.filename_desc": {
+      "zh": "文件名 Z→A",
+      "en": "Filename Z→A"
+    },
+    "sort.date_desc": {
+      "zh": "日期 新→旧",
+      "en": "Date newest→oldest"
+    },
+    "sort.date_asc": {
+      "zh": "日期 旧→新",
+      "en": "Date oldest→newest"
+    },
+    "sort.size_desc": {
+      "zh": "大小 大→小",
+      "en": "Size largest→smallest"
+    },
+    "sort.size_asc": {
+      "zh": "大小 小→大",
+      "en": "Size smallest→largest"
+    },
+    "sort.resolution_desc": {
+      "zh": "分辨率 高→低",
+      "en": "Resolution high→low"
+    },
+    "sort.resolution_asc": {
+      "zh": "分辨率 低→高",
+      "en": "Resolution low→high"
+    },
+    "toolbar.update_all_title": {
+      "zh": "依次执行全部更新任务",
+      "en": "Run every update task in order"
+    },
+    "toolbar.update_all": {
+      "zh": "↻ 全部",
+      "en": "↻ All"
+    },
+    "toolbar.scan_title": {
+      "zh": "扫描文件变化（新增/删除检测）",
+      "en": "Scan file changes (additions and removals)"
+    },
+    "toolbar.scan": {
+      "zh": "🔍 扫描",
+      "en": "🔍 Scan"
+    },
+    "toolbar.thumbnail_title": {
+      "zh": "为缺失的文件生成缩略图",
+      "en": "Generate missing thumbnails"
+    },
+    "toolbar.thumbnail": {
+      "zh": "🖼 缩略图",
+      "en": "🖼 Thumbnails"
+    },
+    "toolbar.description_title": {
+      "zh": "加载描述文件 + 全文检索索引",
+      "en": "Load descriptions and the full-text index"
+    },
+    "toolbar.description": {
+      "zh": "📝 描述",
+      "en": "📝 Descriptions"
+    },
+    "toolbar.colors_title": {
+      "zh": "提取图片主色调",
+      "en": "Extract dominant image colors"
+    },
+    "toolbar.colors": {
+      "zh": "🎨 色调",
+      "en": "🎨 Colors"
+    },
+    "toolbar.image_search_title": {
+      "zh": "以图搜图 CLIP 特征索引",
+      "en": "CLIP feature index for image search"
+    },
+    "toolbar.image_search": {
+      "zh": "🔍 搜图",
+      "en": "🔍 Image Search"
+    },
+    "toolbar.integrity_title": {
+      "zh": "检测伪装扩展名文件",
+      "en": "Detect files with disguised extensions"
+    },
+    "toolbar.integrity": {
+      "zh": "🛡 伪装",
+      "en": "🛡 Integrity"
+    },
+    "toolbar.build_title": {
+      "zh": "统一建库：扫描、处理、监控可控",
+      "en": "Unified library build with controlled scan, process, and monitor stages"
+    },
+    "toolbar.build": {
+      "zh": "🏗 建库",
+      "en": "🏗 Build"
+    },
+    "toolbar.rebuild_title": {
+      "zh": "覆盖式重建数据库：必须备份并输入三次 yes",
+      "en": "Destructive database rebuild: backup and enter yes three times"
+    },
+    "toolbar.rebuild": {
+      "zh": "⚠ 重建",
+      "en": "⚠ Rebuild"
+    },
+    "toolbar.batch_description_title": {
+      "zh": "为全库缺失项批量生成 LLM 描述",
+      "en": "Generate missing LLM descriptions for the library"
+    },
+    "toolbar.batch_description": {
+      "zh": "📝 批量生成 LLM 描述",
+      "en": "📝 Batch LLM Descriptions"
+    },
+    "toolbar.batch_tag_title": {
+      "zh": "批量 WD Tagger 自动打标",
+      "en": "Run WD Tagger in batches"
+    },
+    "toolbar.batch_tag": {
+      "zh": "⚡ 批量打标",
+      "en": "⚡ Batch Tags"
+    },
+    "toolbar.face_scan_title": {
+      "zh": "批量人脸识别扫描",
+      "en": "Run face recognition in batches"
+    },
+    "toolbar.face_scan": {
+      "zh": "👤 人脸扫描",
+      "en": "👤 Face Scan"
+    },
+    "theme.toggle": {
+      "zh": "切换主题",
+      "en": "Change theme"
+    },
+    "panels.transparency": {
+      "zh": "透明度",
+      "en": "Transparency"
+    },
+    "panels.horizontal_scroll": {
+      "zh": "浮动面板横向滚动",
+      "en": "Scroll floating panels horizontally"
+    },
+    "panels.transparency_label": {
+      "zh": "面板背景透明度",
+      "en": "Panel background transparency"
+    },
+    "panels.transparency_hint": {
+      "zh": "统一调整所有浮动面板：0% 不透明，100% 背景全透明；文字和按钮保持清晰。",
+      "en": "Applies to all floating panels: 0% opaque, 100% transparent background. Text and buttons stay visible."
+    },
+    "theme.select": {
+      "zh": "选择设计风格",
+      "en": "Choose design style"
+    },
+    "theme.mode_toggle": {
+      "zh": "切换黑夜 / 白昼模式",
+      "en": "Toggle Dark / Light mode"
+    },
+    "theme.atmosphere_title": {
+      "zh": "氛围色调",
+      "en": "Atmosphere"
+    },
+    "theme.atmo_motion_title": {
+      "zh": "开启/关闭缓慢动态流光",
+      "en": "Toggle slow dynamic aura drift"
+    },
+    "theme.atmo_random_title": {
+      "zh": "随机切换氛围色调",
+      "en": "Randomize atmosphere"
+    },
+    "theme.atmo_aurora": {
+      "zh": "极光",
+      "en": "Aurora"
+    },
+    "theme.atmo_magma": {
+      "zh": "熔岩",
+      "en": "Magma"
+    },
+    "theme.atmo_cyber_neon": {
+      "zh": "赛博霓虹",
+      "en": "Cyber Neon"
+    },
+    "theme.atmo_sakura": {
+      "zh": "樱雾",
+      "en": "Sakura"
+    },
+    "theme.atmo_emerald": {
+      "zh": "翡翠",
+      "en": "Emerald"
+    },
+    "theme.atmo_sunset": {
+      "zh": "落日",
+      "en": "Sunset"
+    },
+    "theme.accent_title": {
+      "zh": "主题强调色",
+      "en": "Accent color"
+    },
+    "theme.accent_default": {
+      "zh": "恢复当前风格默认色",
+      "en": "Reset to style default"
+    },
+    "theme.accent_custom": {
+      "zh": "自定义主题色",
+      "en": "Custom accent color"
+    },
+    "theme.glass_transparency": {
+      "zh": "透明度",
+      "en": "Transparency"
+    },
+    "theme.glass_blur": {
+      "zh": "磨砂模糊度",
+      "en": "Frosted blur"
+    },
+    "theme.surface_relief": {
+      "zh": "浮雕深度",
+      "en": "Relief depth"
+    },
+    "theme.surface_metal_sheen": {
+      "zh": "拉丝光泽",
+      "en": "Brushed sheen"
+    },
+    "theme.surface_paper_grain": {
+      "zh": "纸张肌理",
+      "en": "Paper grain"
+    },
+    "theme.surface_hud_glow": {
+      "zh": "HUD 辉光",
+      "en": "HUD glow"
+    },
+    "theme.glass_preset_opaque": {
+      "zh": "实心",
+      "en": "Opaque"
+    },
+    "theme.glass_preset_tinted": {
+      "zh": "着色",
+      "en": "Tinted"
+    },
+    "theme.glass_preset_clear": {
+      "zh": "通透",
+      "en": "Clear"
+    },
+    "theme.glass_reset_title": {
+      "zh": "点击恢复默认",
+      "en": "Click to reset default"
+    },
+    "theme.liquid_glass": {
+      "zh": "🫧 液态玻璃",
+      "en": "🫧 Liquid Glass"
+    },
+    "theme.swiss_flat": {
+      "zh": "📐 瑞士极简 · 扁平",
+      "en": "📐 Swiss Flat"
+    },
+    "theme.skeuo_modern": {
+      "zh": "🎛️ 新拟物 · 实体",
+      "en": "🎛️ Tactile Skeuomorphic"
+    },
+    "theme.retro_98": {
+      "zh": "🕹️ 经典复古 · 98",
+      "en": "🕹️ Retro 98 Bevel"
+    },
+    "theme.darkroom_pro": {
+      "zh": "🎞️ 器材暗房 · 金属",
+      "en": "🎞️ Darkroom Pro"
+    },
+    "theme.paper_album": {
+      "zh": "📖 艺术纸质相册",
+      "en": "📖 Paper Album"
+    },
+    "theme.cyber_hud": {
+      "zh": "🖥️ 赛博 HUD 终端",
+      "en": "🖥️ Cyber HUD"
+    },
+    "toolbar.ops_center": {
+      "zh": "⚙️ 任务中心 ▾",
+      "en": "⚙️ Tasks ▾"
+    },
+    "toolbar.ops_center_title": {
+      "zh": "图库更新、AI 批处理与算力节点",
+      "en": "Library updates, AI batch tasks & compute nodes"
+    },
+    "toolbar.ops_group_update": {
+      "zh": "图库更新与维护",
+      "en": "Library Maintenance"
+    },
+    "toolbar.ops_group_ai": {
+      "zh": "AI 批量处理",
+      "en": "AI Batch Processing"
+    },
+    "toolbar.ops_group_cluster": {
+      "zh": "集群与算力",
+      "en": "Compute Cluster"
+    },
+    "compute.title": {
+      "zh": "计算节点",
+      "en": "Compute Nodes"
+    },
+    "compute.create_pairing": {
+      "zh": "创建配对包",
+      "en": "Create Pairing"
+    },
+    "compute.refresh": {
+      "zh": "刷新",
+      "en": "Refresh"
+    },
+    "compute.column.node": {
+      "zh": "节点",
+      "en": "Node"
+    },
+    "compute.column.status": {
+      "zh": "状态",
+      "en": "Status"
+    },
+    "compute.column.endpoint": {
+      "zh": "端点",
+      "en": "Endpoint"
+    },
+    "compute.column.gpu": {
+      "zh": "GPU",
+      "en": "GPU"
+    },
+    "compute.column.load": {
+      "zh": "负载",
+      "en": "Load"
+    },
+    "compute.column.capabilities": {
+      "zh": "能力",
+      "en": "Capabilities"
+    },
+    "compute.column.image_digest": {
+      "zh": "镜像摘要",
+      "en": "Image Digest"
+    },
+    "compute.column.model_version": {
+      "zh": "模型版本",
+      "en": "Model Version"
+    },
+    "compute.column.error": {
+      "zh": "错误",
+      "en": "Error"
+    },
+    "compute.column.action": {
+      "zh": "操作",
+      "en": "Action"
+    },
+    "compute.empty": {
+      "zh": "没有已配对的计算节点",
+      "en": "No compute nodes are paired"
+    },
+    "compute.state.enabled": {
+      "zh": "已启用",
+      "en": "Enabled"
+    },
+    "compute.state.disabled": {
+      "zh": "已禁用",
+      "en": "Disabled"
+    },
+    "compute.action.enable": {
+      "zh": "启用",
+      "en": "Enable"
+    },
+    "compute.action.disable": {
+      "zh": "禁用",
+      "en": "Disable"
+    },
+    "compute.count": {
+      "zh": "{count} 个计算节点",
+      "en": "{count} compute nodes"
+    },
+    "compute.loading": {
+      "zh": "正在加载计算节点",
+      "en": "Loading compute nodes"
+    },
+    "compute.load_failed": {
+      "zh": "无法加载计算节点",
+      "en": "Unable to load compute nodes"
+    },
+    "compute.enabling": {
+      "zh": "正在启用 {node}",
+      "en": "Enabling {node}"
+    },
+    "compute.disabling": {
+      "zh": "正在禁用 {node}",
+      "en": "Disabling {node}"
+    },
+    "compute.enable_failed": {
+      "zh": "无法启用 {node}",
+      "en": "Unable to enable {node}"
+    },
+    "compute.disable_failed": {
+      "zh": "无法禁用 {node}",
+      "en": "Unable to disable {node}"
+    },
+    "compute.pairing_creating": {
+      "zh": "正在创建配对包",
+      "en": "Creating pairing package"
+    },
+    "compute.pairing_created": {
+      "zh": "配对包已创建",
+      "en": "Pairing package created"
+    },
+    "compute.pairing_failed": {
+      "zh": "无法创建配对包",
+      "en": "Unable to create pairing package"
+    },
+    "compute.policy.title": {
+      "zh": "算力执行策略（支持弱 NAS 卸载到外部 CPU/GPU）",
+      "en": "Compute Execution Policy (NAS to Remote CPU/GPU Offload)"
+    },
+    "compute.policy.mode_label": {
+      "zh": "全局执行模式",
+      "en": "Global Execution Mode"
+    },
+    "compute.policy.mode_local": {
+      "zh": "仅本地执行（Local）",
+      "en": "Local Only"
+    },
+    "compute.policy.mode_remote_preferred": {
+      "zh": "优先远程算力，离线降级本地（Remote Preferred）",
+      "en": "Remote Preferred (Fallback to Local)"
+    },
+    "compute.policy.mode_remote_only": {
+      "zh": "仅远程算力，绝不消耗本机/NAS CPU（Remote Only）",
+      "en": "Remote Only (Never Burn NAS CPU)"
+    },
+    "compute.policy.mode_inherit": {
+      "zh": "跟随全局",
+      "en": "Inherit Global"
+    },
+    "compute.policy.allow_lan_http": {
+      "zh": "允许局域网私有网段 HTTP 算力节点（仅限 192.168/10/172.16/Tailscale/本地回环，严禁公网 HTTP）",
+      "en": "Allow LAN private-subnet HTTP workers (RFC1918/Tailscale/loopback only; public HTTP blocked)"
+    },
+    "compute.policy.prefer_nvenc": {
+      "zh": "远程视频转码优先使用 NVIDIA NVENC 硬件加速（失败自动回退 x264）",
+      "en": "Prefer NVIDIA NVENC hardware acceleration for remote video transcode (auto fallback x264)"
+    },
+    "compute.policy.tuning_label": {
+      "zh": "并发与提速调优（保存后热生效）",
+      "en": "Concurrency & Speed Tuning (Hot-Effective)"
+    },
+    "compute.policy.concurrency": {
+      "zh": "远程并发批次数 (1-64)",
+      "en": "Concurrent Batches (1-64)"
+    },
+    "compute.policy.batch_size": {
+      "zh": "单批图片张数 (1-128)",
+      "en": "Images per Batch (1-128)"
+    },
+    "compute.policy.video_batch_size": {
+      "zh": "单批视频数 (1-32)",
+      "en": "Videos per Batch (1-32)"
+    },
+    "compute.policy.cpu_threads": {
+      "zh": "Worker CPU 线程数 (0=自动)",
+      "en": "Worker CPU Threads (0=Auto)"
+    },
+    "compute.policy.avif_speed": {
+      "zh": "缩略图 AVIF 编码速度",
+      "en": "Thumbnail AVIF Speed"
+    },
+    "compute.policy.avif_speed_6": {
+      "zh": "6 · 高压缩（原默认，较慢）",
+      "en": "6 · Compact (Legacy Default)"
+    },
+    "compute.policy.avif_speed_8": {
+      "zh": "8 · 均衡极速（推荐 ~3×）",
+      "en": "8 · Balanced Fast (~3×)"
+    },
+    "compute.policy.avif_speed_10": {
+      "zh": "10 · 极限最快（~5×）",
+      "en": "10 · Max Speed (~5×)"
+    },
+    "compute.policy.workloads_label": {
+      "zh": "按任务精细调度（支持 CPU / 指定 GPU 卡号 / 节点绑定 / 独立并发）",
+      "en": "Per-Workload Routing (CPU / GPU IDs / Node Pin / Concurrency)"
+    },
+    "compute.policy.advanced_show": {
+      "zh": "展开设备与并发自定义",
+      "en": "Show Device & Tuning Overrides"
+    },
+    "compute.policy.advanced_hide": {
+      "zh": "收起高级自定义",
+      "en": "Hide Advanced Overrides"
+    },
+    "compute.policy.device_label": {
+      "zh": "计算设备",
+      "en": "Device"
+    },
+    "compute.policy.device_auto": {
+      "zh": "自动（跟随节点配额）",
+      "en": "Auto (Node Pool)"
+    },
+    "compute.policy.device_cpu": {
+      "zh": "仅 CPU",
+      "en": "CPU Only"
+    },
+    "compute.policy.device_gpu": {
+      "zh": "仅 GPU（启用卡并行）",
+      "en": "GPU Only (Parallel)"
+    },
+    "compute.policy.device_custom": {
+      "zh": "指定 GPU 卡号",
+      "en": "Specific GPU IDs"
+    },
+    "compute.policy.gpu_ids_placeholder": {
+      "zh": "卡号如 0,1 或 0-9",
+      "en": "IDs e.g. 0,1 or 0-9"
+    },
+    "compute.policy.node_label": {
+      "zh": "目标节点",
+      "en": "Target Node"
+    },
+    "compute.policy.node_auto": {
+      "zh": "自动多机均衡",
+      "en": "Auto Load Balance"
+    },
+    "compute.policy.wl_concurrency": {
+      "zh": "并发 (0=继承)",
+      "en": "Conc. (0=Inherit)"
+    },
+    "compute.policy.wl_batch": {
+      "zh": "批大小 (0=继承)",
+      "en": "Batch (0=Inherit)"
+    },
+    "compute.policy.invalid_gpu_ids": {
+      "zh": "GPU 卡号格式无效，请输入如 0,1 或 0-9",
+      "en": "Invalid GPU IDs format; use e.g. 0,1 or 0-9"
+    },
+    "compute.policy.save": {
+      "zh": "保存策略并生效",
+      "en": "Save Policy"
+    },
+    "compute.policy.saved": {
+      "zh": "算力策略已保存并立即生效",
+      "en": "Compute policy saved and applied"
+    },
+    "compute.policy.save_failed": {
+      "zh": "保存算力策略失败",
+      "en": "Failed to save compute policy"
+    },
+    "compute.workload.thumbnail": {
+      "zh": "缩略图与视频封面",
+      "en": "Thumbnails & Video Covers"
+    },
+    "compute.workload.color": {
+      "zh": "主色调提取",
+      "en": "Dominant Colors"
+    },
+    "compute.workload.video_transcode": {
+      "zh": "视频实时转码",
+      "en": "Live Video Transcode"
+    },
+    "compute.workload.search": {
+      "zh": "以图搜图特征",
+      "en": "Image Search Embeddings"
+    },
+    "compute.workload.video_search": {
+      "zh": "以图搜视频抽帧与特征",
+      "en": "Video Search Indexing"
+    },
+    "compute.workload.wd": {
+      "zh": "WD14 自动打标",
+      "en": "WD14 Auto Tagging"
+    },
+    "compute.workload.ram": {
+      "zh": "RAM++ 通用打标",
+      "en": "RAM++ General Tagging"
+    },
+    "compute.workload.scene": {
+      "zh": "Places365 场景打标",
+      "en": "Places365 Scene Tagging"
+    },
+    "compute.workload.face": {
+      "zh": "InsightFace 人脸检测",
+      "en": "InsightFace Detection"
+    },
+    "compute.workload.face_cluster": {
+      "zh": "人脸聚类",
+      "en": "Face Clustering"
+    },
+    "compute.lan.title": {
+      "zh": "添加局域网 / HTTPS 算力节点（配合本机 start_worker.bat 使用）",
+      "en": "Add LAN / HTTPS Compute Node (for PC start_worker.bat)"
+    },
+    "compute.lan.node_id": {
+      "zh": "节点名称",
+      "en": "Node ID"
+    },
+    "compute.lan.node_id_placeholder": {
+      "zh": "例如：home-pc-t10",
+      "en": "e.g. home-pc-t10"
+    },
+    "compute.lan.endpoint": {
+      "zh": "节点地址",
+      "en": "Endpoint URL"
+    },
+    "compute.lan.endpoint_placeholder": {
+      "zh": "例如：http://192.168.1.100:8790 或 https://...",
+      "en": "e.g. http://192.168.1.100:8790 or https://..."
+    },
+    "compute.lan.access_key": {
+      "zh": "访问密钥（不回显、不入库明文）",
+      "en": "Access Key (never displayed or stored in DB)"
+    },
+    "compute.lan.access_key_placeholder": {
+      "zh": "粘贴 Worker 启动生成的密钥",
+      "en": "Paste worker access key"
+    },
+    "compute.lan.priority": {
+      "zh": "优先级",
+      "en": "Priority"
+    },
+    "compute.lan.add_btn": {
+      "zh": "测试连通并添加节点",
+      "en": "Test & Add Node"
+    },
+    "compute.lan.adding": {
+      "zh": "正在握手验证节点 {node}...",
+      "en": "Probing and adding node {node}..."
+    },
+    "compute.lan.added": {
+      "zh": "节点 {node} 已添加（延迟 {ms} ms）",
+      "en": "Node {node} added ({ms} ms)"
+    },
+    "compute.lan.add_failed": {
+      "zh": "添加节点失败：{reason}",
+      "en": "Failed to add node: {reason}"
+    },
+    "compute.action.probe": {
+      "zh": "测速",
+      "en": "Probe"
+    },
+    "compute.action.remove": {
+      "zh": "移除",
+      "en": "Remove"
+    },
+    "compute.probing": {
+      "zh": "正在测试节点 {node}...",
+      "en": "Probing node {node}..."
+    },
+    "compute.probe_ok": {
+      "zh": "节点 {node} 在线（延迟 {ms} ms）",
+      "en": "Node {node} online ({ms} ms)"
+    },
+    "compute.probe_failed": {
+      "zh": "节点 {node} 离线或不可达：{reason}",
+      "en": "Node {node} unreachable: {reason}"
+    },
+    "compute.removing": {
+      "zh": "正在移除节点 {node}...",
+      "en": "Removing node {node}..."
+    },
+    "compute.removed": {
+      "zh": "已移除节点 {node}",
+      "en": "Removed node {node}"
+    },
+    "compute.remove_failed": {
+      "zh": "移除节点 {node} 失败",
+      "en": "Failed to remove node {node}"
+    },
+    "compute.remove_confirm": {
+      "zh": "确定移除计算节点 {node} 及其本地密钥文件吗？",
+      "en": "Remove compute node {node} and its local key file?"
+    },
+    "compute.column.hardware": {
+      "zh": "硬件（CPU / GPU）",
+      "en": "Hardware (CPU / GPU)"
+    },
+    "compute.column.role": {
+      "zh": "角色",
+      "en": "Role"
+    },
+    "compute.action.configure": {
+      "zh": "配额",
+      "en": "Quota"
+    },
+    "compute.node_cfg.title": {
+      "zh": "节点 {node} 硬件配额（保存即热生效，支持多卡自由勾选）",
+      "en": "Hardware Quota for {node} (Hot-Effective)"
+    },
+    "compute.node_cfg.cpu_threads": {
+      "zh": "节点 CPU 线程数 (0=跟随全局, 1-128)",
+      "en": "Node CPU Threads (0=Global, 1-128)"
+    },
+    "compute.node_cfg.max_concurrency": {
+      "zh": "节点并发权重上限 (0=按卡数自动, 1-64)",
+      "en": "Max Node Concurrency (0=Auto by GPUs, 1-64)"
+    },
+    "compute.node_cfg.gpus_label": {
+      "zh": "允许图库使用的 GPU 显卡（留空全选 = 全部可用卡自动并行；全不选 = 该节点仅跑 CPU）",
+      "en": "Allowed GPUs for Gallery (all selected = parallel multi-GPU; none = CPU-only on this node)"
+    },
+    "compute.node_cfg.select_all_gpus": {
+      "zh": "全选 GPU",
+      "en": "All GPUs"
+    },
+    "compute.node_cfg.cpu_only_mode": {
+      "zh": "仅 CPU（禁用 GPU）",
+      "en": "CPU Only (No GPU)"
+    },
+    "compute.node_cfg.manual_gpus": {
+      "zh": "手动指定卡号（可选，如 0-9 或 1,3,5）",
+      "en": "Manual GPU IDs (optional, e.g. 0-9 or 1,3,5)"
+    },
+    "compute.node_cfg.no_gpus_detected": {
+      "zh": "该节点未探测到 CUDA 显卡（仅 CPU 模式）",
+      "en": "No CUDA GPUs detected on this node (CPU only)"
+    },
+    "compute.node_cfg.save": {
+      "zh": "保存节点配额",
+      "en": "Save Node Quota"
+    },
+    "compute.node_cfg.reset": {
+      "zh": "恢复默认",
+      "en": "Reset Defaults"
+    },
+    "compute.node_cfg.saved": {
+      "zh": "节点 {node} 硬件配额已生效",
+      "en": "Hardware quota saved for {node}"
+    },
+    "compute.node_cfg.save_failed": {
+      "zh": "保存节点 {node} 配额失败：{reason}",
+      "en": "Failed to save quota for {node}: {reason}"
+    },
+    "compute.node_cfg.cpu_only_tag": {
+      "zh": "仅 CPU",
+      "en": "CPU Only"
+    },
+    "compute.node_cfg.gpu_summary": {
+      "zh": "{count} 张 GPU",
+      "en": "{count} GPUs"
+    },
+    "compute.node_cfg.gpu_chip": {
+      "zh": "GPU {id} · {name}{mem}",
+      "en": "GPU {id} · {name}{mem}"
+    },
+    "sidebar.favorites": {
+      "zh": "♥ 收藏 (",
+      "en": "♥ Favorites ("
+    },
+    "sidebar.people": {
+      "zh": "▶ 👤 人物",
+      "en": "▶ 👤 People"
+    },
+    "sidebar.folders": {
+      "zh": "▶ 文件目录",
+      "en": "▶ Folders"
+    },
+    "panels.toggle_sidebar": {
+      "zh": "收起/展开侧边栏",
+      "en": "Collapse or expand sidebar"
+    },
+    "panels.toggle_timeline": {
+      "zh": "收起/展开时间线",
+      "en": "Collapse or expand timeline"
+    },
+    "gallery.no_files": {
+      "zh": "暂无文件",
+      "en": "No files"
+    },
+    "timeline.title": {
+      "zh": "时间线",
+      "en": "Timeline"
+    },
+    "pagination.first": {
+      "zh": "首页",
+      "en": "First page"
+    },
+    "pagination.previous": {
+      "zh": "上一页",
+      "en": "Previous page"
+    },
+    "pagination.initial": {
+      "zh": "第 1 页 / 共 1 页",
+      "en": "Page 1 / 1"
+    },
+    "pagination.next": {
+      "zh": "下一页",
+      "en": "Next page"
+    },
+    "pagination.last": {
+      "zh": "末页",
+      "en": "Last page"
+    },
+    "pagination.jump": {
+      "zh": "跳转",
+      "en": "Go to"
+    },
+    "pagination.page_unit": {
+      "zh": "页",
+      "en": "page"
+    },
+    "pagination.go": {
+      "zh": "跳转",
+      "en": "GO"
+    },
+    "pagination.per_page": {
+      "zh": "每页",
+      "en": "Per page"
+    },
+    "pagination.item_unit": {
+      "zh": "张",
+      "en": "items"
+    },
+    "pagination.total_initial": {
+      "zh": "共 0 个文件",
+      "en": "0 files total"
+    },
+    "batch.description.title": {
+      "zh": "📝 LLM 描述生成",
+      "en": "📝 LLM Description Generation"
+    },
+    "batch.description.selected_starting": {
+      "zh": "正在启动所选 {count} 个文件的 LLM 描述任务...",
+      "en": "Starting LLM descriptions for {count} selected files..."
+    },
+    "batch.description.queued": {
+      "zh": "已加入队列：第 {position} 批（{count} 个文件），当前批完成后自动开始",
+      "en": "Queued as batch #{position} ({count} files); it starts automatically when the current batch finishes"
+    },
+    "batch.description.merged": {
+      "zh": "已并入当前批次：{count} 个文件加入共享并发，立即由空闲线程处理",
+      "en": "Merged into the running batch: {count} files joined the shared concurrency pool"
+    },
+    "batch.description.inflight": {
+      "zh": "在途请求:",
+      "en": "In-flight:"
+    },
+    "batch.description.queue_pending": {
+      "zh": "⏳ 队列中：还有 {count} 批等待运行",
+      "en": "⏳ Queue: {count} batch(es) waiting"
+    },
+    "batch.description.already_running_hint": {
+      "zh": "已有批量任务在运行，本次选择未加入队列；请等当前批完成后再试",
+      "en": "A batch task is already running and this selection was not queued; retry after it finishes"
+    },
+    "batch.stats.total_files": {
+      "zh": "全部文件:",
+      "en": "All files:"
+    },
+    "batch.stats.selected_files": {
+      "zh": "所选文件:",
+      "en": "Selected files:"
+    },
+    "batch.stats.total_images": {
+      "zh": "全部图片:",
+      "en": "All images:"
+    },
+    "batch.description.already_done": {
+      "zh": "已有描述:",
+      "en": "Described:"
+    },
+    "batch.stats.pending": {
+      "zh": "待处理:",
+      "en": "Pending:"
+    },
+    "batch.stats.progress": {
+      "zh": "本次进度:",
+      "en": "Run progress:"
+    },
+    "batch.stats.success": {
+      "zh": "✓ 成功",
+      "en": "✓ Success"
+    },
+    "batch.stats.failed": {
+      "zh": "✗ 失败",
+      "en": "✗ Failed"
+    },
+    "batch.description.current_tokens": {
+      "zh": "本次Token:",
+      "en": "Run tokens:"
+    },
+    "batch.description.total_tokens": {
+      "zh": "累计Token:",
+      "en": "Total tokens:"
+    },
+    "batch.description.not_started": {
+      "zh": "尚未开始",
+      "en": "Not started"
+    },
+    "batch.resume_hint": {
+      "zh": "断点续传：只处理未完成/过期；完全重建请点右侧危险按钮。",
+      "en": "Resume processes only unfinished or stale items. Use the dangerous button on the right for a full rebuild."
+    },
+    "batch.resume": {
+      "zh": "▶ 断点续传",
+      "en": "▶ Resume"
+    },
+    "batch.cancel": {
+      "zh": "■ 取消",
+      "en": "■ Cancel"
+    },
+    "batch.description.full_rebuild_title": {
+      "zh": "危险操作：覆盖已有 AI 描述，重新生成全部文件描述。需要连续输入 3 次 yes。",
+      "en": "Dangerous: overwrite existing AI descriptions and regenerate every file. Enter yes three times."
+    },
+    "batch.description.full_rebuild": {
+      "zh": "⚠ 完全重建描述",
+      "en": "⚠ Rebuild All Descriptions"
+    },
+    "batch.tags.title": {
+      "zh": "⚡ 批量自动打标",
+      "en": "⚡ Batch Auto Tagging"
+    },
+    "batch.tags.already_done": {
+      "zh": "已打标:",
+      "en": "Tagged:"
+    },
+    "batch.tags.start_hint": {
+      "zh": "点击开始进行批量打标",
+      "en": "Start batch tagging"
+    },
+    "batch.tags.resume_hint": {
+      "zh": "断点续传：仅处理 WD 与 RAM++ 未完成或过期的工作。",
+      "en": "Resume processes only unfinished or stale WD and RAM++ work."
+    },
+    "batch.faces.title": {
+      "zh": "👤 人脸识别扫描",
+      "en": "👤 Face Recognition Scan"
+    },
+    "batch.faces.already_done": {
+      "zh": "已扫描:",
+      "en": "Scanned:"
+    },
+    "batch.faces.pending": {
+      "zh": "待扫描:",
+      "en": "Pending scan:"
+    },
+    "batch.faces.faces": {
+      "zh": "👤 人脸",
+      "en": "👤 Faces"
+    },
+    "batch.faces.errors": {
+      "zh": "✗ 错误",
+      "en": "✗ Errors"
+    },
+    "batch.faces.start_hint": {
+      "zh": "点击开始进行人脸扫描",
+      "en": "Start the face scan"
+    },
+    "batch.faces.resume_hint": {
+      "zh": "断点续传：只处理未完成/过期的人脸任务；重新聚类只重分组，不清扫描结果。",
+      "en": "Resume processes only unfinished or stale face tasks. Reclustering changes groups without clearing scan results."
+    },
+    "batch.faces.full_rebuild_title": {
+      "zh": "危险操作：重新处理全部图片的人脸记录，并重新聚类。需要连续输入 3 次 yes。",
+      "en": "Dangerous: reprocess face records for every image and recluster. Enter yes three times."
+    },
+    "batch.faces.full_rebuild": {
+      "zh": "⚠ 完全重建人脸",
+      "en": "⚠ Rebuild All Faces"
+    },
+    "faces.config.title": {
+      "zh": "聚类参数调节",
+      "en": "Clustering Parameters"
+    },
+    "faces.config.cluster_threshold": {
+      "zh": "聚类阈值",
+      "en": "Cluster threshold"
+    },
+    "faces.config.cluster_help_before": {
+      "zh": "DBSCAN 余弦相似度下限｜推荐",
+      "en": "DBSCAN cosine similarity minimum | Recommended"
+    },
+    "faces.config.cluster_help_after": {
+      "zh": "｜↑ 更严格（同一人可能拆组）｜↓ 更宽松（不同人可能混组）",
+      "en": " | ↑ Stricter (one person may split) | ↓ Looser (different people may merge)"
+    },
+    "faces.config.match_threshold": {
+      "zh": "匹配阈值",
+      "en": "Match threshold"
+    },
+    "faces.config.match_help_before": {
+      "zh": "新脸匹配已有人物的相似度下限｜推荐",
+      "en": "Similarity minimum for matching a new face to an existing person | Recommended"
+    },
+    "faces.config.match_help_after": {
+      "zh": "｜↑ 不易匹配（建新人物多）｜↓ 易匹配（归入旧人物多）",
+      "en": " | ↑ Harder to match (more new people) | ↓ Easier to match (more existing assignments)"
+    },
+    "faces.config.min_samples": {
+      "zh": "最少样本",
+      "en": "Minimum samples"
+    },
+    "faces.config.samples_help_before": {
+      "zh": "DBSCAN 最少样本数｜推荐",
+      "en": "DBSCAN minimum samples | Recommended"
+    },
+    "faces.config.samples_help_after": {
+      "zh": "｜1=单张人脸也建人物｜2+=减少零散人物",
+      "en": " | 1 = create a person from one face | 2+ = reduce isolated people"
+    },
+    "faces.recluster_title": {
+      "zh": "清空所有人物分组，用新参数重新聚类",
+      "en": "Clear all person groups and recluster with the new parameters"
+    },
+    "update.panel.title": {
+      "zh": "⚙️ 更新任务",
+      "en": "⚙️ Update Tasks"
+    },
+    "update.ready": {
+      "zh": "就绪",
+      "en": "Ready"
+    },
+    "update.start_hint": {
+      "zh": "点击「开始」执行任务",
+      "en": "Select Start to run the task"
+    },
+    "update.resume_mode": {
+      "zh": "断点续传：默认只处理未完成/过期；完全重建请点下方危险按钮。",
+      "en": "Resume processes unfinished or stale items by default. Use the dangerous button below for a full rebuild."
+    },
+    "update.short_edge": {
+      "zh": "最短边",
+      "en": "Shortest edge"
+    },
+    "update.quality": {
+      "zh": "质量",
+      "en": "Quality"
+    },
+    "update.resume_title": {
+      "zh": "断点续传：只补未完成/过期。要全量重跑必须点完全重建当前任务。",
+      "en": "Resume fills unfinished or stale items only. Use Rebuild Current Task for a full rerun."
+    },
+    "update.full_rebuild_title": {
+      "zh": "危险操作：完全重建当前任务。需要连续输入 3 次 yes。",
+      "en": "Dangerous: fully rebuild the current task. Enter yes three times."
+    },
+    "update.full_rebuild": {
+      "zh": "⚠ 完全重建当前任务",
+      "en": "⚠ Rebuild Current Task"
+    },
+    "build.stage": {
+      "zh": "阶段",
+      "en": "Stage"
+    },
+    "build.stage.all": {
+      "zh": "全部",
+      "en": "all"
+    },
+    "build.stage.original_fanout": {
+      "zh": "原图扇出",
+      "en": "original-fanout"
+    },
+    "build.stage.tags": {
+      "zh": "标签",
+      "en": "tags"
+    },
+    "build.schedule": {
+      "zh": "调度",
+      "en": "Schedule"
+    },
+    "build.schedule.hdd_readonce": {
+      "zh": "硬盘单次读取",
+      "en": "hdd-readonce"
+    },
+    "build.schedule.serial": {
+      "zh": "串行",
+      "en": "serial"
+    },
+    "build.schedule.parallel": {
+      "zh": "并行",
+      "en": "parallel"
+    },
+    "build.scan": {
+      "zh": "扫描",
+      "en": "scan"
+    },
+    "build.process": {
+      "zh": "处理",
+      "en": "process"
+    },
+    "build.monitor": {
+      "zh": "监控",
+      "en": "monitor"
+    },
+    "build.reset_db": {
+      "zh": "重置数据库",
+      "en": "reset-db"
+    },
+    "build.backup_db": {
+      "zh": "备份数据库",
+      "en": "backup-db"
+    },
+    "build.preview": {
+      "zh": "📋 预览计划",
+      "en": "📋 Preview Plan"
+    },
+    "impact.current": {
+      "zh": "最新",
+      "en": "Current"
+    },
+    "impact.current_legend": {
+      "zh": "=按当前设置生成 · ",
+      "en": "=generated with current settings · "
+    },
+    "impact.stale": {
+      "zh": "冲突",
+      "en": "Stale"
+    },
+    "impact.stale_legend": {
+      "zh": "=旧参数需重做 · ",
+      "en": "=old parameters require rerun · "
+    },
+    "impact.missing": {
+      "zh": "未生成",
+      "en": "Missing"
+    },
+    "impact.missing_legend": {
+      "zh": "=还没做",
+      "en": "=not generated yet"
+    },
+    "impact.header.dimension": {
+      "zh": "维度",
+      "en": "Dimension"
+    },
+    "impact.header.source": {
+      "zh": "输入源",
+      "en": "Input source"
+    },
+    "impact.header.source_title": {
+      "zh": "这个维度读取原图还是缩略图",
+      "en": "Whether this dimension reads originals or thumbnails"
+    },
+    "impact.current_title": {
+      "zh": "用当前设置生成的，不用动",
+      "en": "Generated with current settings; no action needed"
+    },
+    "impact.stale_title": {
+      "zh": "旧参数生成的，需要重做",
+      "en": "Generated with old parameters; needs rerun"
+    },
+    "impact.missing_title": {
+      "zh": "还没有生成过",
+      "en": "Not generated yet"
+    },
+    "impact.header.scope": {
+      "zh": "重做范围",
+      "en": "Rerun scope"
+    },
+    "impact.header.scope_title": {
+      "zh": "给每个维度选择这次要重做哪些文件",
+      "en": "Choose which files to rerun for each dimension"
+    },
+    "impact.query_hint": {
+      "zh": "点击「查询影响」",
+      "en": "Select Query Impact"
+    },
+    "impact.converge_hint": {
+      "zh": "「冲突+未生成」=默认收敛目标 · 重做标签会自动先补依赖的当前缩略图。",
+      "en": "Stale + missing is the default convergence target. Tag reruns first fill required current thumbnails."
+    },
+    "impact.query_title": {
+      "zh": "改完上面的最短边/质量后点这里，看每个维度有多少文件需要重做",
+      "en": "After changing shortest edge or quality, query how many files each dimension must rerun"
+    },
+    "impact.query": {
+      "zh": "🔍 查询影响",
+      "en": "🔍 Query Impact"
+    },
+    "impact.parallel_quick_start": {
+      "zh": "⚡ 并行极速收敛",
+      "en": "⚡ Parallel Quick Converge"
+    },
+    "impact.parallel_quick_start_title": {
+      "zh": "一键将所有非 LLM 待处理维度设为「冲突+未生成」并启动三路并行极速收敛（关闭网页后台仍继续运行）",
+      "en": "Auto-select Stale + missing for every actionable non-LLM dimension and start 3-lane parallel convergence (continues on server if tab closes)"
+    },
+    "converge.start_title": {
+      "zh": "按右边「重做范围」选的，只重新生成需要的文件；做完上面表里的「冲突」就会变成 0（缩略图和标签都会自动处理）",
+      "en": "Regenerate only files selected by rerun scope; completed stale counts become zero and required thumbnails and tags are handled automatically"
+    },
+    "converge.start": {
+      "zh": "▶ 开始收敛",
+      "en": "▶ Start Convergence"
+    },
+    "converge.cancel": {
+      "zh": "✖ 取消",
+      "en": "✖ Cancel"
+    },
+    "converge.cancel_title": {
+      "zh": "停止收敛（手上这个文件做完就停）",
+      "en": "Stop convergence after the current file finishes"
+    },
+    "viewer.previous": {
+      "zh": "上一张 (←)",
+      "en": "Previous (←)"
+    },
+    "viewer.next": {
+      "zh": "下一张 (→)",
+      "en": "Next (→)"
+    },
+    "viewer.resize_width": {
+      "zh": "拖拽调整宽度",
+      "en": "Drag to resize width"
+    },
+    "tags.adult_notice": {
+      "zh": "⚠ 本组包含成人内容（裸露/性行为等），仅限 18 岁以上用户浏览",
+      "en": "⚠ Adult content (nudity / sexual acts). 18+ only"
+    },
+    "toolbar.llm_settings": {
+      "zh": "🤖 LLM 设置",
+      "en": "🤖 LLM Settings"
+    },
+    "toolbar.llm_settings_title": {
+      "zh": "配置 LLM 提供商、模型和思考参数",
+      "en": "Configure LLM providers, models, and reasoning"
+    },
+    "llm.settings.title": {
+      "zh": "🤖 LLM 提供商与模型",
+      "en": "🤖 LLM Providers and Models"
+    },
+    "llm.settings.note": {
+      "zh": "配置按图库完全独立：提供商、参数、当前模型与提示词仅对本图库生效，互不影响。API Key 只保存在本机配置文件，接口不会返回明文。",
+      "en": "Configuration is fully per-library: providers, parameters, the active model and prompts apply only to this library. API keys stay in the local config file and are never returned by the API."
+    },
+    "llm.settings.usage": {
+      "zh": "使用方式：保存并设为当前后，打开单个图片/视频可生成或重新生成 LLM 描述；图库多选后可只为所选文件生成；顶栏“批量生成 LLM 描述”处理全库缺失项。",
+      "en": "Usage: save and activate the provider, then generate or regenerate an LLM description in a single-file viewer, generate only for selected gallery files, or use Batch LLM Descriptions for every missing library item."
+    },
+    "llm.settings.saved_profiles": {
+      "zh": "已配置的提供商",
+      "en": "Configured providers"
+    },
+    "llm.settings.new_provider": {
+      "zh": "新增",
+      "en": "New"
+    },
+    "llm.settings.import": {
+      "zh": "从其他图库导入",
+      "en": "Import from library"
+    },
+    "llm.settings.import_source_label": {
+      "zh": "图库 {name}",
+      "en": "Library {name}"
+    },
+    "llm.settings.import_unavailable": {
+      "zh": "导入不可用：本图库服务仍是旧版本，请重启后重试",
+      "en": "Import unavailable: this library's service runs an older version — restart it first"
+    },
+    "llm.settings.import_empty": {
+      "zh": "暂无其他图库的配置",
+      "en": "No other library has a configuration yet"
+    },
+    "llm.settings.import_confirm": {
+      "zh": "将从图库「{name}」导入整套 LLM 配置（提供商/参数/Key/当前模型/提示词）并覆盖本图库当前配置，确定？",
+      "en": "Import the whole LLM configuration (providers/parameters/key/active model/prompts) from library \"{name}\" and overwrite this library's current configuration?"
+    },
+    "llm.settings.import_success": {
+      "zh": "已从图库「{name}」导入配置。",
+      "en": "Configuration imported from library \"{name}\"."
+    },
+    "llm.settings.import_failed": {
+      "zh": "导入失败",
+      "en": "Import failed"
+    },
+    "llm.settings.catalog": {
+      "zh": "官方提供商目录",
+      "en": "Official provider catalog"
+    },
+    "llm.settings.refresh": {
+      "zh": "↻ 在线刷新",
+      "en": "↻ Refresh online"
+    },
+    "llm.settings.catalog_search": {
+      "zh": "搜索 OpenCode 官方提供商",
+      "en": "Search official OpenCode providers"
+    },
+    "llm.settings.provider_id": {
+      "zh": "提供商 ID",
+      "en": "Provider ID"
+    },
+    "llm.settings.display_name": {
+      "zh": "显示名称",
+      "en": "Display name"
+    },
+    "llm.settings.base_url": {
+      "zh": "OpenAI 兼容 Base URL",
+      "en": "OpenAI-compatible Base URL"
+    },
+    "llm.settings.api_key": {
+      "zh": "API Key",
+      "en": "API Key"
+    },
+    "llm.settings.api_key_placeholder": {
+      "zh": "留空则保留现有 Key",
+      "en": "Leave blank to retain the existing key"
+    },
+    "llm.settings.clear_key": {
+      "zh": "清除已保存的 Key",
+      "en": "Clear saved key"
+    },
+    "llm.settings.model": {
+      "zh": "视觉模型",
+      "en": "Vision model"
+    },
+    "llm.settings.model_placeholder": {
+      "zh": "选择或手动输入模型名",
+      "en": "Choose or enter a model name"
+    },
+    "llm.settings.model_open": {
+      "zh": "展开模型列表",
+      "en": "Open model list"
+    },
+    "llm.settings.models_empty": {
+      "zh": "没有匹配的模型；仍可手动输入模型名",
+      "en": "No matching models; you can still enter a model name"
+    },
+    "llm.settings.refresh_models": {
+      "zh": "↻ 刷新模型列表",
+      "en": "↻ Refresh models"
+    },
+    "llm.settings.models_refreshing": {
+      "zh": "正在从该提供商获取最新模型...",
+      "en": "Fetching the latest models from this provider..."
+    },
+    "llm.settings.models_refreshed_key": {
+      "zh": "个模型已刷新并保存到本地（使用 API Key）",
+      "en": "models refreshed and cached locally (API key used)"
+    },
+    "llm.settings.models_refreshed_public": {
+      "zh": "个模型已刷新并保存到本地（无需 API Key）",
+      "en": "models refreshed and cached locally (no API key used)"
+    },
+    "llm.settings.models_cached": {
+      "zh": "个本地缓存模型",
+      "en": "locally cached models"
+    },
+    "llm.settings.models_refresh_failed": {
+      "zh": "刷新模型列表失败",
+      "en": "Failed to refresh models"
+    },
+    "llm.settings.models_required": {
+      "zh": "请先填写提供商 ID 和 Base URL。",
+      "en": "Enter a provider ID and Base URL first."
+    },
+    "llm.settings.model_parameters": {
+      "zh": "当前模型基础参数",
+      "en": "Current model parameters"
+    },
+    "llm.settings.refresh_model_parameters": {
+      "zh": "↻ 更新当前模型参数",
+      "en": "↻ Update current model parameters"
+    },
+    "llm.settings.model_parameters_catalog_refreshing": {
+      "zh": "正在在线同步 OpenCode 官方最新模型目录...",
+      "en": "Syncing the latest official OpenCode model catalog online..."
+    },
+    "llm.settings.model_parameters_catalog_failed": {
+      "zh": "OpenCode 官方目录在线更新失败",
+      "en": "Failed to update the official OpenCode catalog online"
+    },
+    "llm.settings.model_parameters_refreshing": {
+      "zh": "正在从该提供商更新当前模型参数...",
+      "en": "Updating the current model parameters from the provider..."
+    },
+    "llm.settings.model_parameters_refreshed": {
+      "zh": "：当前模型参数已更新并保存到本地。",
+      "en": ": current model parameters updated and cached locally."
+    },
+    "llm.settings.model_parameters_refreshed_latest": {
+      "zh": "：已从提供商与 OpenCode 官方最新目录更新参数并保存到本地。",
+      "en": ": parameters updated from the provider and latest official OpenCode catalog, then cached locally."
+    },
+    "llm.settings.model_parameters_missing": {
+      "zh": "：模型列表已更新，但提供商没有返回当前模型。",
+      "en": ": the model list was updated, but the provider did not return this model."
+    },
+    "llm.settings.model_parameters_unknown": {
+      "zh": "：已刷新，但提供商与本地官方目录均未返回该模型的基础参数。",
+      "en": ": refreshed, but neither the provider nor the local official catalog returned parameters for this model."
+    },
+    "llm.settings.model_parameters_unknown_latest": {
+      "zh": "：已同步 OpenCode 官方最新目录并刷新提供商，但双方均未返回该模型的基础参数。",
+      "en": ": synced the latest official OpenCode catalog and refreshed the provider, but neither returned parameters for this model."
+    },
+    "llm.settings.model_required": {
+      "zh": "请先选择或输入模型名。",
+      "en": "Choose or enter a model name first."
+    },
+    "llm.settings.reasoning": {
+      "zh": "思考等级",
+      "en": "Reasoning effort"
+    },
+    "llm.settings.qwen_thinking_switch": {
+      "zh": "Qwen 思考开关",
+      "en": "Qwen thinking switch"
+    },
+    "llm.settings.qwen_thinking_budget": {
+      "zh": "Qwen 思考预算 Token",
+      "en": "Qwen thinking budget tokens"
+    },
+    "llm.settings.qwen_thinking_budget_hint": {
+      "zh": "思考强度由 Token 预算直接控制；ModelScope 建议不低于 4096。",
+      "en": "Thinking strength is controlled directly by the token budget; ModelScope recommends at least 4096."
+    },
+    "llm.settings.thinking_adapter": {
+      "zh": "思考兼容方式",
+      "en": "Reasoning compatibility"
+    },
+    "llm.settings.max_tokens": {
+      "zh": "请求最大输出 Token",
+      "en": "Request maximum output tokens"
+    },
+    "llm.settings.temperature": {
+      "zh": "温度",
+      "en": "Temperature"
+    },
+    "llm.settings.max_image": {
+      "zh": "最长边",
+      "en": "Longest image side"
+    },
+    "llm.settings.image_input_mode": {
+      "zh": "输入图片源",
+      "en": "Image input source"
+    },
+    "llm.settings.image_input_original": {
+      "zh": "仅原图（最高精度）",
+      "en": "Original only (highest fidelity)"
+    },
+    "llm.settings.image_input_smart": {
+      "zh": "智能分流（缩略图优先，文字/长图回退原图）",
+      "en": "Smart (thumbnail first, original for text/tall)"
+    },
+    "llm.settings.image_input_thumbnail": {
+      "zh": "优先缩略图（最快最省 Token）",
+      "en": "Thumbnail first (fastest, fewest tokens)"
+    },
+    "llm.settings.concurrency": {
+      "zh": "图片并发",
+      "en": "Image concurrency"
+    },
+    "llm.settings.timeout": {
+      "zh": "图片超时（秒）",
+      "en": "Image timeout (seconds)"
+    },
+    "llm.settings.video_timeout": {
+      "zh": "视频超时（秒）",
+      "en": "Video timeout (seconds)"
+    },
+    "llm.settings.save": {
+      "zh": "保存提供商",
+      "en": "Save provider"
+    },
+    "llm.settings.test_multimodal": {
+      "zh": "测试多模态",
+      "en": "Test multimodal"
+    },
+    "llm.settings.test_multimodal_title": {
+      "zh": "实际发送一张内置测试图片，验证当前模型能否理解图片与文字；强制关闭思考、最多输出 32 Token，不保存描述",
+      "en": "Send one built-in test image to verify image-and-text understanding; reasoning is off, output is capped at 32 tokens, and no description is saved"
+    },
+    "llm.settings.test_invalid": {
+      "zh": "请先填写完整且有效的提供商配置。",
+      "en": "Complete the provider configuration with valid values first."
+    },
+    "llm.settings.testing_multimodal": {
+      "zh": "正在发送图片并验证模型识别结果...",
+      "en": "Sending an image and verifying the model response..."
+    },
+    "llm.settings.test_multimodal_result": {
+      "zh": "图片+文字",
+      "en": "Image + text"
+    },
+    "llm.settings.test_passed": {
+      "zh": "通过",
+      "en": "Passed"
+    },
+    "llm.settings.test_failed": {
+      "zh": "失败",
+      "en": "Failed"
+    },
+    "llm.settings.test_not_run": {
+      "zh": "未执行",
+      "en": "Not run"
+    },
+    "llm.settings.activate": {
+      "zh": "设为当前",
+      "en": "Set active"
+    },
+    "llm.settings.delete": {
+      "zh": "删除",
+      "en": "Delete"
+    },
+    "llm.settings.compatibility": {
+      "zh": "官方目录用于发现提供商与视觉模型；当前描述接口执行 OpenAI 兼容 Chat Completions。原生 Anthropic/Google 端点需后续适配，或使用其兼容网关。",
+      "en": "The official catalog discovers providers and vision models. Description generation currently executes OpenAI-compatible Chat Completions; native Anthropic/Google endpoints need a future adapter or a compatible gateway."
+    },
+    "llm.reasoning.off": {
+      "zh": "关闭",
+      "en": "Off"
+    },
+    "llm.reasoning.on": {
+      "zh": "开启",
+      "en": "On"
+    },
+    "llm.reasoning.minimal": {
+      "zh": "最小",
+      "en": "Minimal"
+    },
+    "llm.reasoning.low": {
+      "zh": "低",
+      "en": "Low"
+    },
+    "llm.reasoning.medium": {
+      "zh": "中",
+      "en": "Medium"
+    },
+    "llm.reasoning.high": {
+      "zh": "高",
+      "en": "High"
+    },
+    "llm.reasoning.xhigh": {
+      "zh": "极高",
+      "en": "Extra high"
+    },
+    "llm.reasoning.max": {
+      "zh": "最大",
+      "en": "Maximum"
+    },
+    "llm.capability.context": {
+      "zh": "模型上下文",
+      "en": "Model context"
+    },
+    "llm.capability.max_output": {
+      "zh": "模型最大输出",
+      "en": "Model maximum output"
+    },
+    "llm.capability.multimodal": {
+      "zh": "多模态",
+      "en": "Multimodal"
+    },
+    "llm.capability.reasoning": {
+      "zh": "思考能力",
+      "en": "Reasoning"
+    },
+    "llm.capability.reasoning_levels": {
+      "zh": "思考等级",
+      "en": "Reasoning levels"
+    },
+    "llm.capability.input_modalities": {
+      "zh": "输入模态",
+      "en": "Input modalities"
+    },
+    "llm.capability.output_modalities": {
+      "zh": "输出模态",
+      "en": "Output modalities"
+    },
+    "llm.capability.source": {
+      "zh": "能力来源",
+      "en": "Capability source"
+    },
+    "llm.capability.yes": {
+      "zh": "支持",
+      "en": "Supported"
+    },
+    "llm.capability.no": {
+      "zh": "不支持",
+      "en": "Not supported"
+    },
+    "llm.capability.unknown": {
+      "zh": "未知",
+      "en": "Unknown"
+    },
+    "llm.capability.toggle": {
+      "zh": "开关（关闭/开启）",
+      "en": "Toggle (off/on)"
+    },
+    "llm.capability.budget_tokens": {
+      "zh": "思考预算 Token",
+      "en": "Reasoning token budget"
+    },
+    "llm.capability.qwen_budget": {
+      "zh": "由 thinking_budget Token 控制",
+      "en": "Controlled by thinking_budget tokens"
+    },
+    "llm.capability.source.provider": {
+      "zh": "提供商实时接口",
+      "en": "Live provider API"
+    },
+    "llm.capability.source.official_catalog": {
+      "zh": "OpenCode 官方目录",
+      "en": "Official OpenCode catalog"
+    },
+    "llm.capability.source.provider+official": {
+      "zh": "提供商 + 官方目录",
+      "en": "Provider + official catalog"
+    },
+    "llm.capability.source.official_publisher_default": {
+      "zh": "OpenCode 发布者默认参数",
+      "en": "OpenCode publisher default"
+    },
+    "llm.thinking.none": {
+      "zh": "不传专用参数",
+      "en": "No provider-specific parameter"
+    },
+    "llm.thinking.openai": {
+      "zh": "OpenAI reasoning_effort",
+      "en": "OpenAI reasoning_effort"
+    },
+    "llm.thinking.qwen": {
+      "zh": "Qwen enable_thinking + thinking_budget",
+      "en": "Qwen enable_thinking + thinking_budget"
+    },
+    "llm.settings.loading": {
+      "zh": "正在加载 LLM 配置...",
+      "en": "Loading LLM settings..."
+    },
+    "llm.settings.load_failed": {
+      "zh": "加载失败",
+      "en": "Load failed"
+    },
+    "llm.settings.active": {
+      "zh": "当前",
+      "en": "Active"
+    },
+    "llm.settings.no_provider": {
+      "zh": "尚未配置提供商",
+      "en": "No provider configured"
+    },
+    "llm.settings.custom_name": {
+      "zh": "自定义提供商",
+      "en": "Custom provider"
+    },
+    "llm.settings.catalog_choose": {
+      "zh": "选择官方预设以填充 ID、名称、Base URL 和视觉模型",
+      "en": "Choose an official preset to fill ID, name, Base URL, and vision model"
+    },
+    "llm.settings.catalog_custom": {
+      "zh": "自定义 / 自部署（OpenAI 兼容）",
+      "en": "Custom / self-hosted (OpenAI-compatible)"
+    },
+    "llm.settings.catalog_custom_info": {
+      "zh": "自定义/自部署：填写 OpenAI 兼容 Base URL（需支持 GET /models 与 POST /chat/completions），API Key 可留空；模型可从刷新列表选择或手动输入，保存后配置会写入本地 profile JSON。",
+      "en": "Custom/self-hosted: enter an OpenAI-compatible Base URL (GET /models and POST /chat/completions), leave API Key blank if not needed, then refresh or enter the model ID manually. Saving writes the profile JSON locally."
+    },
+    "llm.settings.vision_models": {
+      "zh": "视觉模型",
+      "en": "vision models"
+    },
+    "llm.settings.catalog_cache": {
+      "zh": "在线缓存",
+      "en": "online cache"
+    },
+    "llm.settings.catalog_seed": {
+      "zh": "项目根目录 api.json",
+      "en": "project-root api.json"
+    },
+    "llm.settings.catalog_empty": {
+      "zh": "尚无目录，请在线刷新",
+      "en": "No catalog; refresh online"
+    },
+    "llm.settings.catalog_source": {
+      "zh": "目录来源",
+      "en": "Catalog source"
+    },
+    "llm.settings.transport_compatible": {
+      "zh": "可使用 OpenAI 兼容接口",
+      "en": "OpenAI-compatible endpoint supported"
+    },
+    "llm.settings.transport_custom": {
+      "zh": "需填写 OpenAI 兼容网关 Base URL",
+      "en": "Requires an OpenAI-compatible gateway Base URL"
+    },
+    "llm.settings.catalog_load_failed": {
+      "zh": "读取模型失败",
+      "en": "Failed to load models"
+    },
+    "llm.settings.required": {
+      "zh": "请填写提供商 ID、名称、Base URL 和模型。",
+      "en": "Provider ID, name, Base URL, and model are required."
+    },
+    "llm.settings.saved": {
+      "zh": "提供商已保存。",
+      "en": "Provider saved."
+    },
+    "llm.settings.save_failed": {
+      "zh": "保存失败",
+      "en": "Save failed"
+    },
+    "llm.settings.activated": {
+      "zh": "当前提供商已切换；后续任务会使用它。",
+      "en": "The active provider changed; future tasks will use it."
+    },
+    "llm.settings.activate_failed": {
+      "zh": "切换失败",
+      "en": "Activation failed"
+    },
+    "llm.settings.delete_confirm": {
+      "zh": "删除当前提供商？",
+      "en": "Delete this provider?"
+    },
+    "llm.settings.deleted": {
+      "zh": "提供商已删除。",
+      "en": "Provider deleted."
+    },
+    "llm.settings.delete_failed": {
+      "zh": "删除失败",
+      "en": "Delete failed"
+    },
+    "llm.settings.refreshing": {
+      "zh": "正在在线刷新官方目录...",
+      "en": "Refreshing the official catalog online..."
+    },
+    "llm.settings.refreshed": {
+      "zh": "官方目录已刷新并缓存。",
+      "en": "Official catalog refreshed and cached."
+    },
+    "llm.settings.refresh_failed": {
+      "zh": "在线刷新失败",
+      "en": "Online refresh failed"
+    },
+    "batch.description.provider_loading": {
+      "zh": "LLM 配置加载中...",
+      "en": "Loading LLM profile..."
+    },
+    "batch.description.provider": {
+      "zh": "本次 LLM",
+      "en": "LLM for this run"
+    },
+    "batch.description.provider_missing": {
+      "zh": "未找到活动 LLM 配置，请先打开「LLM 设置」配置。",
+      "en": "No active LLM profile; configure one in LLM Settings first."
+    },
+    "llm.settings.prompts": {
+      "zh": "描述提示词",
+      "en": "Description prompts"
+    },
+    "llm.settings.prompts_note": {
+      "zh": "提示词已预填内置默认值，可直接修改后点「保存提示词」；对本库所有描述入口生效（查看器、多选批量、批量任务）。批量任务运行中也可保存：当前批继续用旧提示词跑完，之后新开始的批次（队列下一批、新任务、查看器单图）自动用新提示词。修改图片提示词会改变生成签名：CLI 全量收敛（process --stage llm --scope stale_missing）会把全部已生成的描述按新提示词重新生成（消耗大量 Token 与时间）；网页批量按钮只补缺失描述，不会自动重打已有描述。",
+      "en": "Prompts are pre-filled with the built-in defaults; edit them and click \"Save prompts\". They apply to every description entry point in this library (viewer, multi-select, batch tasks). Saving while a batch task is running is allowed: the current batch finishes with the old prompt, and every operation started afterwards (next queued batch, new tasks, single-file viewer) uses the new one. Changing the image prompt alters the generation signature: a CLI full convergence run (process --stage llm --scope stale_missing) regenerates every existing description with the new prompt (significant token cost and time); the web batch button only fills missing descriptions and never re-runs existing ones automatically."
+    },
+    "llm.settings.image_prompt": {
+      "zh": "图片描述提示词",
+      "en": "Image description prompt"
+    },
+    "llm.settings.video_prompt": {
+      "zh": "视频描述提示词",
+      "en": "Video description prompt"
+    },
+    "llm.settings.prompts_save": {
+      "zh": "保存提示词",
+      "en": "Save prompts"
+    },
+    "llm.settings.prompts_reset_image": {
+      "zh": "图片恢复内置",
+      "en": "Reset image to built-in"
+    },
+    "llm.settings.prompts_reset_video": {
+      "zh": "视频恢复内置",
+      "en": "Reset video to built-in"
+    },
+    "llm.settings.prompts_saving": {
+      "zh": "正在保存描述提示词...",
+      "en": "Saving description prompts..."
+    },
+    "llm.settings.prompts_saved": {
+      "zh": "提示词已保存。已生成的描述不会立即变化；下次批量任务按新提示词重新生成过期项。",
+      "en": "Prompts saved. Existing descriptions stay unchanged; the next batch task regenerates stale items with the new prompt."
+    },
+    "llm.settings.prompts_save_failed": {
+      "zh": "保存提示词失败",
+      "en": "Saving prompts failed"
+    },
+    "llm.settings.prompts_resetting": {
+      "zh": "正在恢复内置提示词...",
+      "en": "Restoring the built-in prompt..."
+    },
+    "llm.settings.prompts_reset_done": {
+      "zh": "已恢复内置提示词。",
+      "en": "Built-in prompt restored."
+    },
+    "llm.settings.models_offline_cache": {
+      "zh": "提供商 API 不可达，已改用本地缓存的模型列表并从官方目录匹配参数。",
+      "en": "Provider API unreachable; using the locally cached model list and matching parameters from the official catalog."
+    },
+    "gallery.thumb_missing": {
+      "zh": "缩略图空缺",
+      "en": "No thumbnail"
+    },
+    "gallery.no_files_hint": {
+      "zh": "如果是刚接入的图库：服务启动时会自动扫描登记文件，扫描完成后点击刷新即可看到图片。",
+      "en": "For a newly added library: files are registered automatically at startup. Refresh after the scan finishes to see them."
+    },
+    "llm.settings.protocol": {
+      "zh": "请求协议",
+      "en": "Request protocol"
+    },
+    "llm.protocol.chat": {
+      "zh": "Chat Completions（默认）",
+      "en": "Chat Completions (default)"
+    },
+    "llm.protocol.responses": {
+      "zh": "OpenAI Responses（Codex 协议）",
+      "en": "OpenAI Responses (Codex protocol)"
+    },
+    "llm.settings.saved_provider_aria": {
+      "zh": "已保存的 LLM 提供商",
+      "en": "Saved LLM provider"
+    },
+    "llm.settings.import_source_aria": {
+      "zh": "导入来源图库",
+      "en": "Import source library"
+    },
+    "llm.settings.catalog_provider_aria": {
+      "zh": "OpenCode 官方提供商目录",
+      "en": "OpenCode provider catalog"
+    },
+    "llm.settings.base_url_placeholder": {
+      "zh": "https://api.example.com/v1",
+      "en": "https://api.example.com/v1"
+    },
+    "tags.hide_all": {
+      "zh": "全部隐藏",
+      "en": "Hide all"
+    },
+    "tags.show_all": {
+      "zh": "全部显示",
+      "en": "Show all"
+    },
+    "tags.show_tag": {
+      "zh": "显示该标签",
+      "en": "Show this tag"
+    },
+    "tags.hide_tag": {
+      "zh": "隐藏该标签",
+      "en": "Hide this tag"
+    },
+    "auth.logout": {
+      "zh": "退出登录",
+      "en": "Sign Out"
+    },
+    "auth.logout_title": {
+      "zh": "退出当前登录会话",
+      "en": "Sign out of the current session"
+    },
+    "auth.session_expired": {
+      "zh": "登录状态已失效，正在跳转到登录页…",
+      "en": "Session expired, redirecting to sign in…"
+    },
+    "auth.portal_btn_open": {
+      "zh": "登录保护",
+      "en": "Sign-In"
+    },
+    "auth.portal_btn_title": {
+      "zh": "打开登录门户与访问安全设置",
+      "en": "Open sign-in portal and access security settings"
+    },
+    "auth.modal_title": {
+      "zh": "用户登录门户与访问安全",
+      "en": "Sign-In Portal & Access Security"
+    },
+    "auth.modal_subtitle": {
+      "zh": "配置管理员账号、密码保护、会话有效期与公网访问策略（免改 .env，保存即生效）。",
+      "en": "Configure admin sign-in, password protection, session lifetime, and public access policy (takes effect immediately without editing .env)."
+    },
+    "auth.status_protected": {
+      "zh": "已开启登录保护",
+      "en": "Sign-In Protection Active"
+    },
+    "auth.status_unprotected": {
+      "zh": "未开启登录保护（仅内网免登）",
+      "en": "Sign-In Protection Off (LAN Only)"
+    },
+    "auth.status_user": {
+      "zh": "当前管理员：{username}",
+      "en": "Admin account: {username}"
+    },
+    "auth.status_env_locked": {
+      "zh": "当前由环境变量托管（只读）：{fields}",
+      "en": "Managed by environment variables (read-only): {fields}"
+    },
+    "auth.portal_url_label": {
+      "zh": "登录门户地址",
+      "en": "Sign-In Portal URL"
+    },
+    "auth.copy_url": {
+      "zh": "复制地址",
+      "en": "Copy URL"
+    },
+    "auth.copied": {
+      "zh": "已复制",
+      "en": "Copied"
+    },
+    "auth.lock_now": {
+      "zh": "锁定并进入登录页",
+      "en": "Lock & Open Sign-In"
+    },
+    "auth.section_credentials": {
+      "zh": "登录保护与管理员凭据",
+      "en": "Sign-In Protection & Credentials"
+    },
+    "auth.enable_label": {
+      "zh": "启用登录门户保护",
+      "en": "Enable sign-in portal protection"
+    },
+    "auth.enable_hint": {
+      "zh": "开启后访问首页和全部 API 均需先在 /login 登录，密码仅以 scrypt 哈希本地持久化保存。",
+      "en": "Requires signing in at /login before accessing the gallery or APIs. Passwords are stored locally as scrypt hashes only."
+    },
+    "auth.username_label": {
+      "zh": "管理员用户名",
+      "en": "Admin Username"
+    },
+    "auth.username_placeholder": {
+      "zh": "例如 admin",
+      "en": "e.g. admin"
+    },
+    "auth.current_password_label": {
+      "zh": "当前密码（修改凭据 / 关闭保护 / 开启公网直连时必填）",
+      "en": "Current Password (required to change credentials, disable protection, or allow public IP)"
+    },
+    "auth.current_password_placeholder": {
+      "zh": "输入当前管理员密码",
+      "en": "Enter current admin password"
+    },
+    "auth.new_password_label": {
+      "zh": "设置 / 新密码",
+      "en": "New Password"
+    },
+    "auth.new_password_placeholder": {
+      "zh": "至少 6 位字符（留空表示保持原密码不变）",
+      "en": "At least 6 characters (leave blank to keep current)"
+    },
+    "auth.new_password_initial_placeholder": {
+      "zh": "至少 6 位字符",
+      "en": "At least 6 characters"
+    },
+    "auth.confirm_password_label": {
+      "zh": "确认新密码",
+      "en": "Confirm New Password"
+    },
+    "auth.confirm_password_placeholder": {
+      "zh": "再次输入新密码",
+      "en": "Re-enter new password"
+    },
+    "auth.toggle_password_visibility": {
+      "zh": "显示或隐藏密码",
+      "en": "Show or hide password"
+    },
+    "auth.strength_weak": {
+      "zh": "密码强度：弱（建议混合大小写、数字或符号）",
+      "en": "Strength: Weak (mix upper/lowercase, numbers, or symbols)"
+    },
+    "auth.strength_medium": {
+      "zh": "密码强度：中等",
+      "en": "Strength: Medium"
+    },
+    "auth.strength_strong": {
+      "zh": "密码强度：强",
+      "en": "Strength: Strong"
+    },
+    "auth.section_policy": {
+      "zh": "会话与外网访问策略",
+      "en": "Session & Network Access Policy"
+    },
+    "auth.ttl_label": {
+      "zh": "免重复登录有效期（小时）",
+      "en": "Remember-Me Session Lifetime (hours)"
+    },
+    "auth.ttl_24h": {
+      "zh": "1 天",
+      "en": "1 Day"
+    },
+    "auth.ttl_7d": {
+      "zh": "7 天",
+      "en": "7 Days"
+    },
+    "auth.ttl_30d": {
+      "zh": "30 天",
+      "en": "30 Days"
+    },
+    "auth.allow_public_label": {
+      "zh": "允许公网直连 IP 访问（无需反代/隧道）",
+      "en": "Allow direct public IP access (without reverse proxy)"
+    },
+    "auth.allow_public_hint": {
+      "zh": "仅在开启登录保护后可勾选。经 Nginx / SSH 隧道 / 内网穿透访问本身已是回环来源，无需开启此项；仅当直接用公网 IP 端口映射暴露本服务时才需要勾选。",
+      "en": "Available only when sign-in protection is enabled. Access via Nginx, SSH tunnel, or LAN already arrives over loopback; enable this only for direct public IP port forwarding."
+    },
+    "auth.revoke_all": {
+      "zh": "吊销其他全部设备会话",
+      "en": "Sign Out All Other Devices"
+    },
+    "auth.revoke_all_success": {
+      "zh": "已吊销其他全部设备的登录会话（当前浏览器保持登录）。",
+      "en": "All other device sessions have been revoked (this browser stays signed in)."
+    },
+    "auth.save": {
+      "zh": "保存并立即生效",
+      "en": "Save & Apply Now"
+    },
+    "auth.saving": {
+      "zh": "正在保存…",
+      "en": "Saving…"
+    },
+    "auth.save_success_enabled": {
+      "zh": "登录保护已保存并立即生效，当前浏览器已自动保持登录状态。",
+      "en": "Sign-in protection saved and applied immediately. This browser stays signed in."
+    },
+    "auth.save_success_disabled": {
+      "zh": "已关闭登录保护并恢复内网免登模式。",
+      "en": "Sign-in protection disabled; restored LAN-only access."
+    },
+    "auth.err_username_required": {
+      "zh": "请输入管理员用户名。",
+      "en": "Please enter an admin username."
+    },
+    "auth.err_password_too_short": {
+      "zh": "密码长度不能少于 6 位。",
+      "en": "Password must be at least 6 characters."
+    },
+    "auth.err_password_mismatch": {
+      "zh": "两次输入的新密码不一致。",
+      "en": "The new passwords do not match."
+    },
+    "auth.err_password_required": {
+      "zh": "首次开启登录保护请先设置管理员密码。",
+      "en": "Please set an admin password before enabling sign-in protection."
+    },
+    "auth.err_current_password_required": {
+      "zh": "修改密码、用户名、关闭保护或开启公网直连时，请先输入当前密码。",
+      "en": "Please enter your current password to change credentials, disable protection, or allow public IP."
+    },
+    "auth.err_invalid_current_password": {
+      "zh": "当前密码验证失败，请重试。",
+      "en": "Current password is incorrect."
+    },
+    "auth.err_env_locked": {
+      "zh": "当前认证参数由环境变量托管，无法在网页修改。",
+      "en": "Auth settings are locked by environment variables."
+    },
+    "auth.err_request_failed": {
+      "zh": "保存失败：{detail}",
+      "en": "Failed to save: {detail}"
+    },
+    "auth.err_load_failed": {
+      "zh": "加载登录安全配置失败。",
+      "en": "Failed to load sign-in security settings."
+    },
+    "auth.tab_admin": {
+      "zh": "管理员与登录保护",
+      "en": "Admin & Protection"
+    },
+    "auth.tab_guests": {
+      "zh": "访客账号",
+      "en": "Guest Accounts"
+    },
+    "auth.guest_role_badge": {
+      "zh": "访客 · 只读",
+      "en": "Guest · Read-Only"
+    },
+    "auth.guest_auth_off_hint": {
+      "zh": "提示：当前尚未开启登录保护。访客账号可提前配置，待在「管理员与登录保护」页开启登录后即可通过 /login 登录生效。",
+      "en": "Note: Sign-in protection is currently off. You can pre-configure guests now; they will take effect once sign-in protection is enabled."
+    },
+    "auth.guest_list_title": {
+      "zh": "已配置的访客账号",
+      "en": "Configured Guest Accounts"
+    },
+    "auth.guest_add_btn": {
+      "zh": "+ 新增访客账号",
+      "en": "+ Add Guest"
+    },
+    "auth.guest_empty": {
+      "zh": "尚未创建访客账号。点击右上角「新增访客账号」即可按文件夹、标签和功能区精细分配只读权限。",
+      "en": "No guest accounts yet. Click '+ Add Guest' to create read-only visitors with scoped folders, tags, and areas."
+    },
+    "auth.guest_status_enabled": {
+      "zh": "已启用",
+      "en": "Enabled"
+    },
+    "auth.guest_status_disabled": {
+      "zh": "已停用",
+      "en": "Disabled"
+    },
+    "auth.guest_edit": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "auth.guest_enable": {
+      "zh": "启用",
+      "en": "Enable"
+    },
+    "auth.guest_disable": {
+      "zh": "停用",
+      "en": "Disable"
+    },
+    "auth.guest_revoke": {
+      "zh": "踢下线",
+      "en": "Sign Out"
+    },
+    "auth.guest_delete": {
+      "zh": "删除",
+      "en": "Delete"
+    },
+    "auth.guest_delete_confirm": {
+      "zh": "确定删除访客账号「{username}」？删除后该访客将立即失去访问权限。",
+      "en": "Delete guest account '{username}'? All active sessions for this guest will be invalidated immediately."
+    },
+    "auth.guest_revoke_success": {
+      "zh": "已吊销访客「{username}」的全部活跃会话。",
+      "en": "Revoked all active sessions for guest '{username}'."
+    },
+    "auth.guest_deleted": {
+      "zh": "已删除访客账号「{username}」。",
+      "en": "Deleted guest account '{username}'."
+    },
+    "auth.guest_saved": {
+      "zh": "访客账号配置已保存并立即生效。",
+      "en": "Guest account saved and applied immediately."
+    },
+    "auth.guest_editor_create": {
+      "zh": "新建访客账号",
+      "en": "Create Guest Account"
+    },
+    "auth.guest_editor_edit": {
+      "zh": "编辑访客账号",
+      "en": "Edit Guest Account"
+    },
+    "auth.guest_back_list": {
+      "zh": "← 返回列表",
+      "en": "← Back to List"
+    },
+    "auth.guest_username_label": {
+      "zh": "访客用户名",
+      "en": "Guest Username"
+    },
+    "auth.guest_username_placeholder": {
+      "zh": "例如 family / friend",
+      "en": "e.g. family / friend"
+    },
+    "auth.guest_display_name_label": {
+      "zh": "备注名称（可选）",
+      "en": "Display Name (optional)"
+    },
+    "auth.guest_display_name_placeholder": {
+      "zh": "例如 家人相册",
+      "en": "e.g. Family Album"
+    },
+    "auth.guest_password_label": {
+      "zh": "访客密码",
+      "en": "Guest Password"
+    },
+    "auth.guest_enabled_label": {
+      "zh": "启用此访客账号",
+      "en": "Enable this guest account"
+    },
+    "auth.guest_section_areas": {
+      "zh": "允许查看的功能区（严格只读，禁止任何编辑/管理操作）",
+      "en": "Visible Feature Areas (Strictly Read-Only)"
+    },
+    "auth.guest_area_folders": {
+      "zh": "文件目录",
+      "en": "Folders"
+    },
+    "auth.guest_area_favorites": {
+      "zh": "收藏夹",
+      "en": "Favorites"
+    },
+    "auth.guest_area_tags": {
+      "zh": "标签",
+      "en": "Tags"
+    },
+    "auth.guest_area_persons": {
+      "zh": "人物 / 人脸",
+      "en": "People / Faces"
+    },
+    "auth.guest_area_search": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "auth.guest_area_timeline": {
+      "zh": "时间线",
+      "en": "Timeline"
+    },
+    "auth.guest_search_modes_title": {
+      "zh": "允许使用的搜索模式",
+      "en": "Allowed Search Modes"
+    },
+    "auth.guest_search_filename": {
+      "zh": "文件名搜索",
+      "en": "Filename"
+    },
+    "auth.guest_search_description": {
+      "zh": "描述搜索",
+      "en": "Description"
+    },
+    "auth.guest_search_color": {
+      "zh": "色调搜索",
+      "en": "Color"
+    },
+    "auth.guest_search_image": {
+      "zh": "以图搜图",
+      "en": "Image Search"
+    },
+    "auth.guest_search_video_image": {
+      "zh": "以图搜视频",
+      "en": "Video Search"
+    },
+    "auth.guest_section_caps": {
+      "zh": "查看器扩展权限（默认关闭）",
+      "en": "Viewer Extended Permissions (Off by Default)"
+    },
+    "auth.guest_cap_download": {
+      "zh": "允许下载原图 / 视频（仅单张下载，始终禁止批量打包）",
+      "en": "Allow downloading original image/video (single file only)"
+    },
+    "auth.guest_cap_description": {
+      "zh": "允许查看 AI 描述（只读，禁止生成/删除）",
+      "en": "Allow reading AI descriptions (read-only)"
+    },
+    "auth.guest_section_folders": {
+      "zh": "可访问文件夹范围（全链路后端过滤，无法绕过）",
+      "en": "Allowed Folder Scope (Backend Enforced)"
+    },
+    "auth.guest_scope_selected_folders": {
+      "zh": "仅限指定文件夹（推荐）",
+      "en": "Selected folders only (Recommended)"
+    },
+    "auth.guest_scope_all_folders": {
+      "zh": "全部文件夹",
+      "en": "All folders"
+    },
+    "auth.guest_folder_input_placeholder": {
+      "zh": "手动输入相对路径，如 旅游/2026",
+      "en": "Type relative folder path, e.g. Trips/2026"
+    },
+    "auth.guest_add_item": {
+      "zh": "添加",
+      "en": "Add"
+    },
+    "auth.guest_folders_empty": {
+      "zh": "暂未添加文件夹（未选时访客将看不到任何文件）",
+      "en": "No folders selected (guest will see 0 files until folders are added)"
+    },
+    "auth.guest_section_tags": {
+      "zh": "可访问标签范围（可选白名单）",
+      "en": "Allowed Tag Scope (Optional Whitelist)"
+    },
+    "auth.guest_scope_all_tags": {
+      "zh": "全部非隐藏标签（默认）",
+      "en": "All non-hidden tags (Default)"
+    },
+    "auth.guest_scope_selected_tags": {
+      "zh": "仅限指定标签白名单",
+      "en": "Selected tags whitelist only"
+    },
+    "auth.guest_tag_search_placeholder": {
+      "zh": "搜索标签名称（支持中英文）点击添加…",
+      "en": "Search tags by name to add…"
+    },
+    "auth.guest_tags_empty": {
+      "zh": "暂未选择白名单标签（未选时访客将看不到任何文件与标签）",
+      "en": "No whitelisted tags selected (guest will see 0 tags/files)"
+    },
+    "auth.guest_save_btn": {
+      "zh": "保存访客配置",
+      "en": "Save Guest"
+    },
+    "auth.guest_cancel_btn": {
+      "zh": "取消",
+      "en": "Cancel"
+    },
+    "auth.guest_err_conflict": {
+      "zh": "该用户名已存在或与管理员用户名冲突。",
+      "en": "Username already exists or conflicts with the admin username."
+    },
+    "auth.guest_err_policy": {
+      "zh": "权限范围配置无效：{detail}",
+      "en": "Invalid permission scope: {detail}"
+    },
+    "auth.guest_summary_all_folders": {
+      "zh": "全部目录",
+      "en": "All folders"
+    },
+    "auth.guest_summary_folders_n": {
+      "zh": "{count} 个目录",
+      "en": "{count} folders"
+    },
+    "auth.guest_summary_tags_n": {
+      "zh": "{count} 个白名单标签",
+      "en": "{count} whitelisted tags"
+    },
+    "auth.guest_no_areas": {
+      "zh": "管理员暂未为当前访客账号开放任何可浏览区域。",
+      "en": "No viewable areas have been enabled for this guest account yet."
+    },
+    "auth.guest_search_prompt": {
+      "zh": "请在顶部搜索栏输入关键词进行只读检索。",
+      "en": "Use the search bar above to search allowed files."
+    }
+  }
+}

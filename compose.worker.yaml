@@ -1,0 +1,87 @@
+# PURPOSE: Run one GPU-only universal Worker node for local or remote scheduling.
+# WHEN: Use scripts/deploy_gpu_worker_ubuntu.sh on an NVIDIA compute node.
+# MAINTAIN: Bind exactly one physical GPU and expose it as logical GPU 0.
+# DO NOT: Build images, mount Gallery data, accept CPU jobs, or bind multiple GPUs.
+services:
+  worker:
+    image: ${GALLERY_GPU_WORKER_IMAGE_ID:?set immutable GALLERY_GPU_WORKER_IMAGE_ID}
+    user: "0:0"
+    environment:
+      CUDA_VISIBLE_DEVICES: "0"
+      AISMART_WORKER_ROLE: gpu-only
+      AISMART_WORKER_TOKEN_FILE: /run/secrets/worker_token
+      AISMART_WORKER_TLS_CERT_FILE: /run/secrets/worker_cert
+      AISMART_WORKER_TLS_KEY_FILE: /run/secrets/worker_key
+      AISMART_WORKER_CONTROLLER_CA_FILE: /run/secrets/controller_ca
+      GALLERY_SECRET_ENV_NAMES: AISMART_WORKER_TOKEN_FILE,AISMART_WORKER_TLS_CERT_FILE,AISMART_WORKER_TLS_KEY_FILE,AISMART_WORKER_CONTROLLER_CA_FILE
+      AISMART_WORKER_ID: ${GALLERY_WORKER_ID:-worker-1}
+      AISMART_WORKER_RELEASE: ${GALLERY_WORKER_RELEASE:?set paired Controller release}
+      AISMART_WORKER_IMAGE_DIGEST: ${GALLERY_GPU_WORKER_IMAGE_ID:?set immutable GALLERY_GPU_WORKER_IMAGE_ID}
+      AISMART_WORKER_MODEL_VERSION: ${GALLERY_WORKER_MODEL_VERSION:?set verified model pack version}
+      AISMART_WORKER_DATA_DIR: /data/jobs
+      AISMART_WORKER_MAX_CONCURRENT: ${GALLERY_WORKER_MAX_CONCURRENT:-1}
+      AISMART_WORKER_FACE_GPU_IDS: "0"
+      AISMART_FACE_MAX_CONCURRENT: "1"
+      AISMART_MEDIA_MAX_CONCURRENT: "1"
+      AISMART_FACE_MAX_INPUT_BYTES: ${GALLERY_FACE_MAX_INPUT_BYTES:-268435456}
+      AISMART_FACE_MODEL_ROOT: /data/models
+      AISMART_GPU_MODEL_ROOT: /data/models
+      AISMART_FACE_MODEL_NAME: ${AISMART_FACE_MODEL_NAME:-buffalo_l}
+      AISMART_FACE_DET_SIZE: ${AISMART_FACE_DET_SIZE:-640x640}
+      AISMART_FACE_DET_THRESH: ${AISMART_FACE_DET_THRESH:-0.5}
+      AISMART_FACE_CROP_SIZE: ${AISMART_FACE_CROP_SIZE:-160}
+    secrets:
+      - source: worker_token
+        target: worker_token
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+      - source: worker_cert
+        target: worker_cert
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+      - source: worker_key
+        target: worker_key
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+      - source: controller_ca
+        target: controller_ca
+        uid: "10001"
+        gid: "10001"
+        mode: 0400
+    volumes:
+      - worker_jobs:/data/jobs
+      - ${GALLERY_MODEL_DIR:-./models}:/data/models:ro
+    tmpfs:
+      - /run/gallery-secrets:uid=0,gid=0,mode=0700
+    ports:
+      - "${GALLERY_WORKER_BIND:-0.0.0.0:8787}:8787"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import ssl,urllib.request; context=ssl.create_default_context(cafile='/run/secrets/controller_ca'); context.check_hostname=False; urllib.request.urlopen('https://127.0.0.1:8787/ready', context=context, timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 30s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["${GALLERY_WORKER_GPU_ID:-0}"]
+              capabilities: [gpu]
+secrets:
+  worker_token:
+    environment: GALLERY_WORKER_TOKEN
+  worker_cert:
+    file: ${GALLERY_WORKER_CERT_FILE:?set paired Worker certificate path}
+  worker_key:
+    file: ${GALLERY_WORKER_KEY_FILE:?set paired Worker private-key path}
+  controller_ca:
+    file: ${GALLERY_WORKER_CONTROLLER_CA_FILE:?set paired Controller CA path}
+volumes:
+  worker_jobs:

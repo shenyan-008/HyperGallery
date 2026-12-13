@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="data:,">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="app.title">AISmart Image V15 - 智能图库</title>
+
+    <!-- 防 FOUC：同步设置主题风格、黑夜/白昼模式与自定义主题色 -->
+    <script>
+        (function () {
+            var legacyStyle = { aurora: 'liquid-glass', obsidian: 'liquid-glass', frost: 'liquid-glass', 'tahoe-dark': 'liquid-glass', 'tahoe-light': 'liquid-glass', rose: 'liquid-glass', neobrutal: 'liquid-glass', cyberpunk: 'darkroom-pro', noir: 'darkroom-pro', sandstone: 'swiss-flat', 'sakura-mist': 'skeuo-modern', neumorphism: 'skeuo-modern', 'emerald-forest': 'darkroom-pro', 'amber-film': 'darkroom-pro', ultraviolet: 'liquid-glass' };
+            var legacyMode = { frost: 'light', 'tahoe-light': 'light', sandstone: 'light', 'sakura-mist': 'light' };
+            var raw = localStorage.getItem('aismart-theme') || 'liquid-glass';
+            var t = legacyStyle[raw] || raw;
+            var m = localStorage.getItem('aismart-theme-mode') || legacyMode[raw] || 'dark';
+            var r = document.documentElement;
+            r.setAttribute('data-theme', t);
+            r.setAttribute('data-mode', m === 'light' ? 'light' : 'dark');
+            r.setAttribute('data-atmo-motion', localStorage.getItem('aismart-atmo-motion') === 'off' ? 'off' : 'on');
+            var atmo = localStorage.getItem('aismart-atmosphere');
+            if (atmo && /^(aurora|magma|cyber-neon|sakura|emerald|sunset)$/.test(atmo)) {
+                r.setAttribute('data-atmosphere', atmo);
+            }
+            var ac = localStorage.getItem('aismart-accent-color');
+            if (ac && /^#[0-9a-fA-F]{6}$/.test(ac)) {
+                var n = parseInt(ac.slice(1), 16);
+                var lum = (0.299 * ((n >> 16) & 255) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255;
+                r.style.setProperty('--accent', ac);
+                r.style.setProperty('--accent-hover', 'color-mix(in srgb, ' + ac + ' 82%, #ffffff)');
+                r.style.setProperty('--accent-active', 'color-mix(in srgb, ' + ac + ' 82%, #000000)');
+                r.style.setProperty('--accent-contrast', lum > 0.62 ? '#111318' : '#ffffff');
+                r.style.setProperty('--text-accent', m === 'light' ? 'color-mix(in srgb, ' + ac + ' 82%, #000000)' : 'color-mix(in srgb, ' + ac + ' 84%, #ffffff)');
+                r.style.setProperty('--glow-color', 'color-mix(in srgb, ' + ac + ' 32%, transparent)');
+                r.style.setProperty('--hud-red', ac);
+                r.style.setProperty('--hud-cyan', m === 'light' ? 'color-mix(in srgb, ' + ac + ' 82%, #000000)' : 'color-mix(in srgb, ' + ac + ' 78%, #ffffff)');
+                r.style.setProperty('--bg-active', 'color-mix(in srgb, ' + ac + ' 18%, transparent)');
+                r.style.setProperty('--gradient-accent', 'linear-gradient(135deg, ' + ac + ', color-mix(in srgb, ' + ac + ' 70%, #ffffff))');
+            }
+            var spMap = {};
+            try { spMap = JSON.parse(localStorage.getItem('aismart-theme-surface-prefs') || '{}') || {}; } catch (_) { spMap = {}; }
+            var curSp = spMap[t];
+            if (curSp && (t === 'liquid-glass' || t === 'swiss-flat' || t === 'retro-98')) {
+                var gp = Math.max(0, Math.min(100, Math.round(Number(curSp.s1) || 0)));
+                var bp = Math.max(0, Math.min(100, Math.round(Number(curSp.s2) || 0)));
+                var gAlphaNum = Math.pow(1 - gp / 100, 1.85);
+                var gAlpha = gAlphaNum.toFixed(3);
+                var bPx = Math.round(bp * 1.2);
+                var bSmPx = bPx === 0 ? 0 : Math.max(3, Math.round(bPx * 0.72));
+                var satP = Math.round((t === 'liquid-glass' ? 180 : 140) + bp * 0.6);
+                var isLMode = m === 'light';
+                var fAlpha = ((bp / 100) * (isLMode ? 0.24 : 0.09)).toFixed(3);
+                r.setAttribute('data-ui-glass-custom', '1');
+                r.style.setProperty('--ui-alpha', gAlpha);
+                r.style.setProperty('--ui-alpha-pct', Math.round(gAlphaNum * 100) + '%');
+                r.style.setProperty('--ui-ctrl-alpha-pct', Math.round(Math.max(0.06, Math.pow(1 - gp / 100, 1.35)) * 100) + '%');
+                r.style.setProperty('--ui-blur-filter', bPx > 0 ? 'blur(' + bPx + 'px) saturate(' + satP + '%)' : 'none');
+                if (bp > 0) {
+                    r.setAttribute('data-ui-frosted', '1');
+                    r.style.setProperty('--ui-frost-veil', 'linear-gradient(160deg, rgba(255,255,255,' + fAlpha + ') 0%, rgba(255,255,255,' + (Number(fAlpha) * 0.45).toFixed(3) + ') 55%, rgba(255,255,255,' + (Number(fAlpha) * 0.7).toFixed(3) + ') 100%)');
+                }
+                if (gp > 0) r.setAttribute('data-ui-transparent', '1');
+                if (t === 'liquid-glass') {
+                    var gEl = Math.min(1, gAlphaNum * 1.12).toFixed(3);
+                    r.style.setProperty('--glass-bg', isLMode ? 'rgba(255, 255, 255, ' + gAlpha + ')' : 'rgba(16, 21, 34, ' + gAlpha + ')');
+                    r.style.setProperty('--glass-bg-elevated', isLMode ? 'rgba(255, 255, 255, ' + gEl + ')' : 'rgba(20, 26, 42, ' + gEl + ')');
+                    r.style.setProperty('--liquid-glass-blur', bPx + 'px');
+                    r.style.setProperty('--liquid-glass-filter', bPx === 0 ? 'none' : 'blur(' + bPx + 'px) saturate(var(--liquid-glass-saturate)) contrast(var(--liquid-glass-contrast)) brightness(var(--liquid-glass-brightness))');
+                    r.style.setProperty('--liquid-glass-filter-sm', bSmPx === 0 ? 'none' : 'blur(' + bSmPx + 'px) saturate(var(--liquid-glass-saturate)) brightness(var(--liquid-glass-brightness))');
+                }
+            }
+        })();
+    </script>
+
+    <!-- 主题变量（在 main.css 之前） -->
+    <link rel="stylesheet" href="/static/css/themes.css?v=23">
+
+    <!-- 主样式 -->
+    <link rel="stylesheet" href="/static/css/main.css?v=68">
+    <link rel="stylesheet" href="/static/css/gallery.css?v=20">
+    <link rel="stylesheet" href="/static/css/sidebar.css?v=10">
+    <link rel="stylesheet" href="/static/css/search.css?v=11">
+    <link rel="stylesheet" href="/static/lib/tagify.css">
+    <link rel="stylesheet" href="/static/css/viewer.css?v=17">
+    <link rel="stylesheet" href="/static/css/video_player.css?v=9">
+    <link rel="stylesheet" href="/static/css/pagination.css?v=6">
+    <link rel="stylesheet" href="/static/css/timeline.css?v=4">
+    <link rel="stylesheet" href="/static/css/filter.css?v=9">
+    <link rel="stylesheet" href="/static/css/faces.css?v=9">
+    <link rel="stylesheet" href="/static/css/compute_nodes.css?v=10">
+    <link rel="stylesheet" href="/static/css/auth_portal.css?v=7">
+    <link rel="stylesheet" href="/static/css/mobile.css?v=12">
+</head>
+
+<body data-auth-role="{{ AUTH_ROLE or 'admin' }}">
+    <!-- 顶部搜索栏 -->
+    <!-- 移动端遮罩层 -->
+    <div id="mobile-overlay"></div>
+
+    <header id="top-bar">
+        <button id="mobile-sidebar-toggle" title="侧边栏" data-i18n-title="nav.sidebar">&#9776;</button>
+        <button id="btn-home" class="home-btn" title="返回首页（重置所有筛选）" data-i18n-title="nav.home_title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span data-i18n="nav.home">首页</span></button>
+        <div class="search-area">
+            <select id="search-type" title="搜索模式" data-i18n-title="search.mode_label">
+                <option value="filename" data-i18n="search.mode.filename">文件名搜索</option>
+                <option value="description" data-i18n="search.mode.description">描述搜索</option>
+                <option value="image" data-i18n="search.mode.image">以图搜图</option>
+                <option value="color" data-i18n="search.mode.color">色调搜索</option>
+            </select>
+            <div class="search-input-wrap">
+                <input type="text" id="search-input" placeholder="输入搜索关键词..." data-i18n-placeholder="search.placeholder.text" />
+                <button id="btn-search" title="搜索" data-i18n-title="common.search" aria-label="搜索"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+            </div>
+            <button id="btn-image-search" title="以图搜图" data-i18n-title="search.mode.image" aria-label="以图搜图"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></button>
+        </div>
+        <button id="mobile-timeline-toggle" title="时间线" data-i18n-title="timeline.title">&#128197;</button>
+        <div class="toolbar">
+            <!-- 类型筛选 -->
+            <div class="filter-type-group">
+                <button class="filter-type-btn active" data-type="" id="filter-type-all" data-i18n="filter.type.all">全部</button>
+                <button class="filter-type-btn" data-type="image" id="filter-type-image">
+                    <span data-i18n="filter.type.image">&#x1F5BC; 图片</span> <span class="filter-count" id="filter-count-image"></span>
+                </button>
+                <button class="filter-type-btn" data-type="video" id="filter-type-video">
+                    <span data-i18n="filter.type.video">&#x1F3AC; 视频</span> <span class="filter-count" id="filter-count-video"></span>
+                </button>
+            </div>
+            <!-- 格式筛选 -->
+            <div class="filter-ext-group">
+                <div class="filter-ext-dropdown">
+                    <button id="filter-ext-btn" class="filter-ext-trigger" data-i18n="filter.ext.trigger">全部格式 &#9662;</button>
+                    <div id="filter-ext-menu" class="filter-ext-menu">
+                        <div class="filter-ext-actions">
+                            <button id="filter-ext-all" class="filter-ext-action-btn" data-i18n="filter.ext.select_all">全选</button>
+                            <button id="filter-ext-none" class="filter-ext-action-btn" data-i18n="filter.ext.clear">清空</button>
+                        </div>
+                        <div id="filter-ext-list" class="filter-ext-list">
+                            <!-- 动态生成 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="toolbar-separator"></div>
+            <select id="layout-select" title="布局切换" data-i18n-title="layout.label">
+                <option value="waterfall" data-i18n="layout.waterfall">瀑布流</option>
+                <option value="square" data-i18n="layout.grid">宫格</option>
+                <option value="justified" selected data-i18n="layout.timeline">时间流</option>
+            </select>
+            <select id="sort-select" title="排序方式" data-i18n-title="sort.label">
+                <option value="filename-asc" data-i18n="sort.filename_asc">文件名 A→Z</option>
+                <option value="filename-desc" data-i18n="sort.filename_desc">文件名 Z→A</option>
+                <option value="modified_time-desc" selected data-i18n="sort.date_desc">日期 新→旧</option>
+                <option value="modified_time-asc" data-i18n="sort.date_asc">日期 旧→新</option>
+                <option value="size-desc" data-i18n="sort.size_desc">大小 大→小</option>
+                <option value="size-asc" data-i18n="sort.size_asc">大小 小→大</option>
+                <option value="resolution-desc" data-i18n="sort.resolution_desc">分辨率 高→低</option>
+                <option value="resolution-asc" data-i18n="sort.resolution_asc">分辨率 低→高</option>
+            </select>
+            <div class="ops-dropdown">
+                <button id="btn-ops-center" class="ops-trigger-btn" type="button" title="图库更新、AI 批处理与算力节点" data-i18n="toolbar.ops_center" data-i18n-title="toolbar.ops_center_title">⚙️ 任务中心 ▾</button>
+                <div id="ops-menu" class="ops-menu">
+                    <div class="ops-section">
+                        <div class="ops-section-title" data-i18n="toolbar.ops_group_update">图库更新与维护</div>
+                        <div class="update-btn-group">
+                            <button class="update-action-btn" data-action="all" title="依次执行全部更新任务" data-i18n="toolbar.update_all" data-i18n-title="toolbar.update_all_title">&#x21BB; 全部</button>
+                            <button class="update-action-btn" data-action="scan" title="扫描文件变化（新增/删除检测）" data-i18n="toolbar.scan" data-i18n-title="toolbar.scan_title">&#128269; 扫描</button>
+                            <button class="update-action-btn" data-action="thumbnail" title="为缺失的文件生成缩略图" data-i18n="toolbar.thumbnail" data-i18n-title="toolbar.thumbnail_title">&#x1F5BC; 缩略图</button>
+                            <button class="update-action-btn" data-action="description" title="加载描述文件 + 全文检索索引" data-i18n="toolbar.description" data-i18n-title="toolbar.description_title">&#x1F4DD; 描述</button>
+                            <button class="update-action-btn" data-action="colors" title="提取图片主色调" data-i18n="toolbar.colors" data-i18n-title="toolbar.colors_title">&#x1F3A8; 色调</button>
+                            <button class="update-action-btn" data-action="itoi" title="以图搜图 CLIP 特征索引" data-i18n="toolbar.image_search" data-i18n-title="toolbar.image_search_title">&#x1F50D; 搜图</button>
+                            <button class="update-action-btn" data-action="integrity" title="检测伪装扩展名文件" data-i18n="toolbar.integrity" data-i18n-title="toolbar.integrity_title">&#x1F6E1; 伪装</button>
+                            <button class="update-action-btn build-action-btn" data-action="build" title="统一建库：扫描、处理、监控可控" data-i18n="toolbar.build" data-i18n-title="toolbar.build_title">&#x1F3D7; 建库</button>
+                            <button class="update-action-btn build-action-btn" data-action="rebuild" title="覆盖式重建数据库：必须备份并输入三次 yes" data-i18n="toolbar.rebuild" data-i18n-title="toolbar.rebuild_title">&#x26A0; 重建</button>
+                            <button id="btn-auto-update-entry" class="ops-auto-update-btn" type="button" title="定时自动更新设置（可自定义要自动更新的步骤与周期）">&#x23F0; 自动更新</button>
+                        </div>
+                    </div>
+                    <div class="ops-section">
+                        <div class="ops-section-title" data-i18n="toolbar.ops_group_ai">AI 批量处理</div>
+                        <div class="ops-grid">
+                            <button id="btn-batch-desc" title="为全库缺失项批量生成 LLM 描述" data-i18n="toolbar.batch_description" data-i18n-title="toolbar.batch_description_title">&#x1F4DD; 批量生成 LLM 描述</button>
+                            <button id="btn-llm-settings" title="配置 LLM 提供商、模型和思考参数" data-i18n="toolbar.llm_settings" data-i18n-title="toolbar.llm_settings_title">&#x1F916; LLM 设置</button>
+                            <button id="btn-batch-tag" title="批量 WD Tagger 自动打标" data-i18n="toolbar.batch_tag" data-i18n-title="toolbar.batch_tag_title">&#9889; 批量打标</button>
+                            <button id="btn-face-scan" title="批量人脸识别扫描" data-i18n="toolbar.face_scan" data-i18n-title="toolbar.face_scan_title">&#128100; 人脸扫描</button>
+                        </div>
+                    </div>
+                    <div class="ops-section">
+                        <div class="ops-section-title" data-i18n="toolbar.ops_group_cluster">集群与算力</div>
+                        <div class="ops-grid">
+                            <button id="compute-nodes-toggle" title="Compute Nodes" data-i18n="compute.title" data-i18n-title="compute.title">Compute Nodes</button>
+                            <button id="btn-ssd-cache-entry" type="button" title="自定义 SSD 媒体缓存空间、淘汰策略与目录预热">&#x1F4BE; SSD 媒体缓存</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button id="locale-toggle" type="button" data-locale-toggle="1" title="切换为英文 (Switch to English)" aria-label="切换为英文 (Switch to English)">中</button>
+            <button id="btn-color-mode" type="button" title="切换黑夜 / 白昼模式" data-i18n-title="theme.mode_toggle" aria-label="切换黑夜 / 白昼模式">🌙</button>
+            <div class="theme-dropdown">
+                <button id="btn-theme" title="切换设计风格" data-i18n-title="theme.toggle">🎨</button>
+                <div id="theme-menu" class="theme-menu">
+                    <div class="theme-menu-title" data-i18n="theme.select">选择设计风格</div>
+                    <div class="theme-option" data-theme="liquid-glass">
+                        <span class="theme-preview" style="background:linear-gradient(135deg,#0a84ff,#eef2f8)"></span>
+                        <span data-i18n="theme.liquid_glass">🫧 液态玻璃</span>
+                    </div>
+                    <div class="theme-option" data-theme="swiss-flat">
+                        <span class="theme-preview" style="background:linear-gradient(135deg,#ffffff 50%,#1d4ed8 50%)"></span>
+                        <span data-i18n="theme.swiss_flat">📐 瑞士极简 · 扁平</span>
+                    </div>
+                    <div class="theme-option" data-theme="skeuo-modern">
+                        <span class="theme-preview" style="background:linear-gradient(135deg,#f5f2ec 52%,#e8590c 52%)"></span>
+                        <span data-i18n="theme.skeuo_modern">🎛️ 新拟物 · 实体</span>
+                    </div>
+                    <div class="theme-option" data-theme="retro-98">
+                        <span class="theme-preview" style="background:linear-gradient(135deg,#008080 45%,#c0c0c0 45%,#000080 100%)"></span>
+                        <span data-i18n="theme.retro_98">🕹️ 经典复古 · 98</span>
+                    </div>
+                    <div class="theme-option" data-theme="darkroom-pro">
+                        <span class="theme-preview" style="background:linear-gradient(135deg,#1d1f23,#f59e0b)"></span>
+                        <span data-i18n="theme.darkroom_pro">🎞️ 器材暗房 · 金属</span>
+                    </div>
+                    <div class="theme-option" data-theme="paper-album">
+                        <span class="theme-preview" style="background:linear-gradient(135deg,#f6f1e7 58%,#9c4221 58%)"></span>
+                        <span data-i18n="theme.paper_album">📖 艺术纸质相册</span>
+                    </div>
+                    <div class="theme-option" data-theme="cyber-hud">
+                        <span class="theme-preview" style="background:linear-gradient(135deg,#0a080d 38%,#ff2a55 38% 66%,#fcee0a 66%)"></span>
+                        <span data-i18n="theme.cyber_hud">🖥️ 赛博 HUD 终端</span>
+                    </div>
+                    <div class="theme-accent-section">
+                        <div class="theme-menu-header-row">
+                            <div class="theme-menu-title" data-i18n="theme.atmosphere_title">氛围色调</div>
+                            <div class="theme-atmo-actions">
+                                <button type="button" id="btn-atmo-motion" class="theme-atmo-action active" aria-pressed="true" title="开启/关闭缓慢动态流光" data-i18n-title="theme.atmo_motion_title">✨</button>
+                                <button type="button" id="btn-atmo-random" class="theme-atmo-action" title="随机切换氛围色调" data-i18n-title="theme.atmo_random_title">🎲</button>
+                            </div>
+                        </div>
+                        <div class="theme-atmosphere-grid">
+                            <button type="button" class="theme-atmosphere-chip" data-atmosphere="aurora" aria-pressed="false">
+                                <span class="theme-atmosphere-orb" style="background:linear-gradient(135deg,#2dd4bf,#38bdf8,#818cf8)"></span>
+                                <span data-i18n="theme.atmo_aurora">极光</span>
+                            </button>
+                            <button type="button" class="theme-atmosphere-chip" data-atmosphere="magma" aria-pressed="false">
+                                <span class="theme-atmosphere-orb" style="background:linear-gradient(135deg,#f59e0b,#ff5a1f,#dc2626)"></span>
+                                <span data-i18n="theme.atmo_magma">熔岩</span>
+                            </button>
+                            <button type="button" class="theme-atmosphere-chip" data-atmosphere="cyber-neon" aria-pressed="false">
+                                <span class="theme-atmosphere-orb" style="background:linear-gradient(135deg,#00f5d4,#7c3aed,#ff2a85)"></span>
+                                <span data-i18n="theme.atmo_cyber_neon">赛博霓虹</span>
+                            </button>
+                            <button type="button" class="theme-atmosphere-chip" data-atmosphere="sakura" aria-pressed="false">
+                                <span class="theme-atmosphere-orb" style="background:linear-gradient(135deg,#fda4af,#f472b6,#c084fc)"></span>
+                                <span data-i18n="theme.atmo_sakura">樱雾</span>
+                            </button>
+                            <button type="button" class="theme-atmosphere-chip" data-atmosphere="emerald" aria-pressed="false">
+                                <span class="theme-atmosphere-orb" style="background:linear-gradient(135deg,#84cc16,#10b981,#14b8a6)"></span>
+                                <span data-i18n="theme.atmo_emerald">翡翠</span>
+                            </button>
+                            <button type="button" class="theme-atmosphere-chip" data-atmosphere="sunset" aria-pressed="false">
+                                <span class="theme-atmosphere-orb" style="background:linear-gradient(135deg,#fbbf24,#fb7185,#8b5cf6)"></span>
+                                <span data-i18n="theme.atmo_sunset">落日</span>
+                            </button>
+                        </div>
+                        <div class="theme-menu-title" data-i18n="theme.accent_title">主题强调色</div>
+                        <div class="theme-accent-swatches">
+                            <button type="button" class="theme-accent-dot theme-accent-reset" data-accent="" title="恢复当前风格默认色" data-i18n-title="theme.accent_default">↺</button>
+                            <button type="button" class="theme-accent-dot" data-accent="#0a84ff" style="--swatch:#0a84ff" title="#0a84ff"></button>
+                            <button type="button" class="theme-accent-dot" data-accent="#10b981" style="--swatch:#10b981" title="#10b981"></button>
+                            <button type="button" class="theme-accent-dot" data-accent="#06b6d4" style="--swatch:#06b6d4" title="#06b6d4"></button>
+                            <button type="button" class="theme-accent-dot" data-accent="#a855f7" style="--swatch:#a855f7" title="#a855f7"></button>
+                            <button type="button" class="theme-accent-dot" data-accent="#ec4899" style="--swatch:#ec4899" title="#ec4899"></button>
+                            <button type="button" class="theme-accent-dot" data-accent="#f59e0b" style="--swatch:#f59e0b" title="#f59e0b"></button>
+                            <button type="button" class="theme-accent-dot" data-accent="#ef4444" style="--swatch:#ef4444" title="#ef4444"></button>
+                            <label class="theme-accent-dot theme-accent-custom" title="自定义主题色" data-i18n-title="theme.accent_custom">
+                                <input id="theme-accent-picker" type="color" value="#0a84ff" aria-label="自定义主题色">
+                                <span aria-hidden="true">+</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="theme-glass-section">
+                        <div class="theme-glass-presets">
+                            <button type="button" class="theme-glass-preset" data-glass-preset="opaque" aria-pressed="false" data-i18n="theme.glass_preset_opaque">实心</button>
+                            <button type="button" class="theme-glass-preset" data-glass-preset="tinted" aria-pressed="false" data-i18n="theme.glass_preset_tinted">着色</button>
+                            <button type="button" class="theme-glass-preset" data-glass-preset="clear" aria-pressed="false" data-i18n="theme.glass_preset_clear">通透</button>
+                        </div>
+                        <div id="theme-glass-row-alpha" class="theme-glass-row">
+                            <div class="theme-glass-header">
+                                <span id="theme-slider-1-label" data-i18n="theme.glass_transparency">透明度</span>
+                                <span id="theme-glass-value" class="theme-glass-value" title="点击恢复默认" data-i18n-title="theme.glass_reset_title">55%</span>
+                            </div>
+                            <input id="theme-glass-slider" class="theme-glass-slider" type="range" min="0" max="100" step="1" value="55" aria-label="透明度">
+                        </div>
+                        <div id="theme-glass-row-blur" class="theme-glass-row">
+                            <div class="theme-glass-header">
+                                <span id="theme-slider-2-label" data-i18n="theme.glass_blur">磨砂模糊度</span>
+                                <span id="theme-blur-value" class="theme-glass-value" title="点击恢复默认" data-i18n-title="theme.glass_reset_title">65%</span>
+                            </div>
+                            <input id="theme-blur-slider" class="theme-glass-slider" type="range" min="0" max="100" step="1" value="65" aria-label="磨砂模糊度">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="top-bar-auth" class="top-bar-auth">
+            <button id="btn-auth-portal" class="auth-portal-btn" type="button" title="打开登录门户与访问安全设置" data-i18n-title="auth.portal_btn_title">
+                <span id="auth-portal-dot" class="auth-status-dot" aria-hidden="true"></span>
+                <span id="auth-portal-label" class="auth-portal-label" data-i18n="auth.portal_btn_open">登录保护</span>
+            </button>
+            <button id="btn-logout" class="auth-logout-btn" type="button" title="退出当前登录会话" data-i18n="auth.logout" data-i18n-title="auth.logout_title" hidden>退出登录</button>
+        </div>
+    </header>
+    <section id="compute-nodes-page" aria-label="Compute Nodes" data-i18n-aria-label="compute.title" hidden>
+        <div class="compute-nodes-header">
+            <div>
+                <h1 data-i18n="compute.title">Compute Nodes</h1>
+                <p id="compute-nodes-status" role="status" aria-live="polite"></p>
+            </div>
+            <div class="compute-nodes-actions">
+                <button id="compute-pairing-create" type="button" data-i18n="compute.create_pairing">Create Pairing</button>
+                <button id="compute-nodes-refresh" type="button" data-i18n="compute.refresh">Refresh</button>
+            </div>
+        </div>
+        <div class="compute-panels-grid">
+            <form id="compute-policy-form" class="compute-panel" autocomplete="off">
+                <div class="compute-panel-head">
+                    <h2 data-i18n="compute.policy.title">算力执行策略（支持弱 NAS 卸载到外部 CPU/GPU）</h2>
+                    <button id="compute-policy-save" type="submit" data-i18n="compute.policy.save">保存策略并生效</button>
+                </div>
+                <div class="compute-policy-row">
+                    <label for="compute-policy-mode" data-i18n="compute.policy.mode_label">全局执行模式</label>
+                    <select id="compute-policy-mode">
+                        <option value="local" data-i18n="compute.policy.mode_local">仅本地执行（Local）</option>
+                        <option value="remote_preferred" data-i18n="compute.policy.mode_remote_preferred">优先远程算力，离线降级本地（Remote Preferred）</option>
+                        <option value="remote_only" data-i18n="compute.policy.mode_remote_only">仅远程算力，绝不消耗本机/NAS CPU（Remote Only）</option>
+                    </select>
+                </div>
+                <label class="compute-check-row">
+                    <input id="compute-policy-allow-lan-http" type="checkbox">
+                    <span data-i18n="compute.policy.allow_lan_http">允许局域网私有网段 HTTP 算力节点（仅限 192.168/10/172.16/Tailscale/本地回环，严禁公网 HTTP）</span>
+                </label>
+                <label class="compute-check-row">
+                    <input id="compute-policy-prefer-nvenc" type="checkbox" checked>
+                    <span data-i18n="compute.policy.prefer_nvenc">远程视频转码优先使用 NVIDIA NVENC 硬件加速（失败自动回退 x264）</span>
+                </label>
+                <div class="compute-workloads-head" data-i18n="compute.policy.tuning_label">并发与提速调优（保存后热生效）</div>
+                <div class="compute-tuning-grid">
+                    <label class="compute-tuning-field">
+                        <span data-i18n="compute.policy.concurrency">远程并发批次数 (1-64)</span>
+                        <input id="compute-policy-concurrency" type="number" min="1" max="64" value="4">
+                    </label>
+                    <label class="compute-tuning-field">
+                        <span data-i18n="compute.policy.batch_size">单批图片张数 (1-128)</span>
+                        <input id="compute-policy-batch-size" type="number" min="1" max="128" value="24">
+                    </label>
+                    <label class="compute-tuning-field">
+                        <span data-i18n="compute.policy.video_batch_size">单批视频数 (1-32)</span>
+                        <input id="compute-policy-video-batch-size" type="number" min="1" max="32" value="2">
+                    </label>
+                    <label class="compute-tuning-field">
+                        <span data-i18n="compute.policy.cpu_threads">Worker CPU 线程数 (0=自动)</span>
+                        <input id="compute-policy-cpu-threads" type="number" min="0" max="128" value="0">
+                    </label>
+                    <label class="compute-tuning-field">
+                        <span data-i18n="compute.policy.avif_speed">缩略图 AVIF 编码速度</span>
+                        <select id="compute-policy-avif-speed">
+                            <option value="6" data-i18n="compute.policy.avif_speed_6">6 · 高压缩（原默认，较慢）</option>
+                            <option value="8" selected data-i18n="compute.policy.avif_speed_8">8 · 均衡极速（推荐 ~3×）</option>
+                            <option value="10" data-i18n="compute.policy.avif_speed_10">10 · 极限最快（~5×）</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="compute-workloads-head-row">
+                    <div class="compute-workloads-head" data-i18n="compute.policy.workloads_label">按任务精细调度（支持 CPU / 指定 GPU 卡号 / 节点绑定 / 独立并发）</div>
+                    <button id="compute-workloads-advanced-toggle" type="button" class="compute-inline-toggle" data-i18n="compute.policy.advanced_show">展开设备与并发自定义</button>
+                </div>
+                <div id="compute-policy-workloads" class="compute-workloads-grid"></div>
+            </form>
+            <form id="compute-lan-form" class="compute-panel" autocomplete="off">
+                <div class="compute-panel-head">
+                    <h2 data-i18n="compute.lan.title">添加局域网 / HTTPS 算力节点（配合本机 start_worker.bat 使用）</h2>
+                </div>
+                <div class="compute-lan-fields">
+                    <label class="compute-field">
+                        <span data-i18n="compute.lan.node_id">节点名称</span>
+                        <input id="compute-lan-node-id" type="text" required maxlength="64" placeholder="例如：home-pc-t10" data-i18n-placeholder="compute.lan.node_id_placeholder">
+                    </label>
+                    <label class="compute-field">
+                        <span data-i18n="compute.lan.endpoint">节点地址</span>
+                        <input id="compute-lan-endpoint" type="url" required placeholder="例如：http://192.168.1.100:8790 或 https://..." data-i18n-placeholder="compute.lan.endpoint_placeholder">
+                    </label>
+                    <label class="compute-field">
+                        <span data-i18n="compute.lan.access_key">访问密钥（不回显、不入库明文）</span>
+                        <input id="compute-lan-access-key" type="password" required minlength="8" autocomplete="new-password" placeholder="粘贴 Worker 启动生成的密钥" data-i18n-placeholder="compute.lan.access_key_placeholder">
+                    </label>
+                    <label class="compute-field compute-field-priority">
+                        <span data-i18n="compute.lan.priority">优先级</span>
+                        <input id="compute-lan-priority" type="number" min="1" max="1000" value="100">
+                    </label>
+                </div>
+                <div class="compute-lan-actions">
+                    <button id="compute-lan-submit" type="submit" data-i18n="compute.lan.add_btn">测试连通并添加节点</button>
+                </div>
+            </form>
+        </div>
+        <div class="compute-nodes-table-wrap">
+            <table>
+                <thead><tr><th data-i18n="compute.column.node">Node</th><th data-i18n="compute.column.status">Status</th><th data-i18n="compute.column.role">Role</th><th data-i18n="compute.column.endpoint">Endpoint</th><th data-i18n="compute.column.hardware">Hardware</th><th data-i18n="compute.column.load">Load</th><th data-i18n="compute.column.capabilities">Capabilities</th><th data-i18n="compute.column.error">Error</th><th data-i18n="compute.column.action">Action</th></tr></thead>
+                <tbody id="compute-nodes-body"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 主体区域 -->
+    <div id="main-container">
+        <!-- 左侧边栏 -->
+        <aside id="sidebar">
+            <div id="sidebar-favorites" class="sidebar-section">
+                <div class="sidebar-header" id="btn-favorites"><span data-i18n="sidebar.favorites">&#9829; 收藏 (</span><span id="fav-count">0</span>)</div>
+            </div>
+            <div id="sidebar-tags" class="sidebar-section">
+                <div class="sidebar-header sidebar-toggle" data-target="tags-list"><span aria-hidden="true">&#9654;</span> <span data-i18n="sidebar.tags">标签</span></div>
+                <div id="tags-list" class="sidebar-body collapsed">
+                    <div id="tag-filter-controls" class="tag-filter-controls">
+                        <label class="tag-filter-control" for="tag-filter-wd-min">
+                            <span data-i18n="tags.filter.wd_min">WD 最低置信度</span>
+                            <input id="tag-filter-wd-min" type="number" min="0.5" max="1" step="0.001" value="0.75">
+                        </label>
+                        <label class="tag-filter-control" for="tag-filter-ram-min">
+                            <span data-i18n="tags.filter.ram_min">RAM 最低置信度</span>
+                            <input id="tag-filter-ram-min" type="number" min="0.5" max="1" step="0.001" value="0.75">
+                        </label>
+                        <label class="tag-filter-control" for="tag-filter-scene-top-k">
+                            <span data-i18n="tags.filter.scene_top_k">Scene 前 K 项</span>
+                            <input id="tag-filter-scene-top-k" type="number" min="1" max="25" step="1" value="5">
+                        </label>
+                    </div>
+                    <div id="tag-results"></div>
+                </div>
+            </div>
+            <div id="sidebar-persons" class="sidebar-section">
+                <div class="sidebar-header sidebar-toggle" data-target="persons-list"><span data-i18n="sidebar.people">&#9654; &#128100; 人物</span></div>
+                <div id="persons-list" class="sidebar-body collapsed"></div>
+            </div>
+            <div id="sidebar-tree" class="sidebar-section">
+                <div class="sidebar-header sidebar-toggle" data-target="file-tree" data-i18n="sidebar.folders">&#9654; 文件目录</div>
+                <div id="file-tree" class="sidebar-body collapsed"></div>
+            </div>
+        </aside>
+        <!-- 侧边栏拖拽调宽手柄 + PC端收起/展开按钮 -->
+        <div id="sidebar-resize-handle" class="panel-resize-handle"
+            title="拖拽调整宽度" data-i18n-title="viewer.resize_width">
+            <button id="desktop-sidebar-toggle" class="desktop-panel-toggle desktop-panel-toggle-left"
+                type="button" title="收起/展开侧边栏" data-i18n-title="panels.toggle_sidebar">&#9664;</button>
+        </div>
+
+        <!-- 主内容区域 -->
+        <main id="gallery-container">
+            <div id="gallery-grid" class="layout-justified"></div>
+            <div id="gallery-loading" class="loading-indicator" style="display:none;">
+                <div class="spinner"></div>
+                <span data-i18n="common.loading">加载中...</span>
+            </div>
+            <div id="gallery-empty" class="empty-state" style="display:none;">
+                <p data-i18n="gallery.no_files">暂无文件</p>
+                <p class="empty-state-hint" data-i18n="gallery.no_files_hint"></p>
+            </div>
+        </main>
+
+        <!-- 时间线拖拽调宽手柄 + PC端收起/展开按钮 -->
+        <div id="timeline-resize-handle" class="panel-resize-handle"
+            title="拖拽调整宽度" data-i18n-title="viewer.resize_width">
+            <button id="desktop-timeline-toggle" class="desktop-panel-toggle desktop-panel-toggle-right"
+                type="button" title="收起/展开时间线" data-i18n-title="panels.toggle_timeline">&#9654;</button>
+        </div>
+        <!-- 右侧时间线 -->
+        <aside id="timeline-panel">
+            <div class="timeline-header" data-i18n="timeline.title">时间线</div>
+            <div id="timeline-list"></div>
+        </aside>
+    </div>
+
+    <!-- 底部分页栏 -->
+    <footer id="pagination-bar">
+        <button id="btn-first" title="首页" data-i18n-title="pagination.first">&#171;</button>
+        <button id="btn-prev" title="上一页" data-i18n-title="pagination.previous">&#8249;</button>
+        <span id="page-info" data-i18n="pagination.initial">第 1 页 / 共 1 页</span>
+        <button id="btn-next" title="下一页" data-i18n-title="pagination.next">&#8250;</button>
+        <button id="btn-last" title="末页" data-i18n-title="pagination.last">&#187;</button>
+        <span class="page-jump">
+            <span data-i18n="pagination.jump">跳转</span> <input type="number" id="page-jump-input" min="1" value="1" /> <span data-i18n="pagination.page_unit">页</span>
+            <button id="btn-jump" data-i18n="pagination.go">跳转</button>
+        </span>
+        <span class="page-size">
+            <span data-i18n="pagination.per_page">每页</span>
+            <select id="per-page-select">
+                {% for size in PAGE_SIZE_OPTIONS %}
+                <option value="{{ size }}" {% if size==DEFAULT_PAGE_SIZE %} selected{% endif %}>{{ size }}</option>
+                {% endfor %}
+            </select>
+            <span data-i18n="pagination.item_unit">张</span>
+        </span>
+        <span id="total-info" data-i18n="pagination.total_initial">共 0 个文件</span>
+    </footer>
+
+    <!-- 批量 AI 描述生成面板 -->
+    <div id="batch-desc-panel" class="batch-desc-panel" style="display:none;">
+        <div class="batch-desc-header">
+            <span data-i18n="batch.description.title">📝 LLM 描述生成</span>
+            <button id="batch-desc-close" class="batch-desc-close" title="关闭" data-i18n-title="common.close">&times;</button>
+        </div>
+        <div class="batch-desc-body">
+            <div class="batch-desc-stats" style="color:var(--text-muted); font-size:0.85em; margin-bottom:6px;">
+                <span><span id="bd-total-label" data-i18n="batch.stats.total_files">全部文件:</span> <b id="bd-total-files" style="color:var(--text-primary)">0</b></span>
+                <span><span data-i18n="batch.description.already_done">已有描述:</span> <b id="bd-already-done" style="color:var(--success)">0</b></span>
+                <span><span data-i18n="batch.stats.pending">待处理:</span> <b id="bd-pending" style="color:var(--warning)">0</b></span>
+            </div>
+            <div class="batch-desc-progress">
+                <div class="batch-desc-bar">
+                    <div id="batch-desc-fill" class="batch-desc-fill" style="width:0%"></div>
+                </div>
+                <span id="batch-desc-percent">0%</span>
+            </div>
+            <div id="batch-desc-stats" class="batch-desc-stats">
+                <span><span data-i18n="batch.stats.progress">本次进度:</span> <b id="bd-done">0</b>/<b id="bd-total">0</b></span>
+                <span><span data-i18n="batch.description.inflight">在途请求:</span> <b id="bd-inflight" style="color:var(--text-accent)">0</b>/<b id="bd-conc">0</b></span>
+                <span class="bd-success">✓ <b id="bd-success">0</b></span>
+                <span class="bd-failed">✗ <b id="bd-failed">0</b></span>
+                <span class="bd-skipped">⏭ <b id="bd-skipped">0</b></span>
+            </div>
+            <div id="batch-desc-tokens" class="batch-desc-tokens">
+                <span data-i18n="batch.description.current_tokens">本次Token:</span> <b id="bd-tokens">0</b> &nbsp;|&nbsp; <span data-i18n="batch.description.total_tokens">累计Token:</span> <b id="bd-tokens-history"
+                    style="color:var(--text-muted)">0</b>
+            </div>
+            <div id="batch-desc-current" class="batch-desc-current" data-i18n="batch.description.not_started">尚未开始</div>
+            <div id="bd-provider" class="batch-desc-current" style="color:var(--text-muted);" data-i18n="batch.description.provider_loading">LLM 配置加载中...</div>
+            <div id="bd-queue" class="batch-desc-current" style="color:var(--warning); display:none;"></div>
+            <div id="bd-resume-mode" class="batch-desc-current" style="color:var(--success);">
+                <span data-i18n="batch.resume_hint">断点续传：只处理未完成/过期；完全重建请点右侧危险按钮。</span>
+            </div>
+            <div class="batch-desc-actions">
+                <button id="bd-btn-start" class="bd-btn bd-btn-start" data-i18n="batch.resume">▶ 断点续传</button>
+                <button id="bd-btn-cancel" class="bd-btn bd-btn-cancel" disabled data-i18n="batch.cancel">■ 取消</button>
+                <button id="bd-btn-full-rebuild" class="bd-btn bd-btn-cancel"
+                    title="危险操作：覆盖已有 AI 描述，重新生成全部文件描述。需要连续输入 3 次 yes。" data-i18n="batch.description.full_rebuild" data-i18n-title="batch.description.full_rebuild_title">&#9888; 完全重建描述</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LLM 提供商设置：私有 profile JSON + OpenCode 官方模型目录 -->
+    <div id="llm-settings-panel" class="batch-desc-panel llm-settings-panel" style="display:none;">
+        <div class="batch-desc-header">
+            <span data-i18n="llm.settings.title">🤖 LLM 提供商与模型</span>
+            <button id="llm-settings-close" class="batch-desc-close" title="关闭" data-i18n-title="common.close">&times;</button>
+        </div>
+        <div class="batch-desc-body llm-settings-body">
+            <div id="llm-settings-status" class="llm-settings-status" aria-live="polite"></div>
+            <p class="llm-settings-note" data-i18n="llm.settings.note">配置按图库完全独立：提供商、参数、当前模型与提示词仅对本图库生效，互不影响。API Key 只保存在本机配置文件，接口不会返回明文。</p>
+            <p class="llm-settings-note" data-i18n="llm.settings.usage">使用方式：保存并设为当前后，打开单个图片/视频可生成或重新生成 LLM 描述；图库多选后可只为所选文件生成；顶栏“批量生成 LLM 描述”处理全库缺失项。</p>
+
+            <div class="llm-settings-section">
+                <div class="llm-section-heading">
+                    <strong data-i18n="llm.settings.saved_profiles">已配置的提供商</strong>
+                    <button id="llm-provider-new" class="viewer-btn-sm" type="button" data-i18n="llm.settings.new_provider">新增</button>
+                </div>
+                <select id="llm-saved-provider" class="llm-control" aria-label="Saved LLM provider" data-i18n-aria-label="llm.settings.saved_provider_aria"></select>
+                <div id="llm-active-summary" class="llm-active-summary"></div>
+                <div class="llm-import-row">
+                    <select id="llm-import-source" class="llm-control" aria-label="Import source library" data-i18n-aria-label="llm.settings.import_source_aria"></select>
+                    <button id="llm-provider-import" class="viewer-btn-sm" type="button" data-i18n="llm.settings.import">从其他图库导入</button>
+                </div>
+            </div>
+
+            <div class="llm-settings-section">
+                <div class="llm-section-heading">
+                    <strong data-i18n="llm.settings.catalog">官方提供商目录</strong>
+                    <button id="llm-catalog-refresh" class="viewer-btn-sm" type="button" data-i18n="llm.settings.refresh">↻ 在线刷新</button>
+                </div>
+                <div class="llm-catalog-meta"><span id="llm-catalog-source"></span></div>
+                <input id="llm-catalog-search" class="llm-control" type="search" autocomplete="off"
+                    placeholder="搜索 OpenCode 官方提供商" data-i18n-placeholder="llm.settings.catalog_search">
+                <select id="llm-catalog-provider" class="llm-control" aria-label="OpenCode provider catalog" data-i18n-aria-label="llm.settings.catalog_provider_aria"></select>
+                <div id="llm-catalog-info" class="llm-catalog-info"></div>
+            </div>
+
+            <form id="llm-provider-form" class="llm-provider-form">
+                <div class="llm-form-grid">
+                    <label><span data-i18n="llm.settings.provider_id">提供商 ID</span>
+                        <input id="llm-provider-id" class="llm-control" required maxlength="64" autocomplete="off">
+                    </label>
+                    <label><span data-i18n="llm.settings.display_name">显示名称</span>
+                        <input id="llm-provider-name" class="llm-control" required maxlength="120" autocomplete="off">
+                    </label>
+                    <label class="llm-form-wide"><span data-i18n="llm.settings.base_url">OpenAI 兼容 Base URL</span>
+                        <input id="llm-provider-base-url" class="llm-control" type="url" required placeholder="https://api.example.com/v1" data-i18n-placeholder="llm.settings.base_url_placeholder" autocomplete="off">
+                    </label>
+                    <label class="llm-form-wide"><span data-i18n="llm.settings.api_key">API Key</span>
+                        <input id="llm-provider-api-key" class="llm-control" type="password" placeholder="留空则保留现有 Key" data-i18n-placeholder="llm.settings.api_key_placeholder" autocomplete="new-password">
+                    </label>
+                    <label class="llm-checkbox"><input id="llm-provider-clear-key" type="checkbox"> <span data-i18n="llm.settings.clear_key">清除已保存的 Key</span></label>
+                    <div class="llm-form-wide llm-model-field">
+                        <label for="llm-provider-model"><span data-i18n="llm.settings.model">视觉模型</span></label>
+                        <div class="llm-model-control-row">
+                            <div id="llm-model-picker" class="llm-model-picker">
+                                <input id="llm-provider-model" class="llm-control" required autocomplete="off"
+                                    role="combobox" aria-autocomplete="list" aria-expanded="false"
+                                    aria-controls="llm-model-options" aria-haspopup="listbox"
+                                    placeholder="选择或手动输入模型名" data-i18n-placeholder="llm.settings.model_placeholder">
+                                <button id="llm-model-toggle" class="llm-model-toggle" type="button"
+                                    aria-controls="llm-model-options" aria-expanded="false"
+                                    aria-label="展开模型列表" data-i18n-aria-label="llm.settings.model_open"
+                                    title="展开模型列表" data-i18n-title="llm.settings.model_open">▾</button>
+                                <div id="llm-model-options" class="llm-model-options" role="listbox" hidden></div>
+                            </div>
+                            <button id="llm-provider-refresh-models" class="viewer-btn-sm" type="button" data-i18n="llm.settings.refresh_models">↻ 刷新模型列表</button>
+                        </div>
+                        <div id="llm-provider-model-status" class="llm-model-status"></div>
+                        <div class="llm-capability-heading">
+                            <span data-i18n="llm.settings.model_parameters">当前模型基础参数</span>
+                            <button id="llm-provider-refresh-capabilities" class="viewer-btn-sm" type="button"
+                                data-i18n="llm.settings.refresh_model_parameters">↻ 更新当前模型参数</button>
+                        </div>
+                        <div id="llm-model-capabilities" class="llm-model-capabilities">
+                            <div><span data-i18n="llm.capability.context">模型上下文</span><strong id="llm-cap-context" data-i18n="llm.capability.unknown">未知</strong></div>
+                            <div><span data-i18n="llm.capability.max_output">模型最大输出</span><strong id="llm-cap-max-output" data-i18n="llm.capability.unknown">未知</strong></div>
+                            <div><span data-i18n="llm.capability.multimodal">多模态</span><strong id="llm-cap-multimodal" data-i18n="llm.capability.unknown">未知</strong></div>
+                            <div><span data-i18n="llm.capability.reasoning">思考能力</span><strong id="llm-cap-reasoning" data-i18n="llm.capability.unknown">未知</strong></div>
+                            <div><span data-i18n="llm.capability.reasoning_levels">思考等级</span><strong id="llm-cap-reasoning-levels" data-i18n="llm.capability.unknown">未知</strong></div>
+                            <div><span data-i18n="llm.capability.input_modalities">输入模态</span><strong id="llm-cap-input" data-i18n="llm.capability.unknown">未知</strong></div>
+                            <div><span data-i18n="llm.capability.output_modalities">输出模态</span><strong id="llm-cap-output" data-i18n="llm.capability.unknown">未知</strong></div>
+                            <div><span data-i18n="llm.capability.source">能力来源</span><strong id="llm-cap-source" data-i18n="llm.capability.unknown">未知</strong></div>
+                        </div>
+                    </div>
+                    <label><span id="llm-reasoning-label" data-i18n="llm.settings.reasoning">思考等级</span>
+                        <select id="llm-provider-reasoning" class="llm-control">
+                            <option value="off" data-i18n="llm.reasoning.off">关闭</option>
+                            <option value="on" data-i18n="llm.reasoning.on">开启</option>
+                            <option value="minimal" data-i18n="llm.reasoning.minimal">最小</option>
+                            <option value="low" data-i18n="llm.reasoning.low">低</option>
+                            <option value="medium" data-i18n="llm.reasoning.medium">中</option>
+                            <option value="high" data-i18n="llm.reasoning.high">高</option>
+                            <option value="xhigh" data-i18n="llm.reasoning.xhigh">极高</option>
+                            <option value="max" data-i18n="llm.reasoning.max">最大</option>
+                        </select>
+                    </label>
+                    <label><span data-i18n="llm.settings.thinking_adapter">思考兼容方式</span>
+                        <select id="llm-provider-thinking-adapter" class="llm-control">
+                            <option value="none" data-i18n="llm.thinking.none">不传专用参数</option>
+                            <option value="openai_reasoning_effort" data-i18n="llm.thinking.openai">OpenAI reasoning_effort</option>
+                            <option value="qwen_enable_thinking" data-i18n="llm.thinking.qwen">Qwen enable_thinking + thinking_budget</option>
+                        </select>
+                    </label>
+                    <label><span data-i18n="llm.settings.protocol">请求协议</span>
+                        <select id="llm-provider-protocol" class="llm-control">
+                            <option value="chat_completions" data-i18n="llm.protocol.chat">Chat Completions（默认）</option>
+                            <option value="openai_responses" data-i18n="llm.protocol.responses">OpenAI Responses（Codex 协议）</option>
+                        </select>
+                    </label>
+                    <label id="llm-qwen-budget-field" hidden><span data-i18n="llm.settings.qwen_thinking_budget">Qwen 思考预算 Token</span>
+                        <input id="llm-provider-thinking-budget" class="llm-control" type="number" min="1" max="1048576" step="1" value="4096" disabled>
+                        <small data-i18n="llm.settings.qwen_thinking_budget_hint">思考强度由 Token 预算直接控制；ModelScope 建议不低于 4096。</small>
+                    </label>
+                    <label><span data-i18n="llm.settings.max_tokens">请求最大输出 Token</span>
+                        <input id="llm-provider-max-tokens" class="llm-control" type="number" min="1" max="131072" value="8192">
+                    </label>
+                    <label><span data-i18n="llm.settings.temperature">温度</span>
+                        <input id="llm-provider-temperature" class="llm-control" type="number" min="0" max="2" step="0.1" value="0.3">
+                    </label>
+                    <label><span data-i18n="llm.settings.max_image">最长边</span>
+                        <input id="llm-provider-max-image" class="llm-control" type="number" min="256" max="8192" value="2048">
+                    </label>
+                    <label><span data-i18n="llm.settings.image_input_mode">输入图片源</span>
+                        <select id="llm-provider-image-input-mode" class="llm-control">
+                            <option value="original" data-i18n="llm.settings.image_input_original">仅原图（最高精度）</option>
+                            <option value="smart" data-i18n="llm.settings.image_input_smart">智能分流（缩略图优先，文字/长图回退原图）</option>
+                            <option value="thumbnail" data-i18n="llm.settings.image_input_thumbnail">优先缩略图（最快最省 Token）</option>
+                        </select>
+                    </label>
+                    <label><span data-i18n="llm.settings.concurrency">图片并发</span>
+                        <input id="llm-provider-concurrency" class="llm-control" type="number" min="1" max="64" value="4">
+                    </label>
+                    <label><span data-i18n="llm.settings.timeout">图片超时（秒）</span>
+                        <input id="llm-provider-timeout" class="llm-control" type="number" min="5" max="3600" value="180">
+                    </label>
+                    <label><span data-i18n="llm.settings.video_timeout">视频超时（秒）</span>
+                        <input id="llm-provider-video-timeout" class="llm-control" type="number" min="5" max="7200" value="600">
+                    </label>
+                </div>
+                <div class="llm-settings-actions">
+                    <button id="llm-provider-save" class="bd-btn bd-btn-start" type="submit" data-i18n="llm.settings.save">保存提供商</button>
+                    <button id="llm-provider-test-multimodal" class="bd-btn" type="button"
+                        title="实际发送内置图片，验证当前模型能否理解图片与文字，不保存描述"
+                        data-i18n="llm.settings.test_multimodal"
+                        data-i18n-title="llm.settings.test_multimodal_title">测试多模态</button>
+                    <button id="llm-provider-activate" class="bd-btn" type="button" data-i18n="llm.settings.activate">设为当前</button>
+                    <button id="llm-provider-delete" class="bd-btn bd-btn-cancel" type="button" data-i18n="llm.settings.delete">删除</button>
+                </div>
+                <div id="llm-provider-test-status" class="llm-model-status" aria-live="polite"></div>
+            </form>
+            <div class="llm-settings-section" id="llm-prompts-section">
+                <div class="llm-section-heading">
+                    <strong data-i18n="llm.settings.prompts">描述提示词</strong>
+                </div>
+                <p class="llm-settings-note" data-i18n="llm.settings.prompts_note">提示词已预填内置默认值，可直接修改后点「保存提示词」；对本库所有描述入口生效（查看器、多选批量、批量任务）。批量任务运行中也可保存：当前批继续用旧提示词跑完，之后新开始的批次（队列下一批、新任务、查看器单图）自动用新提示词。修改图片提示词会改变生成签名：CLI 全量收敛（process --stage llm --scope stale_missing）会把全部已生成的描述按新提示词重新生成（消耗大量 Token 与时间）；网页批量按钮只补缺失描述，不会自动重打已有描述。</p>
+                <label class="llm-prompt-field" for="llm-prompt-image"><span data-i18n="llm.settings.image_prompt">图片描述提示词</span>
+                    <textarea id="llm-prompt-image" class="llm-control llm-prompt-textarea" rows="7" maxlength="20000" spellcheck="false"></textarea>
+                </label>
+                <label class="llm-prompt-field" for="llm-prompt-video"><span data-i18n="llm.settings.video_prompt">视频描述提示词</span>
+                    <textarea id="llm-prompt-video" class="llm-control llm-prompt-textarea" rows="7" maxlength="20000" spellcheck="false"></textarea>
+                </label>
+                <div class="llm-settings-actions">
+                    <button id="llm-prompts-save" class="bd-btn bd-btn-start" type="button" data-i18n="llm.settings.prompts_save">保存提示词</button>
+                    <button id="llm-prompts-reset-image" class="bd-btn" type="button" data-i18n="llm.settings.prompts_reset_image">图片恢复内置</button>
+                    <button id="llm-prompts-reset-video" class="bd-btn" type="button" data-i18n="llm.settings.prompts_reset_video">视频恢复内置</button>
+                </div>
+                <div id="llm-prompts-status" class="llm-model-status" aria-live="polite"></div>
+            </div>
+            <p class="llm-settings-help" data-i18n="llm.settings.compatibility">官方目录用于发现提供商与视觉模型；当前描述接口执行 OpenAI 兼容 Chat Completions。原生 Anthropic/Google 端点需后续适配，或使用其兼容网关。</p>
+        </div>
+    </div>
+
+    <!-- 批量 WD Tagger 打标面板 -->
+    <div id="batch-tag-panel" class="batch-desc-panel" style="display:none;">
+        <div class="batch-desc-header">
+            <span data-i18n="batch.tags.title">⚡ 批量自动打标</span>
+            <button id="batch-tag-close" class="batch-desc-close" title="关闭" data-i18n-title="common.close">&times;</button>
+        </div>
+        <div class="batch-desc-body">
+            <div class="batch-desc-stats" style="color:var(--text-muted); font-size:0.85em; margin-bottom:6px;">
+                <span><span data-i18n="impact.dimension.tags_wd">WD 标签</span>: <b id="bt-wd-progress" style="color:var(--text-primary)">0</b></span>
+                <span><span data-i18n="impact.dimension.tags_ram">RAM++ 标签</span>: <b id="bt-ram-progress" style="color:var(--text-primary)">0</b></span>
+            </div>
+            <div class="batch-desc-progress">
+                <div class="batch-desc-bar">
+                    <div id="bt-fill" class="batch-desc-fill" style="width:0%"></div>
+                </div>
+                <span id="bt-percent">0%</span>
+            </div>
+            <div id="bt-stats" class="batch-desc-stats">
+                <span><span data-i18n="batch.stats.progress">本次进度:</span> <b id="bt-done">0</b>/<b id="bt-total">0</b></span>
+                <span class="bd-success"><span data-i18n="batch.stats.success">✓ 成功</span> <b id="bt-tagged">0</b></span>
+                <span class="bd-failed"><span data-i18n="batch.stats.failed">✗ 失败</span> <b id="bt-errors">0</b></span>
+            </div>
+            <div id="bt-current" class="batch-desc-current" data-i18n="batch.tags.start_hint">点击开始进行批量打标</div>
+            <div id="bt-resume-mode" class="batch-desc-current" style="color:var(--success);">
+                <span data-i18n="batch.tags.resume_hint">断点续传：仅处理 WD 与 RAM++ 未完成或过期的工作。</span>
+            </div>
+            <div class="batch-desc-actions">
+                <button id="bt-btn-start" class="bd-btn bd-btn-start" data-i18n="batch.resume">▶ 断点续传</button>
+                <button id="bt-btn-cancel" class="bd-btn bd-btn-cancel" disabled data-i18n="batch.cancel">■ 取消</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 批量人脸扫描面板 -->
+    <div id="face-scan-panel" class="batch-desc-panel" style="display:none;">
+        <div class="batch-desc-header">
+            <span data-i18n="batch.faces.title">&#128100; 人脸识别扫描</span>
+            <button id="face-scan-close" class="batch-desc-close" title="关闭" data-i18n-title="common.close">&times;</button>
+        </div>
+        <div class="batch-desc-body">
+            <div class="batch-desc-stats" style="color:var(--text-muted); font-size:0.85em; margin-bottom:6px;">
+                <span><span data-i18n="batch.stats.total_images">全部图片:</span> <b id="fs-total-files" style="color:var(--text-primary)">0</b></span>
+                <span><span data-i18n="batch.faces.already_done">已扫描:</span> <b id="fs-already-done" style="color:var(--success)">0</b></span>
+                <span><span data-i18n="batch.faces.pending">待扫描:</span> <b id="fs-pending" style="color:var(--warning)">0</b></span>
+            </div>
+            <div class="batch-desc-progress">
+                <div class="batch-desc-bar">
+                    <div id="fs-fill" class="batch-desc-fill" style="width:0%"></div>
+                </div>
+                <span id="fs-percent">0%</span>
+            </div>
+            <div id="fs-stats" class="batch-desc-stats">
+                <span><span data-i18n="batch.stats.progress">本次进度:</span> <b id="fs-done">0</b>/<b id="fs-total">0</b></span>
+                <span class="bd-success"><span data-i18n="batch.faces.faces">&#128100; 人脸</span> <b id="fs-faces">0</b></span>
+                <span class="bd-failed"><span data-i18n="batch.faces.errors">&#10007; 错误</span> <b id="fs-errors">0</b></span>
+            </div>
+            <div id="fs-current" class="batch-desc-current" data-i18n="batch.faces.start_hint">点击开始进行人脸扫描</div>
+            <div id="fs-resume-mode" class="batch-desc-current" style="color:var(--success);">
+                <span data-i18n="batch.faces.resume_hint">断点续传：只处理未完成/过期的人脸任务；重新聚类只重分组，不清扫描结果。</span>
+            </div>
+
+            <!-- 聚类参数调节 -->
+            <div class="fs-config-section"
+                style="margin:12px 0;padding:10px 14px;background:var(--bg-input);border:1px solid var(--border-color);border-radius:8px;font-size:13px;">
+                <div style="font-weight:600;margin-bottom:8px;color:var(--text-primary);" data-i18n="faces.config.title">聚类参数调节</div>
+
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:2px;">
+                    <label style="width:100px;color:var(--text-muted);" data-i18n="faces.config.cluster_threshold">聚类阈值</label>
+                    <input id="fs-cluster-thresh" type="range" min="0.30" max="0.80" step="0.01" style="flex:1;" />
+                    <span id="fs-cluster-thresh-val" style="width:40px;text-align:right;">0.55</span>
+                </div>
+                <div style="font-size:11px;color:var(--text-muted);margin:0 0 8px 108px;line-height:1.4;">
+                    <span data-i18n="faces.config.cluster_help_before">DBSCAN 余弦相似度下限｜推荐</span> <b>0.55</b><span data-i18n="faces.config.cluster_help_after">｜↑ 更严格（同一人可能拆组）｜↓ 更宽松（不同人可能混组）</span>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:2px;">
+                    <label style="width:100px;color:var(--text-muted);" data-i18n="faces.config.match_threshold">匹配阈值</label>
+                    <input id="fs-match-thresh" type="range" min="0.30" max="0.80" step="0.01" style="flex:1;" />
+                    <span id="fs-match-thresh-val" style="width:40px;text-align:right;">0.50</span>
+                </div>
+                <div style="font-size:11px;color:var(--text-muted);margin:0 0 8px 108px;line-height:1.4;">
+                    <span data-i18n="faces.config.match_help_before">新脸匹配已有人物的相似度下限｜推荐</span> <b>0.50</b><span data-i18n="faces.config.match_help_after">｜↑ 不易匹配（建新人物多）｜↓ 易匹配（归入旧人物多）</span>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:8px;margin-bottom:2px;">
+                    <label style="width:100px;color:var(--text-muted);" data-i18n="faces.config.min_samples">最少样本</label>
+                    <input id="fs-min-samples" type="range" min="1" max="5" step="1" style="flex:1;" />
+                    <span id="fs-min-samples-val" style="width:40px;text-align:right;">1</span>
+                </div>
+                <div style="font-size:11px;color:var(--text-muted);margin:0 0 0 108px;line-height:1.4;">
+                    <span data-i18n="faces.config.samples_help_before">DBSCAN 最少样本数｜推荐</span> <b>1</b><span data-i18n="faces.config.samples_help_after">｜1=单张人脸也建人物｜2+=减少零散人物</span>
+                </div>
+            </div>
+
+            <div class="batch-desc-actions">
+                <button id="fs-btn-start" class="bd-btn bd-btn-start" data-i18n="batch.resume">&#9654; 断点续传</button>
+                <button id="fs-btn-cancel" class="bd-btn bd-btn-cancel" disabled data-i18n="batch.cancel">&#9632; 取消</button>
+                <button id="fs-btn-full-rebuild" class="bd-btn bd-btn-cancel"
+                    title="危险操作：重新处理全部图片的人脸记录，并重新聚类。需要连续输入 3 次 yes。" data-i18n="batch.faces.full_rebuild" data-i18n-title="batch.faces.full_rebuild_title">&#9888; 完全重建人脸</button>
+                <button id="fs-btn-recluster" class="bd-btn" style="background:var(--accent);color:var(--accent-contrast);"
+                    title="清空所有人物分组，用新参数重新聚类" data-i18n="faces.recluster" data-i18n-title="faces.recluster_title">&#x1F504; 重新聚类</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 更新任务状态面板 -->
+    <div id="update-status-panel" class="batch-desc-panel" style="display:none;">
+        <div class="batch-desc-header">
+            <span data-i18n="update.panel.title">&#x2699;&#xFE0F; 更新任务</span>
+            <button id="update-status-close" class="batch-desc-close" title="关闭" data-i18n-title="common.close">&times;</button>
+        </div>
+        <div class="batch-desc-body">
+            <div id="update-pending-label" class="batch-desc-current"
+                style="font-weight:600;color:var(--text-primary);margin-bottom:4px;" data-i18n="update.ready">就绪</div>
+            <div id="update-step-select" class="update-step-select" style="display:none;"></div>
+            <div class="batch-desc-progress">
+                <div class="batch-desc-bar">
+                    <div id="update-progress-fill" class="batch-desc-fill" style="width:0%"></div>
+                </div>
+                <span id="update-progress-pct">0%</span>
+            </div>
+            <div id="update-task-list" class="update-task-list"></div>
+            <div id="update-elapsed" class="batch-desc-current" data-i18n="update.start_hint">点击「开始」执行任务</div>
+            <div id="update-resume-mode" class="batch-desc-current" style="color:var(--success);">
+                <span data-i18n="update.resume_mode">断点续传：默认只处理未完成/过期；完全重建请点下方危险按钮。</span>
+            </div>
+            <div id="update-thumb-params" style="display:none;margin:6px 0;">
+                <span data-i18n="update.short_edge">最短边</span> <input type="number" id="update-thumb-short-edge" min="64" max="4096" style="width:72px">
+                <span data-i18n="update.quality">质量</span> <input type="number" id="update-thumb-quality" min="1" max="100" style="width:56px">
+            </div>
+            <div id="build-controls" class="build-controls" style="display:none;">
+                <div class="build-controls-grid">
+                    <label><span data-i18n="build.stage">阶段</span>
+                        <select id="build-stage">
+                            <option value="all" data-i18n="build.stage.all">all</option>
+                            <option value="original-fanout" selected data-i18n="build.stage.original_fanout">original-fanout</option>
+                            <option value="tags" data-i18n="build.stage.tags">tags</option>
+                        </select>
+                    </label>
+                    <label><span data-i18n="build.schedule">调度</span>
+                        <select id="build-schedule">
+                            <option value="hdd-readonce" selected data-i18n="build.schedule.hdd_readonce">hdd-readonce</option>
+                            <option value="serial" data-i18n="build.schedule.serial">serial</option>
+                            <option value="parallel" data-i18n="build.schedule.parallel">parallel</option>
+                        </select>
+                    </label>
+                    <label><input type="checkbox" id="build-scan" checked> <span data-i18n="build.scan">scan</span></label>
+                    <label><input type="checkbox" id="build-process" checked> <span data-i18n="build.process">process</span></label>
+                    <label><input type="checkbox" id="build-monitor"> <span data-i18n="build.monitor">monitor</span></label>
+                    <label class="rebuild-only"><input type="checkbox" id="rebuild-reset-db"> <span data-i18n="build.reset_db">reset-db</span></label>
+                    <label class="rebuild-only"><input type="checkbox" id="rebuild-backup-db" checked> <span data-i18n="build.backup_db">backup-db</span></label>
+                </div>
+                <div id="rebuild-confirm-controls" class="rebuild-confirm-controls" style="display:none;">
+                    <input id="rebuild-confirm-1" type="text" autocomplete="off" placeholder="yes">
+                    <input id="rebuild-confirm-2" type="text" autocomplete="off" placeholder="yes">
+                    <input id="rebuild-confirm-3" type="text" autocomplete="off" placeholder="yes">
+                </div>
+                <div class="build-controls-actions">
+                    <button id="build-plan-preview-btn" class="bd-btn" type="button" data-i18n="build.preview">&#x1F4CB; 预览计划</button>
+                </div>
+                <pre id="build-plan-output" class="build-plan-output"></pre>
+            </div>
+            <div id="update-impact" style="margin:8px 0;border-top:1px solid var(--border-color);padding-top:8px;">
+                <div style="color:var(--text-muted);font-size:0.8em;margin-bottom:6px;">
+                    <b style="color:var(--success)" data-i18n="impact.current">最新</b><span data-i18n="impact.current_legend">=按当前设置生成 · </span><b style="color:var(--warning)" data-i18n="impact.stale">冲突</b><span data-i18n="impact.stale_legend">=旧参数需重做 · </span><b style="color:var(--danger)" data-i18n="impact.missing">未生成</b><span data-i18n="impact.missing_legend">=还没做</span>
+                </div>
+                <table style="width:100%;border-collapse:collapse;font-size:0.88em;">
+                    <thead><tr style="color:var(--text-muted);text-align:right;"><th style="text-align:left;" title="&#32500;&#24230;" data-i18n="impact.header.dimension" data-i18n-title="impact.header.dimension">&#32500;&#24230;</th><th style="text-align:right;" title="&#36825;&#20010;&#32500;&#24230;&#35835;&#21462;&#21407;&#22270;&#36824;&#26159;&#32553;&#30053;&#22270;" data-i18n="impact.header.source" data-i18n-title="impact.header.source_title">&#36755;&#20837;&#28304;</th><th title="&#29992;&#24403;&#21069;&#35774;&#32622;&#29983;&#25104;&#30340;&#65292;&#19981;&#29992;&#21160;" data-i18n="impact.current" data-i18n-title="impact.current_title">&#26368;&#26032;</th><th title="&#26087;&#21442;&#25968;&#29983;&#25104;&#30340;&#65292;&#38656;&#35201;&#37325;&#20570;" data-i18n="impact.stale" data-i18n-title="impact.stale_title">&#20914;&#31361;</th><th title="&#36824;&#27809;&#26377;&#29983;&#25104;&#36807;" data-i18n="impact.missing" data-i18n-title="impact.missing_title">&#26410;&#29983;&#25104;</th><th style="text-align:right;" title="&#32473;&#27599;&#20010;&#32500;&#24230;&#36873;&#25321;&#36825;&#27425;&#35201;&#37325;&#20570;&#21738;&#20123;&#25991;&#20214;" data-i18n="impact.header.scope" data-i18n-title="impact.header.scope_title">&#37325;&#20570;&#33539;&#22260;</th></tr></thead>
+                    <tbody id="impact-tbody"><tr><td colspan="6" style="color:var(--text-muted);" data-i18n="impact.query_hint">点击「查询影响」</td></tr></tbody>
+                </table>
+                <div style="color:var(--text-muted);font-size:0.75em;margin-top:6px;" data-i18n="impact.converge_hint">「冲突+未生成」=默认收敛目标 · 重做标签会自动先补依赖的当前缩略图。</div>
+                <div style="margin-top:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                    <button id="impact-query-btn" class="bd-btn" title="改完上面的最短边/质量后点这里，看每个维度有多少文件需要重做" data-i18n="impact.query" data-i18n-title="impact.query_title">&#x1F50D; 查询影响</button>
+                    <button id="converge-parallel-btn" class="bd-btn bd-btn-start" type="button" title="一键将所有非 LLM 待处理维度设为「冲突+未生成」并启动三路并行极速收敛（关闭网页后台仍继续运行）" data-i18n="impact.parallel_quick_start" data-i18n-title="impact.parallel_quick_start_title">&#9889; 并行极速收敛</button>
+                    <button id="converge-start-btn" class="bd-btn" disabled title="按右边「重做范围」选的，只重新生成需要的文件；做完上面表里的「冲突」就会变成 0（缩略图和标签都会自动处理）" data-i18n="converge.start" data-i18n-title="converge.start_title">&#x25B6; 开始收敛</button>
+                    <button id="converge-cancel-btn" class="bd-btn" style="display:none;" title="停止收敛（手上这个文件做完就停）" data-i18n="converge.cancel" data-i18n-title="converge.cancel_title">&#x2716; 取消</button>
+                </div>
+                <div id="converge-progress" style="color:var(--text-muted);font-size:0.8em;margin-top:6px;"></div>
+            </div>
+            <div class="batch-desc-actions">
+                <button id="update-btn-start" class="bd-btn bd-btn-start" title="断点续传：只补未完成/过期。要全量重跑必须点完全重建当前任务。" data-i18n="batch.resume" data-i18n-title="update.resume_title">&#9654; 断点续传</button>
+                <button id="update-btn-cancel" class="bd-btn bd-btn-cancel" disabled data-i18n="batch.cancel">&#9632; 取消</button>
+                <button id="update-btn-full-rebuild" class="bd-btn bd-btn-cancel" style="display:none;"
+                    title="危险操作：完全重建当前任务。需要连续输入 3 次 yes。" data-i18n="update.full_rebuild" data-i18n-title="update.full_rebuild_title">&#9888; 完全重建当前任务</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 统一 SSD 媒体缓存池设置面板 -->
+    <div id="ssd-cache-panel" class="batch-desc-panel auto-update-panel" style="display:none;width:440px;max-width:94vw;">
+        <div class="batch-desc-header">
+            <span>&#x1F4BE; SSD 媒体缓存池</span>
+            <span id="ssd-cache-badge" class="auto-update-badge" style="margin-left:auto;margin-right:8px;">0%</span>
+            <button id="ssd-cache-close" class="batch-desc-close" title="关闭" data-i18n-title="common.close">&times;</button>
+        </div>
+        <div class="batch-desc-body auto-update-body" style="gap:8px;">
+            <div style="background:var(--bg-input,rgba(127,127,127,0.12));border:1px solid var(--border-color,rgba(127,127,127,0.22));border-radius:8px;padding:8px 10px;">
+                <div style="height:6px;background:var(--border-color,rgba(127,127,127,0.25));border-radius:999px;overflow:hidden;margin-bottom:6px;">
+                    <div id="ssd-cache-usage-bar" style="height:100%;width:0%;background:var(--accent,#3b82f6);transition:width .25s ease;"></div>
+                </div>
+                <div id="ssd-cache-summary-text" style="font-size:12px;color:var(--text-secondary);">读取中...</div>
+                <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px;font-size:11px;color:var(--text-muted);">
+                    <div>🎬 视频缓存<br><strong id="ssd-bucket-video" style="color:var(--text-primary);">0 B</strong></div>
+                    <div>🖼 巨图2K层<br><strong id="ssd-bucket-viewport" style="color:var(--text-primary);">0 B</strong></div>
+                    <div>📷 热点原图<br><strong id="ssd-bucket-original" style="color:var(--text-primary);">0 B</strong></div>
+                </div>
+            </div>
+            <div id="ssd-cache-prewarm-box" style="display:none;background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.3);border-radius:8px;padding:6px 10px;font-size:12px;">
+                <div id="ssd-cache-prewarm-text"></div>
+                <button type="button" id="ssd-cache-prewarm-cancel-btn" class="bd-btn" style="margin-top:4px;padding:2px 8px;font-size:11px;">停止预热</button>
+            </div>
+            <div class="auto-update-row">
+                <label class="auto-update-check"><input type="checkbox" id="ssd-cache-enabled" checked> <span>启用统一 SSD 媒体缓存</span></label>
+            </div>
+            <div class="auto-update-row" style="flex-direction:column;align-items:stretch;gap:3px;">
+                <span style="font-size:11px;color:var(--text-muted);">自定义缓存目录（留空默认落在当前库 SSD 目录）</span>
+                <input type="text" id="ssd-cache-dir" class="auto-update-input" placeholder="留空使用默认 SSD 目录" style="width:100%;">
+            </div>
+            <div class="auto-update-row" style="justify-content:space-between;">
+                <label style="font-size:12px;">上限 (GB) <input type="number" id="ssd-cache-max-gb" class="auto-update-input" min="1" max="10240" step="1" value="50" style="width:72px;"></label>
+                <label style="font-size:12px;">盘剩红线 (GB) <input type="number" id="ssd-cache-min-free-gb" class="auto-update-input" min="1" max="2048" step="1" value="10" style="width:68px;"></label>
+            </div>
+            <div class="auto-update-row" style="justify-content:space-between;">
+                <select id="ssd-cache-policy" class="auto-update-input" style="flex:1;">
+                    <option value="smart_decay">智能热度衰减（推荐 · 权重×频次×时间衰减）</option>
+                    <option value="lru">最近使用（纯 LRU 按容量上限）</option>
+                    <option value="lru_ttl">容量上限 + 过期天数（LRU + TTL）</option>
+                </select>
+                <label id="ssd-cache-halflife-wrap" style="font-size:12px;white-space:nowrap;">半衰期(天) <input type="number" id="ssd-cache-halflife-days" class="auto-update-input" min="1" max="365" value="14" style="width:54px;"></label>
+                <label id="ssd-cache-maxage-wrap" style="font-size:12px;white-space:nowrap;display:none;">保留(天) <input type="number" id="ssd-cache-maxage-days" class="auto-update-input" min="1" max="3650" value="30" style="width:54px;"></label>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:4px;font-size:12px;padding:6px 8px;border:1px solid var(--border-color,rgba(127,127,127,0.22));background:var(--bg-input,transparent);border-radius:8px;">
+                <div class="auto-update-row" style="justify-content:space-between;">
+                    <label class="auto-update-check"><input type="checkbox" id="ssd-cache-video-enabled" checked> <span>视频换壳/转码/HLS（权重×3）</span></label>
+                    <label>≤ <input type="number" id="ssd-cache-video-max-mb" class="auto-update-input" min="64" max="16384" value="2048" style="width:66px;"> MB</label>
+                </div>
+                <div class="auto-update-row" style="justify-content:space-between;">
+                    <label class="auto-update-check"><input type="checkbox" id="ssd-cache-viewport-enabled" checked> <span>巨图 2K 视口秒清层（权重×2）</span></label>
+                    <label><input type="number" id="ssd-cache-viewport-edge" class="auto-update-input" min="1280" max="4096" step="128" value="2560" style="width:66px;"> px</label>
+                </div>
+                <div class="auto-update-row" style="justify-content:space-between;">
+                    <label class="auto-update-check"><input type="checkbox" id="ssd-cache-original-enabled" checked> <span>热点/收藏/预热原图（权重×1）</span></label>
+                    <label>≤ <input type="number" id="ssd-cache-original-max-mb" class="auto-update-input" min="2" max="512" value="50" style="width:66px;"> MB</label>
+                </div>
+                <label class="auto-update-check" style="font-size:11px;color:var(--text-muted);"><input type="checkbox" id="ssd-cache-original-first-visit"> <span>首次浏览普通原图即缓存进 20% 试用区（默认仅复访≥2次/收藏/手动预热入池）</span></label>
+            </div>
+            <div class="auto-update-row" style="margin-top:2px;flex-wrap:wrap;gap:6px;">
+                <button type="button" id="ssd-cache-save-btn" class="bd-btn bd-btn-start">保存生效</button>
+                <button type="button" id="ssd-cache-prewarm-fav-btn" class="bd-btn">⚡ 预热收藏夹</button>
+                <button type="button" id="ssd-cache-evict-btn" class="bd-btn">立即整理</button>
+                <button type="button" id="ssd-cache-clear-btn" class="bd-btn" style="color:#f87171;">清空全部</button>
+            </div>
+            <div id="ssd-cache-message" class="auto-update-status">提示：左侧文件夹或收藏夹点右键也可一键预热到 SSD</div>
+        </div>
+    </div>
+
+    <!-- 定时自动更新独立设置面板 -->
+    <div id="auto-update-panel" class="batch-desc-panel auto-update-panel" style="display:none;">
+        <div class="batch-desc-header">
+            <span>&#x23F0; 定时自动更新</span>
+            <span id="auto-update-badge" class="auto-update-badge" style="margin-left:auto;margin-right:8px;">已关闭</span>
+            <button id="auto-update-close" class="batch-desc-close" title="关闭" data-i18n-title="common.close">&times;</button>
+        </div>
+        <div class="batch-desc-body auto-update-body">
+            <div class="auto-update-row">
+                <label class="auto-update-check"><input type="checkbox" id="auto-update-enabled"> <span>启用定时自动更新</span></label>
+                <label class="auto-update-check"><input type="checkbox" id="auto-update-skip-empty" checked> <span>无新图时跳过后续</span></label>
+            </div>
+            <div class="auto-update-row">
+                <select id="auto-update-mode" class="auto-update-input">
+                    <option value="interval">按间隔（分钟）</option>
+                    <option value="daily">每天定时</option>
+                </select>
+                <input type="number" id="auto-update-interval" class="auto-update-input" min="5" max="10080" value="60" style="width:76px;">
+                <input type="time" id="auto-update-daily" class="auto-update-input" value="03:00" style="display:none;width:96px;">
+            </div>
+            <div class="update-step-hint">勾选要自动执行的步骤（推荐仅选「扫描 + 伪装检测 + 缩略图」，重 AI 手动触发）：</div>
+            <div id="auto-update-chips" class="update-step-chips"></div>
+            <div class="auto-update-row" style="margin-top:6px;">
+                <button type="button" id="auto-update-save-btn" class="bd-btn bd-btn-start">保存自动更新</button>
+                <button type="button" id="auto-update-run-btn" class="bd-btn">立即跑一轮</button>
+            </div>
+            <div id="auto-update-status" class="auto-update-status">未启用</div>
+        </div>
+    </div>
+
+    <!-- 用户登录门户与访问安全弹窗 -->
+    <div id="auth-settings-modal" class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title" hidden>
+        <div id="auth-modal-backdrop" class="auth-modal-backdrop"></div>
+        <div class="auth-modal-dialog auth-modal-dialog-wide">
+            <div class="auth-modal-header">
+                <div>
+                    <h2 id="auth-modal-title" class="auth-modal-title" data-i18n="auth.modal_title">用户登录门户与访问安全</h2>
+                    <p class="auth-modal-subtitle" data-i18n="auth.modal_subtitle">配置管理员账号、密码保护、会话有效期与公网访问策略（免改 .env，保存即生效）。</p>
+                </div>
+                <button id="auth-modal-close" class="auth-modal-close" type="button" title="关闭" data-i18n-title="common.close">&#10005;</button>
+            </div>
+            <div class="auth-modal-tabs" role="tablist">
+                <button id="auth-tab-admin" class="auth-tab-btn active" type="button" role="tab" aria-selected="true" data-auth-tab="admin" data-i18n="auth.tab_admin">管理员与登录保护</button>
+                <button id="auth-tab-guests" class="auth-tab-btn" type="button" role="tab" aria-selected="false" data-auth-tab="guests">
+                    <span data-i18n="auth.tab_guests">访客账号</span>
+                    <span id="auth-guest-count-badge" class="auth-tab-badge">0</span>
+                </button>
+            </div>
+            <div id="auth-panel-admin" class="auth-tab-panel" role="tabpanel">
+            <form id="auth-settings-form" autocomplete="off" novalidate>
+                <div class="auth-modal-body">
+                    <div id="auth-status-card" class="auth-status-card">
+                        <div class="auth-status-row">
+                            <span class="auth-status-pill">
+                                <span id="auth-modal-status-dot" class="auth-status-dot" aria-hidden="true"></span>
+                                <span id="auth-modal-status-text" data-i18n="auth.status_unprotected">未开启登录保护（仅内网免登）</span>
+                            </span>
+                            <button id="auth-set-lock-now" class="auth-btn-danger-ghost" type="button" data-i18n="auth.lock_now" hidden>锁定并进入登录页</button>
+                        </div>
+                        <div id="auth-modal-status-meta" class="auth-status-meta" hidden></div>
+                        <div id="auth-env-locked-banner" class="auth-env-banner" hidden></div>
+                        <div class="auth-portal-url-row">
+                            <span class="auth-status-meta" data-i18n="auth.portal_url_label">登录门户地址</span>
+                            <code id="auth-portal-url-code" class="auth-portal-url-code"></code>
+                            <button id="auth-copy-url-btn" type="button" data-i18n="auth.copy_url">复制地址</button>
+                        </div>
+                    </div>
+
+                    <div class="auth-section">
+                        <div class="auth-section-title" data-i18n="auth.section_credentials">登录保护与管理员凭据</div>
+                        <label class="auth-switch-row" for="auth-set-enabled">
+                            <span class="auth-switch-copy">
+                                <span class="auth-switch-label" data-i18n="auth.enable_label">启用登录门户保护</span>
+                                <span class="auth-switch-hint" data-i18n="auth.enable_hint">开启后访问首页和全部 API 均需先在 /login 登录，密码仅以 scrypt 哈希本地持久化保存。</span>
+                            </span>
+                            <input id="auth-set-enabled" class="auth-switch-input" type="checkbox">
+                        </label>
+
+                        <div class="auth-field">
+                            <label for="auth-set-username" data-i18n="auth.username_label">管理员用户名</label>
+                            <div class="auth-input-wrap">
+                                <input id="auth-set-username" type="text" autocomplete="username" placeholder="例如 admin" data-i18n-placeholder="auth.username_placeholder" maxlength="64">
+                            </div>
+                        </div>
+
+                        <div id="auth-current-pw-field" class="auth-field" hidden>
+                            <label for="auth-set-current-password" data-i18n="auth.current_password_label">当前密码（修改凭据 / 关闭保护 / 开启公网直连时必填）</label>
+                            <div class="auth-input-wrap">
+                                <input id="auth-set-current-password" type="password" autocomplete="current-password" placeholder="输入当前管理员密码" data-i18n-placeholder="auth.current_password_placeholder">
+                                <button class="auth-eye-btn" type="button" data-target="auth-set-current-password" aria-label="显示或隐藏密码" data-i18n-aria-label="auth.toggle_password_visibility">&#128065;</button>
+                            </div>
+                        </div>
+
+                        <div class="auth-field">
+                            <label for="auth-set-new-password" data-i18n="auth.new_password_label">设置 / 新密码</label>
+                            <div class="auth-input-wrap">
+                                <input id="auth-set-new-password" type="password" autocomplete="new-password" placeholder="至少 6 位字符" data-i18n-placeholder="auth.new_password_initial_placeholder">
+                                <button class="auth-eye-btn" type="button" data-target="auth-set-new-password" aria-label="显示或隐藏密码" data-i18n-aria-label="auth.toggle_password_visibility">&#128065;</button>
+                            </div>
+                            <div id="auth-strength-wrap" hidden>
+                                <div class="auth-strength-bar"><div id="auth-strength-fill" class="auth-strength-fill"></div></div>
+                                <div id="auth-strength-text" class="auth-strength-text"></div>
+                            </div>
+                        </div>
+
+                        <div class="auth-field">
+                            <label for="auth-set-confirm-password" data-i18n="auth.confirm_password_label">确认新密码</label>
+                            <div class="auth-input-wrap">
+                                <input id="auth-set-confirm-password" type="password" autocomplete="new-password" placeholder="再次输入新密码" data-i18n-placeholder="auth.confirm_password_placeholder">
+                                <button class="auth-eye-btn" type="button" data-target="auth-set-confirm-password" aria-label="显示或隐藏密码" data-i18n-aria-label="auth.toggle_password_visibility">&#128065;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="auth-section">
+                        <div class="auth-section-title" data-i18n="auth.section_policy">会话与外网访问策略</div>
+                        <div class="auth-field">
+                            <label for="auth-set-ttl-hours" data-i18n="auth.ttl_label">免重复登录有效期（小时）</label>
+                            <div class="auth-ttl-row">
+                                <input id="auth-set-ttl-hours" type="number" min="1" max="8760" value="168">
+                                <button class="auth-ttl-preset" type="button" data-hours="24" data-i18n="auth.ttl_24h">1 天</button>
+                                <button class="auth-ttl-preset" type="button" data-hours="168" data-i18n="auth.ttl_7d">7 天</button>
+                                <button class="auth-ttl-preset" type="button" data-hours="720" data-i18n="auth.ttl_30d">30 天</button>
+                            </div>
+                        </div>
+
+                        <label id="auth-public-switch-row" class="auth-switch-row is-disabled" for="auth-set-allow-public-ip">
+                            <span class="auth-switch-copy">
+                                <span class="auth-switch-label" data-i18n="auth.allow_public_label">允许公网直连 IP 访问（无需反代/隧道）</span>
+                                <span class="auth-switch-hint" data-i18n="auth.allow_public_hint">仅在开启登录保护后可勾选。经 Nginx / SSH 隧道 / 内网穿透访问本身已是回环来源，无需开启此项；仅当直接用公网 IP 端口映射暴露本服务时才需要勾选。</span>
+                            </span>
+                            <input id="auth-set-allow-public-ip" class="auth-switch-input" type="checkbox" disabled>
+                        </label>
+                    </div>
+
+                    <div id="auth-settings-feedback" class="auth-feedback" role="status" aria-live="polite" hidden></div>
+                </div>
+                <div class="auth-modal-footer">
+                    <button id="auth-set-revoke-all" class="auth-btn-danger-ghost" type="button" data-i18n="auth.revoke_all" hidden>吊销其他全部设备会话</button>
+                    <div class="auth-modal-footer-right">
+                        <button id="auth-set-save" class="auth-btn-primary" type="submit" data-i18n="auth.save">保存并立即生效</button>
+                    </div>
+                </div>
+            </form>
+            </div>
+            <div id="auth-panel-guests" class="auth-tab-panel" role="tabpanel" hidden>
+                <div id="guest-list-view" class="auth-modal-body">
+                    <div id="guest-auth-off-banner" class="auth-env-banner" data-i18n="auth.guest_auth_off_hint" hidden>提示：当前尚未开启登录保护。访客账号可提前配置，待开启登录后即可通过 /login 登录生效。</div>
+                    <div class="guest-list-head">
+                        <div class="auth-section-title" data-i18n="auth.guest_list_title">已配置的访客账号</div>
+                        <button id="btn-guest-add" class="auth-btn-primary" type="button" data-i18n="auth.guest_add_btn">+ 新增访客账号</button>
+                    </div>
+                    <div id="guest-list-feedback" class="auth-feedback" role="status" aria-live="polite" hidden></div>
+                    <div id="guest-list-container" class="guest-list-container"></div>
+                </div>
+                <form id="guest-editor-form" class="guest-editor-form" autocomplete="off" novalidate hidden>
+                    <div class="auth-modal-body">
+                        <div class="guest-editor-top">
+                            <button id="btn-guest-back" type="button" class="guest-back-btn" data-i18n="auth.guest_back_list">← 返回列表</button>
+                            <h3 id="guest-editor-title" class="guest-editor-title" data-i18n="auth.guest_editor_create">新建访客账号</h3>
+                        </div>
+
+                        <div class="guest-grid-2">
+                            <div class="auth-field">
+                                <label for="guest-edit-username" data-i18n="auth.guest_username_label">访客用户名</label>
+                                <div class="auth-input-wrap">
+                                    <input id="guest-edit-username" type="text" maxlength="64" placeholder="例如 family / friend" data-i18n-placeholder="auth.guest_username_placeholder" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="auth-field">
+                                <label for="guest-edit-display-name" data-i18n="auth.guest_display_name_label">备注名称（可选）</label>
+                                <div class="auth-input-wrap">
+                                    <input id="guest-edit-display-name" type="text" maxlength="64" placeholder="例如 家人相册" data-i18n-placeholder="auth.guest_display_name_placeholder" autocomplete="off">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="guest-grid-2">
+                            <div class="auth-field">
+                                <label for="guest-edit-password" data-i18n="auth.guest_password_label">访客密码</label>
+                                <div class="auth-input-wrap">
+                                    <input id="guest-edit-password" type="password" autocomplete="new-password" placeholder="至少 6 位字符" data-i18n-placeholder="auth.new_password_initial_placeholder">
+                                    <button class="auth-eye-btn" type="button" data-target="guest-edit-password" aria-label="显示或隐藏密码" data-i18n-aria-label="auth.toggle_password_visibility">&#128065;</button>
+                                </div>
+                            </div>
+                            <label class="auth-switch-row guest-enabled-switch" for="guest-edit-enabled">
+                                <span class="auth-switch-label" data-i18n="auth.guest_enabled_label">启用此访客账号</span>
+                                <input id="guest-edit-enabled" class="auth-switch-input" type="checkbox" checked>
+                            </label>
+                        </div>
+
+                        <div class="auth-section">
+                            <div class="auth-section-title" data-i18n="auth.guest_section_areas">允许查看的功能区（严格只读，禁止任何编辑/管理操作）</div>
+                            <div class="guest-check-grid">
+                                <label class="guest-check-card"><input id="guest-area-folders" type="checkbox" checked> <span data-i18n="auth.guest_area_folders">文件目录</span></label>
+                                <label class="guest-check-card"><input id="guest-area-favorites" type="checkbox"> <span data-i18n="auth.guest_area_favorites">收藏夹</span></label>
+                                <label class="guest-check-card"><input id="guest-area-tags" type="checkbox" checked> <span data-i18n="auth.guest_area_tags">标签</span></label>
+                                <label class="guest-check-card"><input id="guest-area-persons" type="checkbox"> <span data-i18n="auth.guest_area_persons">人物 / 人脸</span></label>
+                                <label class="guest-check-card"><input id="guest-area-search" type="checkbox" checked> <span data-i18n="auth.guest_area_search">搜索</span></label>
+                                <label class="guest-check-card"><input id="guest-area-timeline" type="checkbox" checked> <span data-i18n="auth.guest_area_timeline">时间线</span></label>
+                            </div>
+                            <div id="guest-search-modes-box" class="guest-subbox">
+                                <div class="guest-subbox-title" data-i18n="auth.guest_search_modes_title">允许使用的搜索模式</div>
+                                <div class="guest-check-inline">
+                                    <label class="guest-check-pill"><input id="guest-search-filename" type="checkbox" checked> <span data-i18n="auth.guest_search_filename">文件名搜索</span></label>
+                                    <label class="guest-check-pill"><input id="guest-search-description" type="checkbox"> <span data-i18n="auth.guest_search_description">描述搜索</span></label>
+                                    <label class="guest-check-pill"><input id="guest-search-color" type="checkbox" checked> <span data-i18n="auth.guest_search_color">色调搜索</span></label>
+                                    <label class="guest-check-pill"><input id="guest-search-image" type="checkbox"> <span data-i18n="auth.guest_search_image">以图搜图</span></label>
+                                    <label class="guest-check-pill"><input id="guest-search-video-image" type="checkbox"> <span data-i18n="auth.guest_search_video_image">以图搜视频</span></label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="auth-section">
+                            <div class="auth-section-title" data-i18n="auth.guest_section_caps">查看器扩展权限（默认关闭）</div>
+                            <label class="auth-switch-row" for="guest-cap-download">
+                                <span class="auth-switch-label" data-i18n="auth.guest_cap_download">允许下载原图 / 视频（仅单张下载，始终禁止批量打包）</span>
+                                <input id="guest-cap-download" class="auth-switch-input" type="checkbox">
+                            </label>
+                            <label class="auth-switch-row" for="guest-cap-description">
+                                <span class="auth-switch-label" data-i18n="auth.guest_cap_description">允许查看 AI 描述（只读，禁止生成/删除）</span>
+                                <input id="guest-cap-description" class="auth-switch-input" type="checkbox">
+                            </label>
+                        </div>
+
+                        <div class="auth-section">
+                            <div class="auth-section-title" data-i18n="auth.guest_section_folders">可访问文件夹范围（全链路后端过滤，无法绕过）</div>
+                            <div class="guest-radio-row">
+                                <label class="guest-radio-pill"><input type="radio" name="guest-folder-scope" id="guest-folder-scope-selected" value="selected" checked> <span data-i18n="auth.guest_scope_selected_folders">仅限指定文件夹（推荐）</span></label>
+                                <label class="guest-radio-pill"><input type="radio" name="guest-folder-scope" id="guest-folder-scope-all" value="all"> <span data-i18n="auth.guest_scope_all_folders">全部文件夹</span></label>
+                            </div>
+                            <div id="guest-folder-picker-wrap" class="guest-picker-wrap">
+                                <div id="guest-selected-folders" class="guest-chip-list"></div>
+                                <div class="guest-manual-row">
+                                    <input id="guest-folder-manual-input" type="text" placeholder="手动输入相对路径，如 旅游/2026" data-i18n-placeholder="auth.guest_folder_input_placeholder">
+                                    <button id="guest-folder-manual-add" type="button" data-i18n="auth.guest_add_item">添加</button>
+                                </div>
+                                <div id="guest-folder-browser" class="guest-picker-browser"></div>
+                            </div>
+                        </div>
+
+                        <div class="auth-section">
+                            <div class="auth-section-title" data-i18n="auth.guest_section_tags">可访问标签范围（可选白名单）</div>
+                            <div class="guest-radio-row">
+                                <label class="guest-radio-pill"><input type="radio" name="guest-tag-scope" id="guest-tag-scope-all" value="all" checked> <span data-i18n="auth.guest_scope_all_tags">全部非隐藏标签（默认）</span></label>
+                                <label class="guest-radio-pill"><input type="radio" name="guest-tag-scope" id="guest-tag-scope-selected" value="selected"> <span data-i18n="auth.guest_scope_selected_tags">仅限指定标签白名单</span></label>
+                            </div>
+                            <div id="guest-tag-picker-wrap" class="guest-picker-wrap" hidden>
+                                <div id="guest-selected-tags" class="guest-chip-list"></div>
+                                <div class="guest-manual-row">
+                                    <input id="guest-tag-search-input" type="search" placeholder="搜索标签名称（支持中英文）点击添加…" data-i18n-placeholder="auth.guest_tag_search_placeholder" autocomplete="off">
+                                </div>
+                                <div id="guest-tag-browser" class="guest-picker-browser"></div>
+                            </div>
+                        </div>
+
+                        <div id="guest-editor-feedback" class="auth-feedback" role="status" aria-live="polite" hidden></div>
+                    </div>
+                    <div class="auth-modal-footer">
+                        <button id="guest-edit-cancel" type="button" data-i18n="auth.guest_cancel_btn">取消</button>
+                        <div class="auth-modal-footer-right">
+                            <button id="guest-edit-save" class="auth-btn-primary" type="submit" data-i18n="auth.guest_save_btn">保存访客配置</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 查看器弹窗（Phase 3 完善）-->
+    <div id="viewer-modal" class="modal" style="display:none;">
+        <div id="viewer-overlay" class="modal-overlay"></div>
+        <div id="viewer-content" class="modal-content">
+            <div id="viewer-ambilight" class="viewer-ambilight" aria-hidden="true"></div>
+            <div id="viewer-info-bar" class="viewer-info-bar"></div>
+            <div id="viewer-main" class="viewer-main">
+                <div id="viewer-media" class="viewer-media">
+                    <button id="viewer-prev" class="viewer-nav viewer-nav-prev" title="上一张 (←)" data-i18n-title="viewer.previous"
+                        onclick="Viewer.prev()">&#10094;</button>
+                    <button id="viewer-next" class="viewer-nav viewer-nav-next" title="下一张 (→)" data-i18n-title="viewer.next"
+                        onclick="Viewer.next()">&#10095;</button>
+                </div>
+                <div id="viewer-resize-handle" class="viewer-resize-handle" title="拖拽调整宽度" data-i18n-title="viewer.resize_width"></div>
+                <div id="viewer-sidebar" class="viewer-sidebar"></div>
+            </div>
+            <button id="viewer-close" class="viewer-close" title="关闭" data-i18n-title="common.close">&#10005;</button>
+        </div>
+    </div>
+
+    <!-- 后端配置注入 -->
+    <script>
+        window.__CONFIG__ = {
+            DEFAULT_PAGE_SIZE: {{ DEFAULT_PAGE_SIZE }},
+            AUTH_ENABLED: {{ 'true' if AUTH_ENABLED else 'false' }},
+            AUTH_ROLE: {{ ('"guest"' if AUTH_ROLE == 'guest' else '"admin"') | safe }},
+            AUTH_USER: {{ AUTH_USER_JSON | default('null') | safe }},
+            AUTH_DISPLAY_NAME: {{ AUTH_DISPLAY_JSON | default('null') | safe }},
+            GUEST_POLICY: {{ GUEST_POLICY_JSON | default('null') | safe }},
+        };
+    </script>
+
+    <!-- 第三方库 -->
+    <script src="/static/lib/tagify.js"></script>
+    <script src="/static/lib/justified-layout.js"></script>
+
+    <!-- JS 文件 -->
+    <script src="/static/js/i18n.js?v=29"></script>
+    <script src="/static/js/mobile.js?v=6"></script>
+    <script src="/static/js/panel_layout.js?v=3"></script>
+    <script src="/static/js/app.js?v=79"></script>
+    <script src="/static/js/auth_portal.js?v=2"></script>
+    <script src="/static/js/gallery.js?v=19"></script>
+    <script src="/static/js/video_hls.js?v=3"></script>
+    <script src="/static/js/video_player.js?v=10"></script>
+    <script src="/static/js/viewer.js?v=35"></script>
+    <script src="/static/js/sidebar.js?v=28"></script>
+    <script src="/static/js/search.js?v=10"></script>
+    <script src="/static/js/pagination.js?v=5"></script>
+    <script src="/static/js/timeline.js?v=9"></script>
+    <script src="/static/js/selection.js?v=6"></script>
+    <script src="/static/js/sort.js?v=3"></script>
+    <script src="/static/js/tags.js?v=7"></script>
+    <script src="/static/js/filter.js?v=8"></script>
+    <script src="/static/js/batch_desc.js?v=11"></script>
+    <script src="/static/js/llm_settings.js?v=17"></script>
+    <script src="/static/js/batch_tag.js?v=10"></script>
+    <script src="/static/js/faces.js?v=14"></script>
+    <script src="/static/js/compute_nodes.js?v=7"></script>
+    <script src="/static/js/ssd_cache.js?v=2"></script>
+    <script src="/static/js/liquid_select.js?v=1"></script>
+</body>
+
+</html>

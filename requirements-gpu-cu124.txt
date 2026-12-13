@@ -1,0 +1,6 @@
+# PURPOSE: Tested CUDA 12.4 constraints for the Gallery GPU Python environment.
+# WHEN: Use with requirements.txt on NVIDIA systems that support CUDA 12.4 wheels.
+# MAINTAIN: Keep torch and torchvision as a matched pair.
+# DO NOT: Use this file to override a working environment with a mismatched CUDA driver.
+torch==2.5.1+cu124
+torchvision==0.20.1+cu124

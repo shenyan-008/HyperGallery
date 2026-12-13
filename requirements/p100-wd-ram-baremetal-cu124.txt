@@ -1,0 +1,17 @@
+# PURPOSE: Install the fixed direct P100 WD Tagger and RAM++ runtime without Docker.
+# WHEN: Use only with /home/user/miniconda3/envs/aismart-p100/bin/python on the dual-P100 Worker.
+# MAINTAIN: Keep this CUDA 12.4 Torch baseline compatible with the Gallery WD/RAM Worker adapter.
+# DO NOT: Install Birder, Places365, FAISS, Docker, model weights, or CPU execution-provider fallbacks.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1+cu124
+torchvision==0.20.1+cu124
+fastapi==0.115.14
+uvicorn==0.34.3
+pillow==11.3.0
+numpy==1.26.4
+onnxruntime-gpu==1.24.4
+opencv-python-headless==4.11.0.86
+file:///home/user/gallery-universal-worker/models_cache/ram-0.0.1-py3-none-any.whl
+timm==0.4.12
+fairscale==0.4.4
+transformers==4.57.6

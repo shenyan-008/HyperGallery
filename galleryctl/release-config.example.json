@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "controller_image_id": "ghcr.io/example/gallery-app@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "worker_image_id": "ghcr.io/example/gallery-worker@sha256:1111111111111111111111111111111111111111111111111111111111111111",
+  "model_version": "models-v1",
+  "secret_ref": "C:\\ProgramData\\Gallery\\secrets\\controller_token.txt",
+  "model_refs": {
+    "root": "C:\\ProgramData\\Gallery\\models"
+  },
+  "root_default": "C:\\ProgramData\\Gallery\\controller",
+  "controller_url": "https://localhost:37423"
+}

@@ -1,0 +1,53 @@
+# PURPOSE: Turnkey Synology NAS / weak-NAS Container Manager stack for AISmart Gallery.
+# WHEN: Running the lightweight Gallery Web UI + SQLite controller on a NAS and offloading
+#       all heavy/light CPU+GPU work (thumbnails, colors, video transcode, search, video search,
+#       WD/RAM/Scene tagging, InsightFace, clustering) to one or more remote PC Workers.
+# MAINTAIN: Keep photo libraries mounted read-only (:ro) and never store Worker secrets in compose.
+services:
+  gallery-nas:
+    build:
+      context: .
+      dockerfile: docker/nas-app.Dockerfile
+      args:
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-}
+    image: ${GALLERY_NAS_IMAGE:-aismart-gallery-nas:latest}
+    container_name: aismart-gallery-nas
+    user: "0:0"
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+      PUID: "${PUID:-1026}"
+      PGID: "${PGID:-100}"
+      SUPPLEMENTARY_GIDS: "${SUPPLEMENTARY_GIDS:-101}"
+      AISMART_APP_CPU_ONLY: "1"
+      AISMART_DEFAULT_PROFILE: ${GALLERY_DATABASE_PROFILE:-nas}
+      AISMART_LIBRARY_1_PROFILE: ${GALLERY_DATABASE_PROFILE:-nas}
+      AISMART_LIBRARY_1_DATABASE_PROFILE: ${GALLERY_DATABASE_PROFILE:-nas}
+      AISMART_LIBRARY_1_NAME: ${GALLERY_LIBRARY_NAME:-NAS Photos}
+      AISMART_LIBRARY_1_SOURCE_DIR: /library
+      AISMART_LIBRARY_1_DATABASE_DIR: /data
+      AISMART_LIBRARY_1_PORT: "37424"
+      # remote_only: never burn weak NAS CPU when PC Worker is offline (pauses cleanly & resumes later).
+      # remote_preferred: use PC Worker whenever online; fall back to local NAS CPU when PC is off.
+      AISMART_REMOTE_COMPUTE_MODE: ${GALLERY_REMOTE_COMPUTE_MODE:-remote_only}
+      AISMART_ALLOW_LAN_HTTP_WORKERS: ${GALLERY_ALLOW_LAN_HTTP_WORKERS:-1}
+      # Match your PC Worker's CLIP / MobileNet search model configuration:
+      ITOI_MODEL: ${ITOI_MODEL:-clip}
+      CLIP_MODEL_NAME: ${CLIP_MODEL_NAME:-ViT-H-14}
+      CLIP_PRETRAINED: ${CLIP_PRETRAINED:-laion2b_s32b_b79k}
+    ports:
+      - "${GALLERY_NAS_PORT:-37424}:37424"
+    volumes:
+      # Synology Photos native folder — mounted STRICTLY READ-ONLY (:ro) by default so
+      # originals can never be modified or deleted. Only change :ro to :rw manually in
+      # Container Manager if you explicitly want write access inside the container.
+      - ${GALLERY_SOURCE_DIR:-/volume1/photo}:/library:ro
+      # Separate writable data directory for SQLite DBs, FAISS index, auth, and compute policy
+      - ${GALLERY_DATA_DIR:-./data}:/data:rw
+    tmpfs:
+      - /run/gallery-secrets:uid=0,gid=0,mode=0700
+      - /app/logs:uid=${PUID:-1026},gid=${PGID:-100},mode=0700
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    security_opt:
+      - no-new-privileges:true

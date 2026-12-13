@@ -1,0 +1,21 @@
+{
+  "_meta": "PURPOSE: non-deployable field guide; DO NOT: replace placeholders with guessed hashes or licenses.",
+  "schema": "gallery-model-pack",
+  "version": 1,
+  "worker_config_hash": "<sha256-of-worker-semantic-configuration>",
+  "entries": [
+    {
+      "path": "<contained-model-artifact-path>",
+      "sha256": "<sha256-of-local-artifact>",
+      "model": "<audited-model-name>",
+      "version": "<upstream-version>",
+      "license": "<audited-license-identifier>",
+      "source": "<audited-upstream-source>",
+      "allowed_use": "<audited-allowed-use>",
+      "redistributable": true,
+      "config_hashes": {"runtime": "<sha256-of-runtime-configuration>"},
+      "source_verified_at": "<audit-date>",
+      "status": "verified"
+    }
+  ]
+}

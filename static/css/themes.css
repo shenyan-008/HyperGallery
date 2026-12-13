@@ -1,0 +1,1327 @@
+/* ============================================================
+   AISmart Gallery — 正交二维主题引擎：7 大设计流派 × 黑夜/白昼（共 14 套）
+   属性：data-theme (设计流派) × data-mode ("dark" | "light")
+   1. liquid-glass — 🫧 液态玻璃 (macOS 26 Liquid Glass)
+   2. swiss-flat   — 📐 瑞士极简 (Swiss Flat Minimalist)
+   3. skeuo-modern — 🎛️ 新拟物 · 实体 (Tactile Modern Skeuomorphism)
+   4. retro-98     — 🕹️ 经典复古 (90s Classic 3D Bevel)
+   5. darkroom-pro — 🎞️ 器材暗房 (Pro Darkroom Metal)
+   6. paper-album  — 📖 艺术纸质相册 (Editorial Paper & Polaroid)
+   7. cyber-hud    — 🖥️ 赛博 HUD 终端 (Cybernetic HUD Terminal)
+   ============================================================ */
+
+/* ============================================================
+   1. Liquid Glass 液态玻璃 — 黑夜（默认） / 白昼
+   ============================================================ */
+:root,
+:root[data-theme="liquid-glass"],
+:root[data-theme="liquid-glass"][data-mode="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #090d16;
+    --bg-secondary: rgba(13, 18, 30, 0.88);
+    --bg-tertiary: #111b2e;
+    --bg-card: rgba(15, 22, 38, 0.8);
+    --bg-hover: rgba(56, 189, 248, 0.1);
+    --bg-active: rgba(56, 189, 248, 0.18);
+    --bg-input: rgba(15, 22, 38, 0.65);
+    --bg-modal-overlay: rgba(5, 8, 18, 0.72);
+    --viewer-overlay-bg: rgba(5, 8, 18, 0.46);
+
+    --text-primary: #eef2f8;
+    --text-secondary: #9aa8be;
+    --text-muted: #6b7a92;
+    --text-accent: #38bdf8;
+
+    --border-color: rgba(148, 163, 184, 0.16);
+    --border-light: rgba(148, 163, 184, 0.26);
+
+    --accent: #0a84ff;
+    --accent-hover: #38bdf8;
+    --accent-active: #0066d6;
+    --accent-contrast: #ffffff;
+    --gradient-accent: linear-gradient(135deg, #0a84ff, #38bdf8);
+    --scrollbar-thumb: rgba(255, 255, 255, 0.18);
+    --scrollbar-thumb-hover: rgba(255, 255, 255, 0.32);
+
+    --danger: #ff453a;
+    --danger-hover: #ff6961;
+    --success: #30d158;
+    --warning: #ffd60a;
+    --favorite-color: #ff9f0a;
+    --favorite-empty: #6b7a92;
+
+    --ambient-backdrop:
+        radial-gradient(1200px ellipse at 12% 0%, rgba(10, 132, 255, 0.07), transparent 62%),
+        radial-gradient(1100px ellipse at 88% 100%, rgba(56, 189, 248, 0.05), transparent 65%);
+    --glass-bg: rgba(12, 17, 30, 0.52);
+    --glass-bg-elevated: rgba(14, 20, 36, 0.6);
+    --glass-bg-control: rgba(12, 16, 28, 0.44);
+    --glass-bg-control-hover: rgba(255, 255, 255, 0.16);
+    --glass-input-bg: rgba(10, 14, 24, 0.56);
+    --glass-chip-bg: rgba(10, 14, 24, 0.42);
+    --glass-hover-bg: rgba(255, 255, 255, 0.13);
+    --glass-toggle-bg: rgba(12, 17, 30, 0.64);
+    --glass-text: rgba(255, 255, 255, 0.94);
+    --glass-text-muted: rgba(255, 255, 255, 0.72);
+    --glass-text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.28);
+    --glass-border-subtle: rgba(255, 255, 255, 0.16);
+    --glass-control-border: rgba(255, 255, 255, 0.22);
+    --glass-blur: 24px;
+    --liquid-glass-blur: 24px;
+    --liquid-glass-blur-sm: 18px;
+    --liquid-glass-saturate: 205%;
+    --liquid-glass-contrast: 1.06;
+    --liquid-glass-brightness: 0.9;
+    --liquid-glass-filter: blur(var(--liquid-glass-blur)) saturate(var(--liquid-glass-saturate)) contrast(var(--liquid-glass-contrast)) brightness(var(--liquid-glass-brightness));
+    --liquid-glass-filter-sm: blur(var(--liquid-glass-blur-sm)) saturate(195%) contrast(1.05) brightness(0.92);
+    --liquid-glass-sheen: linear-gradient(155deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.05) 28%, rgba(255, 255, 255, 0.00) 56%, rgba(255, 255, 255, 0.07) 100%);
+    --liquid-glass-sheen-soft: linear-gradient(170deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.03) 40%, rgba(255, 255, 255, 0.00) 70%, rgba(255, 255, 255, 0.05) 100%);
+    --liquid-glass-rim: linear-gradient(135deg, rgba(255, 255, 255, 0.56) 0%, rgba(255, 255, 255, 0.16) 26%, rgba(255, 255, 255, 0.04) 52%, rgba(255, 255, 255, 0.18) 78%, rgba(255, 255, 255, 0.42) 100%);
+    --liquid-glass-highlight-top: rgba(255, 255, 255, 0.5);
+    --liquid-glass-highlight-side: rgba(255, 255, 255, 0.2);
+    --liquid-glass-highlight-bottom: rgba(255, 255, 255, 0.14);
+    --liquid-glass-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.46),
+        0 4px 14px rgba(0, 0, 0, 0.24),
+        inset 0 1.5px 0 0 var(--liquid-glass-highlight-top),
+        inset 0 -1px 0 0 var(--liquid-glass-highlight-bottom),
+        inset 1px 0 0 0 var(--liquid-glass-highlight-side),
+        inset -1px 0 0 0 rgba(255, 255, 255, 0.12),
+        inset 0 0 24px rgba(255, 255, 255, 0.05);
+    --liquid-glass-shadow-sm:
+        0 16px 40px rgba(0, 0, 0, 0.42),
+        0 2px 10px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.44),
+        inset 0 -1px 0 0 rgba(255, 255, 255, 0.12),
+        inset 0 0 16px rgba(255, 255, 255, 0.04);
+    --glow-color: rgba(10, 132, 255, 0.3);
+    --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.32);
+    --card-shadow-hover: 0 4px 20px rgba(10, 132, 255, 0.24);
+    --header-glow: var(--liquid-glass-shadow-sm);
+}
+
+:root[data-theme="liquid-glass"][data-mode="light"] {
+    color-scheme: light;
+
+    --bg-primary: #eef2f8;
+    --bg-secondary: rgba(255, 255, 255, 0.84);
+    --bg-tertiary: #e2e8f2;
+    --bg-card: rgba(255, 255, 255, 0.78);
+    --bg-hover: rgba(0, 122, 255, 0.09);
+    --bg-active: rgba(0, 122, 255, 0.16);
+    --bg-input: rgba(255, 255, 255, 0.76);
+    --bg-modal-overlay: rgba(226, 234, 246, 0.66);
+    --viewer-overlay-bg: rgba(232, 238, 248, 0.62);
+
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --text-accent: #0066d6;
+
+    --border-color: rgba(15, 23, 42, 0.12);
+    --border-light: rgba(15, 23, 42, 0.18);
+
+    --accent: #007aff;
+    --accent-hover: #0062cc;
+    --accent-active: #004ea3;
+    --accent-contrast: #ffffff;
+    --gradient-accent: linear-gradient(135deg, #007aff, #38bdf8);
+    --scrollbar-thumb: rgba(15, 23, 42, 0.22);
+    --scrollbar-thumb-hover: rgba(15, 23, 42, 0.38);
+
+    --danger: #e53935;
+    --danger-hover: #c62828;
+    --success: #16a34a;
+    --warning: #d97706;
+    --favorite-color: #f59e0b;
+    --favorite-empty: #94a3b8;
+
+    --ambient-backdrop:
+        radial-gradient(1100px ellipse at 10% 0%, rgba(56, 189, 248, 0.18), transparent 60%),
+        radial-gradient(1000px ellipse at 90% 100%, rgba(129, 140, 248, 0.16), transparent 62%);
+    --glass-bg: rgba(255, 255, 255, 0.62);
+    --glass-bg-elevated: rgba(255, 255, 255, 0.72);
+    --glass-bg-control: rgba(255, 255, 255, 0.66);
+    --glass-bg-control-hover: rgba(255, 255, 255, 0.92);
+    --glass-input-bg: rgba(255, 255, 255, 0.78);
+    --glass-chip-bg: rgba(15, 23, 42, 0.07);
+    --glass-hover-bg: rgba(15, 23, 42, 0.08);
+    --glass-toggle-bg: rgba(255, 255, 255, 0.78);
+    --glass-text: rgba(15, 23, 42, 0.94);
+    --glass-text-muted: rgba(30, 41, 59, 0.72);
+    --glass-text-shadow: 0 1px 1px rgba(255, 255, 255, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.82);
+    --glass-border-subtle: rgba(15, 23, 42, 0.12);
+    --glass-control-border: rgba(15, 23, 42, 0.15);
+    --liquid-glass-saturate: 215%;
+    --liquid-glass-contrast: 1.03;
+    --liquid-glass-brightness: 1.05;
+    --liquid-glass-sheen: linear-gradient(155deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.22) 32%, rgba(255, 255, 255, 0.04) 60%, rgba(255, 255, 255, 0.34) 100%);
+    --liquid-glass-sheen-soft: linear-gradient(170deg, rgba(255, 255, 255, 0.56) 0%, rgba(255, 255, 255, 0.14) 45%, rgba(255, 255, 255, 0.22) 100%);
+    --liquid-glass-rim: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 255, 255, 0.45) 30%, rgba(15, 23, 42, 0.1) 55%, rgba(255, 255, 255, 0.65) 82%, rgba(255, 255, 255, 0.95) 100%);
+    --liquid-glass-shadow:
+        0 20px 50px rgba(15, 23, 42, 0.14),
+        0 4px 14px rgba(15, 23, 42, 0.08),
+        inset 0 1.5px 0 0 rgba(255, 255, 255, 0.95),
+        inset 0 -1px 0 0 rgba(15, 23, 42, 0.08),
+        inset 1px 0 0 0 rgba(255, 255, 255, 0.65);
+    --liquid-glass-shadow-sm:
+        0 12px 32px rgba(15, 23, 42, 0.13),
+        0 2px 8px rgba(15, 23, 42, 0.07),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.92),
+        inset 0 -1px 0 0 rgba(15, 23, 42, 0.07);
+    --glow-color: rgba(0, 122, 255, 0.24);
+    --card-shadow: 0 2px 10px rgba(15, 23, 42, 0.09);
+    --card-shadow-hover: 0 6px 22px rgba(0, 122, 255, 0.18);
+    --header-glow: var(--liquid-glass-shadow-sm);
+}
+
+/* ============================================================
+   2. Swiss Flat 瑞士极简 · 扁平 — 白昼 / 黑夜
+   ============================================================ */
+:root[data-theme="swiss-flat"],
+:root[data-theme="swiss-flat"][data-mode="light"] {
+    color-scheme: light;
+
+    --bg-primary: #f5f5f5;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #ebebeb;
+    --bg-card: #ffffff;
+    --bg-hover: #efefef;
+    --bg-active: #e4ebf7;
+    --bg-input: #f7f7f7;
+    --bg-modal-overlay: rgba(15, 23, 42, 0.38);
+    --viewer-overlay-bg: rgba(246, 247, 249, 0.94);
+
+    --text-primary: #111318;
+    --text-secondary: #525866;
+    --text-muted: #868e9c;
+    --text-accent: #1d4ed8;
+
+    --border-color: #e2e6ec;
+    --border-light: #d0d6e0;
+
+    --accent: #1d4ed8;
+    --accent-hover: #1e40af;
+    --accent-active: #1e3a8a;
+    --accent-contrast: #ffffff;
+    --gradient-accent: #1d4ed8;
+    --scrollbar-thumb: rgba(17, 19, 24, 0.2);
+    --scrollbar-thumb-hover: rgba(17, 19, 24, 0.36);
+
+    --danger: #dc2626;
+    --danger-hover: #b91c1c;
+    --success: #15803d;
+    --warning: #b45309;
+    --favorite-color: #d97706;
+    --favorite-empty: #9aa2b1;
+
+    --ambient-backdrop: none;
+    --glass-bg: #ffffff;
+    --glass-bg-elevated: #ffffff;
+    --glass-bg-control: #f2f4f7;
+    --glass-bg-control-hover: #e6eaf0;
+    --glass-input-bg: #f2f4f7;
+    --glass-chip-bg: #f0f2f5;
+    --glass-hover-bg: #ebeff5;
+    --glass-toggle-bg: #ffffff;
+    --glass-text: #111318;
+    --glass-text-muted: #525866;
+    --glass-text-shadow: none;
+    --glass-border: #dce1e8;
+    --glass-border-subtle: #e5e9f0;
+    --glass-control-border: #d5dbe4;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-sheen: none;
+    --liquid-glass-sheen-soft: none;
+    --liquid-glass-rim: none;
+    --liquid-glass-shadow: none;
+    --liquid-glass-shadow-sm: none;
+    --glow-color: rgba(29, 78, 216, 0.14);
+    --card-shadow: none;
+    --card-shadow-hover: none;
+    --header-glow: none;
+}
+
+:root[data-theme="swiss-flat"][data-mode="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #090a0d;
+    --bg-secondary: #111318;
+    --bg-tertiary: #191c24;
+    --bg-card: #111318;
+    --bg-hover: #1d212b;
+    --bg-active: rgba(59, 130, 246, 0.2);
+    --bg-input: #0d0f14;
+    --bg-modal-overlay: rgba(8, 10, 14, 0.72);
+    --viewer-overlay-bg: rgba(15, 17, 21, 0.95);
+
+    --text-primary: #eceff4;
+    --text-secondary: #98a2b3;
+    --text-muted: #667085;
+    --text-accent: #60a5fa;
+
+    --border-color: #262b36;
+    --border-light: #343b4a;
+
+    --accent: #3b82f6;
+    --accent-hover: #60a5fa;
+    --accent-active: #2563eb;
+    --accent-contrast: #ffffff;
+    --gradient-accent: #3b82f6;
+    --scrollbar-thumb: rgba(255, 255, 255, 0.18);
+    --scrollbar-thumb-hover: rgba(255, 255, 255, 0.32);
+
+    --danger: #f87171;
+    --danger-hover: #ef4444;
+    --success: #4ade80;
+    --warning: #fbbf24;
+    --favorite-color: #fbbf24;
+    --favorite-empty: #667085;
+
+    --ambient-backdrop: none;
+    --glass-bg: #161920;
+    --glass-bg-elevated: #1b1f28;
+    --glass-bg-control: #1f232d;
+    --glass-bg-control-hover: #292f3c;
+    --glass-input-bg: #11141a;
+    --glass-chip-bg: #1c2029;
+    --glass-hover-bg: #252a36;
+    --glass-toggle-bg: #1b1f28;
+    --glass-text: #eceff4;
+    --glass-text-muted: #98a2b3;
+    --glass-text-shadow: none;
+    --glass-border: #2c3240;
+    --glass-border-subtle: #242934;
+    --glass-control-border: #323846;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-rim: none;
+    --liquid-glass-shadow: none;
+    --liquid-glass-shadow-sm: none;
+    --glow-color: rgba(59, 130, 246, 0.2);
+    --card-shadow: none;
+    --card-shadow-hover: none;
+    --header-glow: none;
+}
+
+/* ============================================================
+   3. Soft UI Neumorphism 新拟物 — 白昼经典柔光浮雕 / 黑夜深灰柔光浮雕
+   核心法则：底面/面板/按键同色同质，零硬边框，双光源柔影 + 145deg 微曲率受光面
+   ============================================================ */
+:root[data-theme="skeuo-modern"],
+:root[data-theme="skeuo-modern"][data-mode="light"] {
+    color-scheme: light;
+
+    --bg-primary: #dfe4ec;
+    --bg-secondary: #dfe4ec;
+    --bg-tertiary: #d5dbe6;
+    --bg-card: #dfe4ec;
+    --bg-hover: #dfe4ec;
+    --bg-active: #dfe4ec;
+    --bg-input: #dfe4ec;
+    --bg-modal-overlay: rgba(168, 178, 196, 0.54);
+    --viewer-overlay-bg: rgba(223, 228, 236, 0.94);
+
+    --text-primary: #2a3140;
+    --text-secondary: #586276;
+    --text-muted: #7f8a9f;
+    --text-accent: #2f80ed;
+
+    --border-color: rgba(163, 174, 194, 0.36);
+    --border-light: rgba(255, 255, 255, 0.9);
+
+    --accent: #2f80ed;
+    --accent-hover: #256bd0;
+    --accent-active: #1d58b0;
+    --accent-contrast: #ffffff;
+    --gradient-accent: linear-gradient(135deg, #4b96ff 0%, #2f80ed 100%);
+    --scrollbar-thumb: rgba(132, 142, 163, 0.36);
+    --scrollbar-thumb-hover: rgba(92, 101, 120, 0.54);
+
+    --danger: #e03e3e;
+    --danger-hover: #c53030;
+    --success: #22a06b;
+    --warning: #e69d12;
+    --favorite-color: #ef6c00;
+    --favorite-empty: #8f9ab0;
+
+    --ambient-backdrop: none;
+    --glass-bg: #dfe4ec;
+    --glass-bg-elevated: #dfe4ec;
+    --glass-bg-control: #dfe4ec;
+    --glass-bg-control-hover: #dfe4ec;
+    --glass-input-bg: #dfe4ec;
+    --glass-chip-bg: #dfe4ec;
+    --glass-hover-bg: #dfe4ec;
+    --glass-toggle-bg: #dfe4ec;
+    --glass-text: #2a3140;
+    --glass-text-muted: #586276;
+    --glass-text-shadow: 0 1px 0 rgba(255, 255, 255, 0.88);
+    --glass-border: transparent;
+    --glass-border-subtle: rgba(163, 174, 194, 0.25);
+    --glass-control-border: transparent;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-sheen: none;
+    --liquid-glass-sheen-soft: none;
+    --liquid-glass-rim: none;
+    --skeuo-panel-bg: linear-gradient(145deg, #e7ebf2 0%, #d8dee8 100%);
+    --skeuo-btn-bg: linear-gradient(145deg, #e9edf4 0%, #d6dce6 100%);
+    --skeuo-btn-hover: linear-gradient(145deg, #eef2f8 0%, #dae0ea 100%);
+    --skeuo-well-bg: linear-gradient(145deg, #d5dbe6 0%, #e6ebf2 100%);
+    --skeuo-btn-shadow:
+        -4px -4px 9px #ffffff,
+        4px 4px 9px #b5bfd0,
+        inset 1px 1px 1px rgba(255, 255, 255, 0.78);
+    --skeuo-btn-hover-shadow:
+        -5px -5px 12px #ffffff,
+        5px 5px 12px #aab5c8,
+        inset 1px 1px 1px rgba(255, 255, 255, 0.85);
+    --skeuo-btn-pressed:
+        inset 4px 4px 8px #b5bfd0,
+        inset -4px -4px 8px #ffffff;
+    --skeuo-well-shadow:
+        inset 5px 5px 10px #b5bfd0,
+        inset -5px -5px 10px #ffffff;
+    --skeuo-item-shadow:
+        -4px -4px 8px #ffffff,
+        4px 4px 8px #b9c3d4,
+        inset 1px 1px 1px rgba(255, 255, 255, 0.72);
+    --liquid-glass-shadow:
+        -10px -10px 22px #ffffff,
+        10px 10px 22px #b5bfd0,
+        inset 1.5px 1.5px 2px rgba(255, 255, 255, 0.8),
+        inset -1px -1px 2px rgba(163, 174, 194, 0.22);
+    --liquid-glass-shadow-sm:
+        -7px -7px 16px #ffffff,
+        7px 7px 16px #b5bfd0,
+        inset 1px 1px 1.5px rgba(255, 255, 255, 0.78);
+    --glow-color: rgba(47, 128, 237, 0.26);
+    --card-shadow: -6px -6px 14px #ffffff, 6px 6px 14px #b5bfd0;
+    --card-shadow-hover: -8px -8px 18px #ffffff, 8px 8px 18px #a8b4c7;
+    --header-glow: var(--liquid-glass-shadow-sm);
+}
+
+:root[data-theme="skeuo-modern"][data-mode="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #2c313b;
+    --bg-secondary: #2c313b;
+    --bg-tertiary: #252a33;
+    --bg-card: #2c313b;
+    --bg-hover: #2c313b;
+    --bg-active: #2c313b;
+    --bg-input: #2c313b;
+    --bg-modal-overlay: rgba(14, 16, 20, 0.72);
+    --viewer-overlay-bg: rgba(36, 40, 49, 0.94);
+
+    --text-primary: #ecf1f8;
+    --text-secondary: #a8b3c7;
+    --text-muted: #7c879d;
+    --text-accent: #63adff;
+
+    --border-color: rgba(255, 255, 255, 0.06);
+    --border-light: rgba(255, 255, 255, 0.12);
+
+    --accent: #529eff;
+    --accent-hover: #70b0ff;
+    --accent-active: #3986eb;
+    --accent-contrast: #ffffff;
+    --gradient-accent: linear-gradient(135deg, #70b0ff 0%, #3b82f6 100%);
+    --scrollbar-thumb: rgba(255, 255, 255, 0.18);
+    --scrollbar-thumb-hover: rgba(255, 255, 255, 0.34);
+
+    --danger: #ff666b;
+    --danger-hover: #ff474d;
+    --success: #34d399;
+    --warning: #fbbf24;
+    --favorite-color: #ffa347;
+    --favorite-empty: #7c879d;
+
+    --ambient-backdrop: none;
+    --glass-bg: #2c313b;
+    --glass-bg-elevated: #2c313b;
+    --glass-bg-control: #2c313b;
+    --glass-bg-control-hover: #2c313b;
+    --glass-input-bg: #2c313b;
+    --glass-chip-bg: #2c313b;
+    --glass-hover-bg: #2c313b;
+    --glass-toggle-bg: #2c313b;
+    --glass-text: #ecf1f8;
+    --glass-text-muted: #a8b3c7;
+    --glass-text-shadow: 0 -1px 1px rgba(12, 14, 18, 0.85);
+    --glass-border: transparent;
+    --glass-border-subtle: rgba(255, 255, 255, 0.06);
+    --glass-control-border: transparent;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-sheen: none;
+    --liquid-glass-sheen-soft: none;
+    --liquid-glass-rim: none;
+    --skeuo-panel-bg: linear-gradient(145deg, #323844 0%, #262b34 100%);
+    --skeuo-btn-bg: linear-gradient(145deg, #343a47 0%, #262b34 100%);
+    --skeuo-btn-hover: linear-gradient(145deg, #39404e 0%, #2a2f39 100%);
+    --skeuo-well-bg: linear-gradient(145deg, #242831 0%, #313743 100%);
+    --skeuo-btn-shadow:
+        -4px -4px 9px #3c4352,
+        4px 4px 9px #14171d,
+        inset 1px 1px 1px rgba(255, 255, 255, 0.09);
+    --skeuo-btn-hover-shadow:
+        -5px -5px 12px #434b5c,
+        5px 5px 12px #101218,
+        inset 1px 1px 1.5px rgba(255, 255, 255, 0.13);
+    --skeuo-btn-pressed:
+        inset 4px 4px 9px #14171d,
+        inset -4px -4px 9px #3c4352;
+    --skeuo-well-shadow:
+        inset 5px 5px 11px #13161c,
+        inset -5px -5px 11px #3d4454;
+    --skeuo-item-shadow:
+        -4px -4px 8px #3b4250,
+        4px 4px 8px #15181e,
+        inset 1px 1px 1px rgba(255, 255, 255, 0.08);
+    --liquid-glass-shadow:
+        -10px -10px 22px #3c4352,
+        10px 10px 22px #14171d,
+        inset 1.5px 1.5px 2px rgba(255, 255, 255, 0.1),
+        inset -1px -1px 2px rgba(0, 0, 0, 0.35);
+    --liquid-glass-shadow-sm:
+        -7px -7px 16px #3c4352,
+        7px 7px 16px #14171d,
+        inset 1px 1px 1.5px rgba(255, 255, 255, 0.09);
+    --glow-color: rgba(82, 158, 255, 0.42);
+    --card-shadow: -6px -6px 14px #3b4250, 6px 6px 14px #14171d;
+    --card-shadow-hover: -8px -8px 18px #424a5a, 8px 8px 18px #101218;
+    --header-glow: var(--liquid-glass-shadow-sm);
+}
+
+/* ============================================================
+   4. Retro 98 经典复古 · 98立体 — 白昼 / 黑夜
+   ============================================================ */
+:root[data-theme="retro-98"],
+:root[data-theme="retro-98"][data-mode="light"] {
+    color-scheme: light;
+
+    --bg-primary: #008080;
+    --bg-secondary: #c0c0c0;
+    --bg-tertiary: #d4d0c8;
+    --bg-card: #c0c0c0;
+    --bg-hover: #d4d0c8;
+    --bg-active: #b8c8e8;
+    --bg-input: #ffffff;
+    --bg-modal-overlay: rgba(0, 0, 0, 0.45);
+    --viewer-overlay-bg: rgba(0, 64, 64, 0.92);
+
+    --text-primary: #000000;
+    --text-secondary: #222222;
+    --text-muted: #555555;
+    --text-accent: #000080;
+
+    --border-color: #808080;
+    --border-light: #ffffff;
+
+    --accent: #000080;
+    --accent-hover: #1084d0;
+    --accent-active: #000060;
+    --accent-contrast: #ffffff;
+    --gradient-accent: linear-gradient(90deg, #000080, #1084d0);
+    --scrollbar-thumb: #808080;
+    --scrollbar-thumb-hover: #555555;
+
+    --danger: #b00020;
+    --danger-hover: #8e0019;
+    --success: #006600;
+    --warning: #995500;
+    --favorite-color: #c98000;
+    --favorite-empty: #666666;
+
+    --ambient-backdrop: none;
+    --glass-bg: #c0c0c0;
+    --glass-bg-elevated: #c0c0c0;
+    --glass-bg-control: #c0c0c0;
+    --glass-bg-control-hover: #d4d0c8;
+    --glass-input-bg: #ffffff;
+    --glass-chip-bg: #d4d0c8;
+    --glass-hover-bg: #d8d4cc;
+    --glass-toggle-bg: #c0c0c0;
+    --glass-text: #000000;
+    --glass-text-muted: #333333;
+    --glass-text-shadow: none;
+    --glass-border: #808080;
+    --glass-border-subtle: #808080;
+    --glass-control-border: #808080;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-sheen: none;
+    --liquid-glass-sheen-soft: none;
+    --liquid-glass-rim: none;
+    --retro-btn-bg: #c0c0c0;
+    --retro-btn-text: #000000;
+    --retro-bevel-out: inset 1.5px 1.5px 0 #ffffff, inset -1.5px -1.5px 0 #404040, inset 2.5px 2.5px 0 #dfdfdf, inset -2.5px -2.5px 0 #808080;
+    --retro-bevel-in: inset 1.5px 1.5px 0 #404040, inset -1.5px -1.5px 0 #ffffff, inset 2.5px 2.5px 0 #808080;
+    --retro-title-bg: linear-gradient(90deg, #000080, #1084d0);
+    --liquid-glass-shadow: inset 2px 2px 0 #ffffff, inset -2px -2px 0 #404040, inset 3px 3px 0 #dfdfdf, inset -3px -3px 0 #808080, 4px 4px 0 rgba(0, 0, 0, 0.35);
+    --liquid-glass-shadow-sm: inset 1.5px 1.5px 0 #ffffff, inset -1.5px -1.5px 0 #404040, 2px 2px 0 rgba(0, 0, 0, 0.25);
+    --glow-color: rgba(0, 0, 128, 0.2);
+    --card-shadow: inset 1px 1px 0 #ffffff, inset -1px -1px 0 #808080;
+    --card-shadow-hover: inset 1px 1px 0 #ffffff, inset -1px -1px 0 #404040;
+    --header-glow: none;
+}
+
+:root[data-theme="retro-98"][data-mode="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #141a1d;
+    --bg-secondary: #2b2e33;
+    --bg-tertiary: #353940;
+    --bg-card: #2b2e33;
+    --bg-hover: #3a3f48;
+    --bg-active: #1f3b5c;
+    --bg-input: #171a1e;
+    --bg-modal-overlay: rgba(0, 0, 0, 0.65);
+    --viewer-overlay-bg: rgba(16, 20, 24, 0.94);
+
+    --text-primary: #e6e8ec;
+    --text-secondary: #b4b9c2;
+    --text-muted: #848a96;
+    --text-accent: #5cb8ff;
+
+    --border-color: #16181c;
+    --border-light: #4a4f59;
+
+    --accent: #0f5ea8;
+    --accent-hover: #1d78cc;
+    --accent-active: #0a447a;
+    --accent-contrast: #ffffff;
+    --gradient-accent: linear-gradient(90deg, #0b3d70, #1c70b8);
+    --scrollbar-thumb: #4a4f59;
+    --scrollbar-thumb-hover: #636976;
+
+    --danger: #ff6b6b;
+    --danger-hover: #ef4444;
+    --success: #4ade80;
+    --warning: #fbbf24;
+    --favorite-color: #fbbf24;
+    --favorite-empty: #848a96;
+
+    --ambient-backdrop: none;
+    --glass-bg: #2b2e33;
+    --glass-bg-elevated: #2b2e33;
+    --glass-bg-control: #2b2e33;
+    --glass-bg-control-hover: #383c43;
+    --glass-input-bg: #171a1e;
+    --glass-chip-bg: #22252a;
+    --glass-hover-bg: #383c43;
+    --glass-toggle-bg: #2b2e33;
+    --glass-text: #e6e8ec;
+    --glass-text-muted: #b4b9c2;
+    --glass-text-shadow: none;
+    --glass-border: #14161a;
+    --glass-border-subtle: #14161a;
+    --glass-control-border: #14161a;
+    --retro-btn-bg: #2f3339;
+    --retro-btn-text: #e6e8ec;
+    --retro-bevel-out: inset 1.5px 1.5px 0 #4f545e, inset -1.5px -1.5px 0 #121417, inset 2.5px 2.5px 0 #3f444d, inset -2.5px -2.5px 0 #1c1e22;
+    --retro-bevel-in: inset 1.5px 1.5px 0 #121417, inset -1.5px -1.5px 0 #4f545e, inset 2.5px 2.5px 0 #1c1e22;
+    --retro-title-bg: linear-gradient(90deg, #0b3d70, #1c70b8);
+    --liquid-glass-shadow: inset 2px 2px 0 #4f545e, inset -2px -2px 0 #121417, 4px 4px 0 rgba(0, 0, 0, 0.55);
+    --liquid-glass-shadow-sm: inset 1.5px 1.5px 0 #4f545e, inset -1.5px -1.5px 0 #121417, 2px 2px 0 rgba(0, 0, 0, 0.45);
+    --glow-color: rgba(29, 120, 204, 0.28);
+    --card-shadow: inset 1px 1px 0 #4a4f59, inset -1px -1px 0 #14161a;
+    --card-shadow-hover: inset 1px 1px 0 #5a606c, inset -1px -1px 0 #101215;
+    --header-glow: none;
+}
+
+/* ============================================================
+   5. Darkroom Pro 器材暗房 · 金属 — 黑夜（碳黑机身） / 白昼（银铝徕卡）
+   ============================================================ */
+:root[data-theme="darkroom-pro"],
+:root[data-theme="darkroom-pro"][data-mode="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #141517;
+    --bg-secondary: #1d1f23;
+    --bg-tertiary: #26292e;
+    --bg-card: #1e2024;
+    --bg-hover: #2a2d33;
+    --bg-active: rgba(245, 158, 11, 0.2);
+    --bg-input: #121316;
+    --bg-modal-overlay: rgba(10, 11, 13, 0.8);
+    --viewer-overlay-bg: rgba(14, 15, 17, 0.94);
+
+    --text-primary: #eceef2;
+    --text-secondary: #adb4c2;
+    --text-muted: #8b93a4;
+    --text-accent: #f59e0b;
+
+    --border-color: #2f333a;
+    --border-light: #3e434d;
+
+    --accent: #f59e0b;
+    --accent-hover: #fbbf24;
+    --accent-active: #d97706;
+    --accent-contrast: #141517;
+    --gradient-accent: linear-gradient(180deg, #fbbf24, #d97706);
+    --scrollbar-thumb: #3c4049;
+    --scrollbar-thumb-hover: #545966;
+
+    --danger: #ef4444;
+    --danger-hover: #f87171;
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --favorite-color: #f59e0b;
+    --favorite-empty: #6f7582;
+
+    --ambient-backdrop: radial-gradient(1200px ellipse at 50% 0%, rgba(245, 158, 11, 0.07), transparent 62%);
+    --glass-bg: #232730;
+    --glass-bg-elevated: #282d37;
+    --glass-bg-control: linear-gradient(180deg, #4b5260 0%, #343944 48%, #262a33 52%, #313641 100%);
+    --glass-bg-control-hover: linear-gradient(180deg, #596172 0%, #3e4452 48%, #2e333e 52%, #3a404d 100%);
+    --glass-input-bg: #111318;
+    --glass-chip-bg: #1b1e25;
+    --glass-hover-bg: #313642;
+    --glass-toggle-bg: linear-gradient(180deg, #454c59 0%, #2b303a 100%);
+    --glass-text: #f1f3f7;
+    --glass-text-muted: #a6adbb;
+    --glass-text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.85);
+    --glass-border: #4e5666;
+    --glass-border-subtle: #373d49;
+    --glass-control-border: #555e70;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-sheen: linear-gradient(135deg, #323742 0%, #1d2027 28%, #3c4250 50%, #1a1d24 74%, #2d323d 100%);
+    --liquid-glass-sheen-soft: linear-gradient(135deg, #2d323c 0%, #1f232a 50%, #2c313b 100%);
+    --liquid-glass-rim: none;
+    --metal-grain: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.065) 0 1px, rgba(0, 0, 0, 0.11) 1px 2px, transparent 2px 4px);
+    --metal-btn-bg: linear-gradient(180deg, #4b5260 0%, #343944 48%, #262a33 52%, #313641 100%);
+    --metal-btn-hover: linear-gradient(180deg, #596172 0%, #3e4452 48%, #2e333e 52%, #3a404d 100%);
+    --metal-btn-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.34),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.55),
+        0 2px 0 #0a0c10,
+        0 4px 8px rgba(0, 0, 0, 0.55);
+    --metal-inset:
+        inset 0 2px 6px rgba(0, 0, 0, 0.85),
+        inset 0 1px 1px rgba(0, 0, 0, 0.7),
+        0 1px 0 rgba(255, 255, 255, 0.14);
+    --liquid-glass-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.75),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.26),
+        inset 0 -1.5px 0 rgba(0, 0, 0, 0.75),
+        inset 1px 0 0 rgba(255, 255, 255, 0.12);
+    --liquid-glass-shadow-sm:
+        0 8px 22px rgba(0, 0, 0, 0.65),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.24),
+        inset 0 -1.5px 0 rgba(0, 0, 0, 0.7);
+    --glow-color: rgba(245, 158, 11, 0.36);
+    --card-shadow: 0 3px 10px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    --card-shadow-hover: 0 6px 18px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    --header-glow: none;
+}
+
+:root[data-theme="darkroom-pro"][data-mode="light"] {
+    color-scheme: light;
+
+    --bg-primary: #cfd5df;
+    --bg-secondary: #dfe4ec;
+    --bg-tertiary: #c4cbd7;
+    --bg-card: #e3e7ee;
+    --bg-hover: #cdd3de;
+    --bg-active: rgba(217, 119, 6, 0.16);
+    --bg-input: #eef1f6;
+    --bg-modal-overlay: rgba(20, 24, 32, 0.44);
+    --viewer-overlay-bg: rgba(207, 213, 223, 0.94);
+
+    --text-primary: #181c24;
+    --text-secondary: #3c4454;
+    --text-muted: #4f586a;
+    --text-accent: #b45309;
+
+    --border-color: #a6b0c0;
+    --border-light: #ffffff;
+
+    --accent: #d97706;
+    --accent-hover: #b45309;
+    --accent-active: #92400e;
+    --accent-contrast: #ffffff;
+    --gradient-accent: linear-gradient(180deg, #f59e0b, #d97706);
+    --scrollbar-thumb: #8f99aa;
+    --scrollbar-thumb-hover: #6d7788;
+
+    --danger: #dc2626;
+    --danger-hover: #b91c1c;
+    --success: #15803d;
+    --warning: #b45309;
+    --favorite-color: #d97706;
+    --favorite-empty: #727b8c;
+
+    --ambient-backdrop: none;
+    --glass-bg: #dde2ea;
+    --glass-bg-elevated: #e8ecf2;
+    --glass-bg-control: linear-gradient(180deg, #ffffff 0%, #e1e6ee 48%, #cbd2de 52%, #dde2ea 100%);
+    --glass-bg-control-hover: linear-gradient(180deg, #ffffff 0%, #edf1f7 48%, #d7dde8 52%, #e6ebf2 100%);
+    --glass-input-bg: #eef1f6;
+    --glass-chip-bg: #d5dbe5;
+    --glass-hover-bg: #ced4df;
+    --glass-toggle-bg: linear-gradient(180deg, #ffffff 0%, #d4dae4 100%);
+    --glass-text: #181c24;
+    --glass-text-muted: #485060;
+    --glass-text-shadow: 0 1px 0 rgba(255, 255, 255, 0.92);
+    --glass-border: #9da7b8;
+    --glass-border-subtle: #b6bfce;
+    --glass-control-border: #959fb1;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-sheen: linear-gradient(135deg, #f2f5f9 0%, #cbd2de 26%, #fafcff 48%, #bec6d4 74%, #e5e9f0 100%);
+    --liquid-glass-sheen-soft: linear-gradient(135deg, #edf0f5 0%, #cfd5e0 50%, #e6eaf0 100%);
+    --liquid-glass-rim: none;
+    --metal-grain: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.38) 0 1px, rgba(70, 80, 100, 0.08) 1px 2px, transparent 2px 4px);
+    --metal-btn-bg: linear-gradient(180deg, #ffffff 0%, #e1e6ee 48%, #cbd2de 52%, #dde2ea 100%);
+    --metal-btn-hover: linear-gradient(180deg, #ffffff 0%, #edf1f7 48%, #d7dde8 52%, #e6ebf2 100%);
+    --metal-btn-shadow:
+        inset 0 1px 0 #ffffff,
+        inset 0 -1px 0 rgba(110, 120, 140, 0.35),
+        0 2px 0 #959fb1,
+        0 3px 6px rgba(20, 24, 32, 0.18);
+    --metal-inset:
+        inset 0 2px 5px rgba(24, 30, 42, 0.24),
+        inset 0 1px 1px rgba(24, 30, 42, 0.16),
+        0 1px 0 rgba(255, 255, 255, 0.95);
+    --liquid-glass-shadow:
+        0 10px 28px rgba(20, 24, 32, 0.2),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.96),
+        inset 0 -1.5px 0 rgba(120, 130, 150, 0.42),
+        inset 1px 0 0 rgba(255, 255, 255, 0.72);
+    --liquid-glass-shadow-sm:
+        0 6px 18px rgba(20, 24, 32, 0.16),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.95),
+        inset 0 -1px 0 rgba(120, 130, 150, 0.38);
+    --glow-color: rgba(217, 119, 6, 0.24);
+    --card-shadow: 0 2px 6px rgba(20, 24, 32, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    --card-shadow-hover: 0 5px 14px rgba(20, 24, 32, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    --header-glow: none;
+}
+
+/* ============================================================
+   6. Paper Album 艺术纸质相册 · 拍立得 — 白昼（暖色棉纸） / 黑夜（精装皮面暗册）
+   ============================================================ */
+:root[data-theme="paper-album"],
+:root[data-theme="paper-album"][data-mode="light"] {
+    color-scheme: light;
+
+    --bg-primary: #f2ebe0;
+    --bg-secondary: #fbf7ef;
+    --bg-tertiary: #ebe1d1;
+    --bg-card: #fffdf8;
+    --bg-hover: rgba(156, 66, 33, 0.1);
+    --bg-active: rgba(156, 66, 33, 0.16);
+    --bg-input: #fffdf8;
+    --bg-modal-overlay: rgba(42, 33, 27, 0.42);
+    --viewer-overlay-bg: rgba(242, 235, 224, 0.94);
+
+    --text-primary: #2a211b;
+    --text-secondary: #5c4d41;
+    --text-muted: #8a7866;
+    --text-accent: #8c3719;
+
+    --border-color: #d6c7b2;
+    --border-light: #e5dac9;
+
+    --accent: #9c4221;
+    --accent-hover: #b54e28;
+    --accent-active: #7a3116;
+    --accent-contrast: #fffaf2;
+    --gradient-accent: linear-gradient(135deg, #9c4221, #c2653c);
+    --scrollbar-thumb: #bfb09a;
+    --scrollbar-thumb-hover: #9c8c76;
+
+    --danger: #b42318;
+    --danger-hover: #912018;
+    --success: #2f6f4e;
+    --warning: #b45309;
+    --favorite-color: #c2410c;
+    --favorite-empty: #9a8a78;
+
+    --paper-grain:
+        repeating-linear-gradient(0deg, rgba(110, 86, 62, 0.035) 0 1px, transparent 1px 4px),
+        repeating-linear-gradient(90deg, rgba(110, 86, 62, 0.028) 0 1px, transparent 1px 5px),
+        radial-gradient(rgba(120, 92, 64, 0.06) 0.7px, transparent 0.7px);
+    --polaroid-frame: #fffdf9;
+    --polaroid-border: #e4d8c6;
+    --polaroid-ink: #2a211b;
+    --polaroid-shadow: 0 3px 10px rgba(42, 33, 27, 0.13), 0 1px 2px rgba(42, 33, 27, 0.08);
+    --polaroid-shadow-hover: 0 12px 28px rgba(42, 33, 27, 0.22), 0 2px 6px rgba(42, 33, 27, 0.12);
+    --album-serif: Georgia, "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+
+    --ambient-backdrop: radial-gradient(980px 620px at 15% 10%, rgba(194, 145, 92, 0.12), transparent 64%);
+    --glass-bg: #fbf7ef;
+    --glass-bg-elevated: #fffdf8;
+    --glass-bg-control: #f4ece0;
+    --glass-bg-control-hover: #ebe0cf;
+    --glass-input-bg: #fffdf8;
+    --glass-chip-bg: #efe5d6;
+    --glass-hover-bg: #ebe0cf;
+    --glass-toggle-bg: #f4ece0;
+    --glass-text: #2a211b;
+    --glass-text-muted: #5c4d41;
+    --glass-text-shadow: none;
+    --glass-border: #d6c7b2;
+    --glass-border-subtle: #e5dac9;
+    --glass-control-border: #cbb99f;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-sheen: none;
+    --liquid-glass-sheen-soft: none;
+    --liquid-glass-rim: none;
+    --liquid-glass-shadow: 0 6px 22px rgba(42, 33, 27, 0.1), 0 1px 3px rgba(42, 33, 27, 0.06);
+    --liquid-glass-shadow-sm: 0 3px 12px rgba(42, 33, 27, 0.09);
+    --glow-color: rgba(156, 66, 33, 0.22);
+    --card-shadow: var(--polaroid-shadow);
+    --card-shadow-hover: var(--polaroid-shadow-hover);
+    --header-glow: none;
+}
+
+:root[data-theme="paper-album"][data-mode="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #1a1613;
+    --bg-secondary: #241f1a;
+    --bg-tertiary: #2f2923;
+    --bg-card: #28231e;
+    --bg-hover: rgba(217, 138, 95, 0.14);
+    --bg-active: rgba(217, 138, 95, 0.22);
+    --bg-input: #1d1915;
+    --bg-modal-overlay: rgba(10, 8, 6, 0.72);
+    --viewer-overlay-bg: rgba(20, 17, 14, 0.95);
+
+    --text-primary: #f0e7d8;
+    --text-secondary: #bfb09c;
+    --text-muted: #9e8f7d;
+    --text-accent: #e59d73;
+
+    --border-color: #423930;
+    --border-light: #352e27;
+
+    --accent: #d98a5f;
+    --accent-hover: #e5a17b;
+    --accent-active: #b86c43;
+    --accent-contrast: #1a1613;
+    --gradient-accent: linear-gradient(135deg, #c9794f, #e5a17b);
+    --scrollbar-thumb: #4e4439;
+    --scrollbar-thumb-hover: #695c4e;
+
+    --danger: #f07167;
+    --danger-hover: #e05a4f;
+    --success: #6abf8b;
+    --warning: #e5a94c;
+    --favorite-color: #e87a5d;
+    --favorite-empty: #7c6f60;
+
+    --paper-grain:
+        repeating-linear-gradient(0deg, rgba(255, 236, 210, 0.025) 0 1px, transparent 1px 4px),
+        repeating-linear-gradient(90deg, rgba(255, 236, 210, 0.02) 0 1px, transparent 1px 5px),
+        radial-gradient(rgba(255, 236, 210, 0.045) 0.7px, transparent 0.7px);
+    --polaroid-frame: #f5efe4;
+    --polaroid-border: #d8ccb8;
+    --polaroid-ink: #2a211b;
+    --polaroid-shadow: 0 5px 16px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.3);
+    --polaroid-shadow-hover: 0 14px 32px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(217, 138, 95, 0.45);
+    --album-serif: Georgia, "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+
+    --ambient-backdrop: radial-gradient(980px 620px at 18% 12%, rgba(217, 138, 95, 0.09), transparent 64%);
+    --glass-bg: #241f1a;
+    --glass-bg-elevated: #2c2620;
+    --glass-bg-control: #2f2923;
+    --glass-bg-control-hover: #3b342c;
+    --glass-input-bg: #1c1814;
+    --glass-chip-bg: #2f2923;
+    --glass-hover-bg: #38312a;
+    --glass-toggle-bg: #2f2923;
+    --glass-text: #f0e7d8;
+    --glass-text-muted: #bfb09c;
+    --glass-text-shadow: none;
+    --glass-border: #423930;
+    --glass-border-subtle: #352e27;
+    --glass-control-border: #51463b;
+    --liquid-glass-filter: none;
+    --liquid-glass-filter-sm: none;
+    --liquid-glass-sheen: none;
+    --liquid-glass-sheen-soft: none;
+    --liquid-glass-rim: none;
+    --liquid-glass-shadow: 0 10px 28px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 240, 220, 0.06);
+    --liquid-glass-shadow-sm: 0 5px 16px rgba(0, 0, 0, 0.38);
+    --glow-color: rgba(217, 138, 95, 0.28);
+    --card-shadow: var(--polaroid-shadow);
+    --card-shadow-hover: var(--polaroid-shadow-hover);
+    --header-glow: none;
+}
+
+/* ============================================================
+   7. Cyber HUD 赛博 HUD 终端 (Cyberpunk 2077 灵感) — 黑夜（夜之城义眼） / 白昼（荒坂实验室）
+   ============================================================ */
+:root[data-theme="cyber-hud"],
+:root[data-theme="cyber-hud"][data-mode="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #0a080d;
+    --bg-secondary: #120c15;
+    --bg-tertiary: #1c1220;
+    --bg-card: #120c15;
+    --bg-hover: rgba(0, 240, 255, 0.14);
+    --bg-active: rgba(252, 238, 10, 0.2);
+    --bg-input: #0b070e;
+    --bg-modal-overlay: rgba(6, 3, 9, 0.8);
+    --viewer-overlay-bg: rgba(8, 5, 11, 0.95);
+
+    --text-primary: #f4efe6;
+    --text-secondary: #b8a8b8;
+    --text-muted: #917e94;
+    --text-accent: #00f0ff;
+
+    --hud-red: #ff2a55;
+    --hud-cyan: #00f0ff;
+
+    --border-color: rgba(255, 42, 85, 0.46);
+    --border-light: rgba(255, 42, 85, 0.22);
+
+    --accent: #fcee0a;
+    --accent-hover: #fff44f;
+    --accent-active: #d9cc00;
+    --accent-contrast: #0a080d;
+    --gradient-accent: linear-gradient(135deg, #fcee0a 0%, #ff2a55 100%);
+    --scrollbar-thumb: rgba(255, 42, 85, 0.52);
+    --scrollbar-thumb-hover: #fcee0a;
+
+    --danger: #ff2a55;
+    --danger-hover: #ff003c;
+    --success: #00f0ff;
+    --warning: #fcee0a;
+    --favorite-color: #ff2a55;
+    --favorite-empty: #766478;
+
+    --hud-mono: "JetBrains Mono", "Cascadia Code", "Consolas", "SF Mono", "Microsoft YaHei UI", monospace;
+    --hud-line: color-mix(in srgb, var(--hud-red) 58%, transparent);
+    --hud-line-strong: color-mix(in srgb, var(--accent) 88%, transparent);
+    --hud-corner-wedges:
+        linear-gradient(135deg, var(--accent) 0 10px, transparent 10.5px),
+        linear-gradient(-45deg, var(--hud-red) 0 10px, transparent 10.5px),
+        linear-gradient(90deg, var(--accent) 0 28%, var(--hud-red) 28% 100%);
+    --hud-glow: 0 0 18px color-mix(in srgb, var(--hud-red) 28%, transparent), inset 0 0 14px color-mix(in srgb, var(--hud-red) 12%, transparent);
+    --hud-glow-sm: 0 0 10px color-mix(in srgb, var(--hud-red) 26%, transparent);
+    --hud-grid:
+        linear-gradient(rgba(255, 42, 85, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 240, 255, 0.035) 1px, transparent 1px),
+        repeating-linear-gradient(0deg, rgba(255, 42, 85, 0.03) 0 1px, transparent 1px 3px);
+
+    --ambient-backdrop:
+        radial-gradient(960px 580px at 12% 6%, rgba(255, 42, 85, 0.14), transparent 62%),
+        radial-gradient(920px 560px at 88% 92%, rgba(0, 240, 255, 0.11), transparent 62%),
+        radial-gradient(760px 480px at 54% 102%, rgba(252, 238, 10, 0.07), transparent 62%);
+    --glass-bg: rgba(18, 12, 21, 0.9);
+    --glass-bg-elevated: rgba(22, 14, 26, 0.94);
+    --glass-bg-control: rgba(28, 18, 32, 0.92);
+    --glass-bg-control-hover: rgba(0, 240, 255, 0.14);
+    --glass-input-bg: rgba(11, 7, 14, 0.94);
+    --glass-chip-bg: rgba(28, 18, 32, 0.9);
+    --glass-hover-bg: rgba(0, 240, 255, 0.14);
+    --glass-toggle-bg: rgba(28, 18, 32, 0.92);
+    --glass-text: #f4efe6;
+    --glass-text-muted: #b0a0b0;
+    --glass-text-shadow: 0 0 8px rgba(0, 240, 255, 0.18);
+    --glass-border: var(--hud-line);
+    --glass-border-subtle: rgba(255, 42, 85, 0.22);
+    --glass-control-border: var(--hud-line);
+    --liquid-glass-filter: blur(10px);
+    --liquid-glass-filter-sm: blur(8px);
+    --liquid-glass-sheen: none;
+    --liquid-glass-sheen-soft: none;
+    --liquid-glass-rim: none;
+    --liquid-glass-shadow: var(--hud-glow);
+    --liquid-glass-shadow-sm: var(--hud-glow-sm);
+    --glow-color: rgba(252, 238, 10, 0.34);
+    --card-shadow: 0 0 0 1px var(--hud-line);
+    --card-shadow-hover: 0 0 18px color-mix(in srgb, var(--accent) 44%, transparent), 0 0 0 1.5px var(--accent);
+    --header-glow: none;
+}
+
+:root[data-theme="cyber-hud"][data-mode="light"] {
+    color-scheme: light;
+
+    --bg-primary: #eceff2;
+    --bg-secondary: #f7f9fb;
+    --bg-tertiary: #e2e7ec;
+    --bg-card: #fafcfd;
+    --bg-hover: rgba(0, 139, 153, 0.11);
+    --bg-active: rgba(230, 0, 57, 0.14);
+    --bg-input: #ffffff;
+    --bg-modal-overlay: rgba(17, 19, 24, 0.38);
+    --viewer-overlay-bg: rgba(236, 239, 242, 0.95);
+
+    --text-primary: #111318;
+    --text-secondary: #3f4754;
+    --text-muted: #6c7686;
+    --text-accent: #c90032;
+
+    --hud-red: #e60039;
+    --hud-cyan: #007f99;
+
+    --border-color: rgba(230, 0, 57, 0.38);
+    --border-light: rgba(230, 0, 57, 0.18);
+
+    --accent: #e60039;
+    --accent-hover: #ff1a52;
+    --accent-active: #b8002e;
+    --accent-contrast: #ffffff;
+    --gradient-accent: linear-gradient(135deg, #e60039 0%, #d4a600 100%);
+    --scrollbar-thumb: rgba(230, 0, 57, 0.36);
+    --scrollbar-thumb-hover: #e60039;
+
+    --danger: #d90429;
+    --danger-hover: #b80322;
+    --success: #007f99;
+    --warning: #c88a00;
+    --favorite-color: #e60039;
+    --favorite-empty: #6c7686;
+
+    --hud-mono: "JetBrains Mono", "Cascadia Code", "Consolas", "SF Mono", "Microsoft YaHei UI", monospace;
+    --hud-line: color-mix(in srgb, var(--hud-red) 46%, transparent);
+    --hud-line-strong: color-mix(in srgb, var(--accent) 85%, transparent);
+    --hud-corner-wedges:
+        linear-gradient(135deg, var(--accent) 0 10px, transparent 10.5px),
+        linear-gradient(-45deg, var(--hud-cyan) 0 10px, transparent 10.5px),
+        linear-gradient(90deg, var(--accent) 0 28%, var(--hud-cyan) 28% 100%);
+    --hud-glow: 0 4px 16px color-mix(in srgb, var(--hud-red) 12%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--hud-red) 18%, transparent);
+    --hud-glow-sm: 0 2px 8px color-mix(in srgb, var(--hud-red) 12%, transparent);
+    --hud-grid:
+        linear-gradient(rgba(230, 0, 57, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 127, 153, 0.045) 1px, transparent 1px);
+
+    --ambient-backdrop:
+        radial-gradient(920px 560px at 14% 8%, rgba(230, 0, 57, 0.08), transparent 62%),
+        radial-gradient(880px 520px at 88% 92%, rgba(0, 127, 153, 0.08), transparent 62%);
+    --glass-bg: rgba(247, 249, 251, 0.92);
+    --glass-bg-elevated: rgba(252, 253, 255, 0.96);
+    --glass-bg-control: #e8edf2;
+    --glass-bg-control-hover: rgba(0, 127, 153, 0.12);
+    --glass-input-bg: #ffffff;
+    --glass-chip-bg: #e4eaf0;
+    --glass-hover-bg: rgba(0, 127, 153, 0.1);
+    --glass-toggle-bg: #e8edf2;
+    --glass-text: #111318;
+    --glass-text-muted: #3f4754;
+    --glass-text-shadow: none;
+    --glass-border: var(--hud-line);
+    --glass-border-subtle: rgba(230, 0, 57, 0.18);
+    --glass-control-border: var(--hud-line);
+    --liquid-glass-filter: blur(10px);
+    --liquid-glass-filter-sm: blur(8px);
+    --liquid-glass-sheen: none;
+    --liquid-glass-sheen-soft: none;
+    --liquid-glass-rim: none;
+    --liquid-glass-shadow: var(--hud-glow);
+    --liquid-glass-shadow-sm: var(--hud-glow-sm);
+    --glow-color: rgba(230, 0, 57, 0.24);
+    --card-shadow: 0 0 0 1px var(--hud-line);
+    --card-shadow-hover: 0 6px 18px color-mix(in srgb, var(--accent) 26%, transparent), 0 0 0 1.5px var(--accent);
+    --header-glow: none;
+}
+
+/* 氛围色调激活时，2077 HUD 的边框/发光/青蓝遥测色全部随所选氛围联动；点击「恢复默认」即还原 2077 招牌电黄+赤红+青蓝 */
+:root[data-theme="cyber-hud"][data-atmosphere] {
+    --hud-red: var(--accent);
+    --hud-cyan: var(--text-accent);
+}
+
+/* ============================================================
+   正交氛围色调层 (data-atmosphere) — 跨 7 大流派 × 黑夜/白昼生效
+   1. aurora     — 🌌 极光 (北极青碧 + 蓝紫极光光幕)
+   2. magma      — 🌋 熔岩 (熔融岩浆橙红 + 炙热余烬)
+   3. cyber-neon — ⚡ 赛博霓虹 (霓虹青 + 赛博洋红双色电光)
+   4. sakura     — 🌸 樱雾 (柔粉樱花 + 薰衣草晨雾)
+   5. emerald    — 🌲 翡翠 (深林幽翠 + 萤光青苔)
+   6. sunset     — 🌅 落日 (黄金余晖 + 珊瑚暮紫)
+   ============================================================ */
+
+/* 1. 🌌 极光 Aurora */
+:root[data-theme][data-mode="dark"][data-atmosphere="aurora"] {
+    --accent: #38bdf8;
+    --accent-hover: #7dd3fc;
+    --accent-active: #0284c7;
+    --accent-contrast: #06131f;
+    --text-accent: #5eead4;
+    --glow-color: rgba(56, 189, 248, 0.5);
+    --bg-active: rgba(45, 212, 191, 0.22);
+    --gradient-accent: linear-gradient(135deg, #2dd4bf 0%, #38bdf8 52%, #818cf8 100%);
+    --ambient-backdrop:
+        radial-gradient(1250px 780px at 14% -4%, rgba(45, 212, 191, 0.56), transparent 64%),
+        radial-gradient(1120px 740px at 86% 8%, rgba(56, 189, 248, 0.50), transparent 62%),
+        radial-gradient(1180px 720px at 54% 102%, rgba(129, 140, 248, 0.46), transparent 66%);
+}
+:root[data-theme][data-mode="light"][data-atmosphere="aurora"] {
+    --accent: #0284c7;
+    --accent-hover: #0369a1;
+    --accent-active: #075985;
+    --accent-contrast: #ffffff;
+    --text-accent: #0f766e;
+    --glow-color: rgba(14, 165, 233, 0.34);
+    --bg-active: rgba(14, 165, 233, 0.18);
+    --gradient-accent: linear-gradient(135deg, #14b8a6 0%, #0284c7 52%, #6366f1 100%);
+    --ambient-backdrop:
+        radial-gradient(1250px 780px at 14% -4%, rgba(45, 212, 191, 0.46), transparent 64%),
+        radial-gradient(1120px 740px at 86% 8%, rgba(56, 189, 248, 0.44), transparent 62%),
+        radial-gradient(1180px 720px at 54% 102%, rgba(129, 140, 248, 0.38), transparent 66%);
+}
+
+/* 2. 🌋 熔岩 Magma */
+:root[data-theme][data-mode="dark"][data-atmosphere="magma"] {
+    --accent: #ff5a1f;
+    --accent-hover: #ff7a45;
+    --accent-active: #dc2626;
+    --accent-contrast: #ffffff;
+    --text-accent: #ff7a45;
+    --glow-color: rgba(255, 90, 31, 0.52);
+    --bg-active: rgba(255, 90, 31, 0.24);
+    --gradient-accent: linear-gradient(135deg, #f59e0b 0%, #ff5a1f 52%, #dc2626 100%);
+    --ambient-backdrop:
+        radial-gradient(1240px 760px at 16% 100%, rgba(255, 90, 31, 0.56), transparent 64%),
+        radial-gradient(1080px 700px at 88% 8%, rgba(220, 38, 38, 0.48), transparent 62%),
+        radial-gradient(1050px 620px at 50% -6%, rgba(245, 158, 11, 0.38), transparent 62%);
+}
+:root[data-theme][data-mode="light"][data-atmosphere="magma"] {
+    --accent: #ea580c;
+    --accent-hover: #c2410c;
+    --accent-active: #9a3412;
+    --accent-contrast: #ffffff;
+    --text-accent: #c2410c;
+    --glow-color: rgba(234, 88, 12, 0.34);
+    --bg-active: rgba(234, 88, 12, 0.18);
+    --gradient-accent: linear-gradient(135deg, #f59e0b 0%, #ea580c 52%, #dc2626 100%);
+    --ambient-backdrop:
+        radial-gradient(1240px 760px at 16% 100%, rgba(251, 146, 60, 0.48), transparent 64%),
+        radial-gradient(1080px 700px at 88% 8%, rgba(248, 113, 113, 0.42), transparent 62%),
+        radial-gradient(1050px 620px at 50% -6%, rgba(251, 191, 36, 0.40), transparent 62%);
+}
+
+/* 3. ⚡ 赛博霓虹 Cyber Neon */
+:root[data-theme][data-mode="dark"][data-atmosphere="cyber-neon"] {
+    --accent: #00f5d4;
+    --accent-hover: #5efce8;
+    --accent-active: #00c4a7;
+    --accent-contrast: #061414;
+    --text-accent: #00f5d4;
+    --glow-color: rgba(255, 42, 133, 0.52);
+    --bg-active: rgba(0, 245, 212, 0.22);
+    --gradient-accent: linear-gradient(135deg, #00f5d4 0%, #7c3aed 52%, #ff2a85 100%);
+    --ambient-backdrop:
+        radial-gradient(1180px 740px at 12% 4%, rgba(0, 245, 212, 0.50), transparent 62%),
+        radial-gradient(1180px 740px at 88% 92%, rgba(255, 42, 133, 0.54), transparent 62%),
+        radial-gradient(1040px 680px at 78% 8%, rgba(124, 58, 237, 0.44), transparent 60%);
+}
+:root[data-theme][data-mode="light"][data-atmosphere="cyber-neon"] {
+    --accent: #db2777;
+    --accent-hover: #be185d;
+    --accent-active: #9d174d;
+    --accent-contrast: #ffffff;
+    --text-accent: #be185d;
+    --glow-color: rgba(219, 39, 119, 0.34);
+    --bg-active: rgba(219, 39, 119, 0.16);
+    --gradient-accent: linear-gradient(135deg, #06b6d4 0%, #7c3aed 52%, #ec4899 100%);
+    --ambient-backdrop:
+        radial-gradient(1180px 740px at 12% 4%, rgba(34, 211, 238, 0.44), transparent 62%),
+        radial-gradient(1180px 740px at 88% 92%, rgba(244, 114, 182, 0.48), transparent 62%),
+        radial-gradient(1040px 680px at 78% 8%, rgba(167, 139, 250, 0.38), transparent 60%);
+}
+
+/* 4. 🌸 樱雾 Sakura */
+:root[data-theme][data-mode="dark"][data-atmosphere="sakura"] {
+    --accent: #f472b6;
+    --accent-hover: #f9a8d4;
+    --accent-active: #db2777;
+    --accent-contrast: #1a0b14;
+    --text-accent: #f9a8d4;
+    --glow-color: rgba(244, 114, 182, 0.48);
+    --bg-active: rgba(244, 114, 182, 0.22);
+    --gradient-accent: linear-gradient(135deg, #fda4af 0%, #f472b6 52%, #c084fc 100%);
+    --ambient-backdrop:
+        radial-gradient(1220px 760px at 18% 0%, rgba(244, 114, 182, 0.50), transparent 64%),
+        radial-gradient(1100px 720px at 84% 14%, rgba(192, 132, 252, 0.44), transparent 62%),
+        radial-gradient(1100px 680px at 45% 100%, rgba(251, 113, 133, 0.38), transparent 64%);
+}
+:root[data-theme][data-mode="light"][data-atmosphere="sakura"] {
+    --accent: #db2777;
+    --accent-hover: #be185d;
+    --accent-active: #9d174d;
+    --accent-contrast: #ffffff;
+    --text-accent: #be185d;
+    --glow-color: rgba(236, 72, 153, 0.32);
+    --bg-active: rgba(236, 72, 153, 0.16);
+    --gradient-accent: linear-gradient(135deg, #fb7185 0%, #ec4899 52%, #a855f7 100%);
+    --ambient-backdrop:
+        radial-gradient(1220px 760px at 18% 0%, rgba(249, 168, 212, 0.56), transparent 64%),
+        radial-gradient(1100px 720px at 84% 14%, rgba(216, 180, 254, 0.48), transparent 62%),
+        radial-gradient(1100px 680px at 45% 100%, rgba(253, 164, 175, 0.44), transparent 64%);
+}
+
+/* 5. 🌲 翡翠 Emerald */
+:root[data-theme][data-mode="dark"][data-atmosphere="emerald"] {
+    --accent: #10b981;
+    --accent-hover: #34d399;
+    --accent-active: #059669;
+    --accent-contrast: #041911;
+    --text-accent: #34d399;
+    --glow-color: rgba(16, 185, 129, 0.48);
+    --bg-active: rgba(16, 185, 129, 0.22);
+    --gradient-accent: linear-gradient(135deg, #84cc16 0%, #10b981 52%, #14b8a6 100%);
+    --ambient-backdrop:
+        radial-gradient(1240px 780px at 15% 4%, rgba(16, 185, 129, 0.54), transparent 64%),
+        radial-gradient(1100px 720px at 86% 88%, rgba(20, 184, 166, 0.48), transparent 62%),
+        radial-gradient(1020px 620px at 76% 6%, rgba(132, 204, 22, 0.34), transparent 60%);
+}
+:root[data-theme][data-mode="light"][data-atmosphere="emerald"] {
+    --accent: #059669;
+    --accent-hover: #047857;
+    --accent-active: #065f46;
+    --accent-contrast: #ffffff;
+    --text-accent: #047857;
+    --glow-color: rgba(5, 150, 105, 0.32);
+    --bg-active: rgba(5, 150, 105, 0.16);
+    --gradient-accent: linear-gradient(135deg, #65a30d 0%, #059669 52%, #0d9488 100%);
+    --ambient-backdrop:
+        radial-gradient(1240px 780px at 15% 4%, rgba(52, 211, 153, 0.48), transparent 64%),
+        radial-gradient(1100px 720px at 86% 88%, rgba(45, 212, 191, 0.42), transparent 62%),
+        radial-gradient(1020px 620px at 76% 6%, rgba(163, 230, 53, 0.38), transparent 60%);
+}
+
+/* 6. 🌅 落日 Sunset */
+:root[data-theme][data-mode="dark"][data-atmosphere="sunset"] {
+    --accent: #f59e0b;
+    --accent-hover: #fbbf24;
+    --accent-active: #d97706;
+    --accent-contrast: #1a1004;
+    --text-accent: #fbbf24;
+    --glow-color: rgba(245, 158, 11, 0.5);
+    --bg-active: rgba(245, 158, 11, 0.22);
+    --gradient-accent: linear-gradient(135deg, #fbbf24 0%, #fb7185 52%, #8b5cf6 100%);
+    --ambient-backdrop:
+        radial-gradient(1260px 760px at 16% -4%, rgba(245, 158, 11, 0.54), transparent 64%),
+        radial-gradient(1120px 740px at 56% 10%, rgba(251, 113, 133, 0.44), transparent 62%),
+        radial-gradient(1180px 720px at 88% 96%, rgba(139, 92, 246, 0.48), transparent 64%);
+}
+:root[data-theme][data-mode="light"][data-atmosphere="sunset"] {
+    --accent: #d97706;
+    --accent-hover: #b45309;
+    --accent-active: #92400e;
+    --accent-contrast: #ffffff;
+    --text-accent: #b45309;
+    --glow-color: rgba(217, 119, 6, 0.32);
+    --bg-active: rgba(217, 119, 6, 0.17);
+    --gradient-accent: linear-gradient(135deg, #f59e0b 0%, #f43f5e 52%, #7c3aed 100%);
+    --ambient-backdrop:
+        radial-gradient(1260px 760px at 16% -4%, rgba(251, 191, 36, 0.50), transparent 64%),
+        radial-gradient(1120px 740px at 56% 10%, rgba(253, 164, 175, 0.46), transparent 62%),
+        radial-gradient(1180px 720px at 88% 96%, rgba(167, 139, 250, 0.42), transparent 64%);
+}

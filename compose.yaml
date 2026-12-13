@@ -1,0 +1,35 @@
+# PURPOSE: Run the immutable Gallery App/Controller image with local CPU inference.
+# WHEN: Use scripts/deploy_local.ps1 for beginner-facing local deployment.
+# MAINTAIN: Keep the Controller as the only database writer and source mounts read-only.
+# DO NOT: Build images, reserve GPUs, hard-code credentials, or write the source library.
+services:
+  app:
+    image: ${GALLERY_APP_IMAGE_ID:?set immutable GALLERY_APP_IMAGE_ID}
+    user: "0:0"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      AISMART_APP_CPU_ONLY: "1"
+      AISMART_DEFAULT_PROFILE: container
+      AISMART_LIBRARY_1_PROFILE: container
+      AISMART_LIBRARY_1_NAME: Container library
+      AISMART_LIBRARY_1_SOURCE_DIR: /library
+      AISMART_LIBRARY_1_DATABASE_DIR: /data
+      AISMART_LIBRARY_1_PORT: "37423"
+      AISMART_FACE_PROCESS_TRANSPORT: ${GALLERY_FACE_PROCESS_TRANSPORT:-local}
+      AISMART_FACE_PROCESS_WORKER_URLS: ${GALLERY_GPU_WORKER_URLS:-}
+      AISMART_GPU_PROCESS_TRANSPORT: ${GALLERY_GPU_PROCESS_TRANSPORT:-local}
+      AISMART_GPU_PROCESS_WORKER_URLS: ${GALLERY_GPU_WORKER_URLS:-}
+    ports:
+      - "${GALLERY_APP_BIND:-127.0.0.1}:${GALLERY_APP_PORT:-37423}:37423"
+    volumes:
+      - ${GALLERY_SOURCE_DIR:-./sample_library}:/library:ro
+      - ${GALLERY_DATA_DIR:-./database/local}:/data:rw
+    tmpfs:
+      - /run/gallery-secrets:uid=0,gid=0,mode=0700
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  worker_jobs:

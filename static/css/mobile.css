@@ -1,0 +1,598 @@
+/* ============================================================
+   AISmart Gallery — 移动端 (手机/平板) 响应式适配
+   断点: ≤768px (手机), ≤1024px (平板)
+   ============================================================ */
+
+/* ============================================================
+   一、平板适配 (≤1024px)
+   ============================================================ */
+@media (max-width: 1024px) {
+    :root {
+        /* !important 压过拖拽写入的 inline CSS 变量（documentElement.style），
+           防止拖宽过的宽度破坏窄屏布局（任务7 窄屏保护） */
+        --sidebar-width: 200px !important;
+        --timeline-width: 140px !important;
+    }
+    /* 平板不拖拽，但保留 16px 控制轨道与独立收起/展开按钮。 */
+    .panel-resize-handle {
+        display: block !important;
+        width: 16px;
+        flex: 0 0 16px;
+        cursor: default;
+        background: transparent;
+    }
+    .panel-resize-handle::before {
+        display: none;
+    }
+    .panel-resize-handle .desktop-panel-toggle {
+        display: flex !important;
+    }
+}
+
+/* ============================================================
+   二、手机适配 (≤768px)
+   ============================================================ */
+@media (max-width: 768px) {
+
+    /* --- 全局基础 --- */
+    html, body {
+        overflow: hidden;
+        touch-action: manipulation;
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        height: 100dvh;
+    }
+
+    :root {
+        --header-height: auto;
+        --footer-height: 40px;
+        --sidebar-width: 280px !important;   /* !important 压过拖拽 inline 变量（任务7 窄屏保护） */
+        --timeline-width: 220px !important;
+    }
+
+    /* 移动端窄屏移除赛博 HUD 切角，避免贴边出现斜角黑缺口 */
+    #top-bar::after,
+    #pagination-bar::after,
+    #sidebar,
+    #timeline-panel {
+        clip-path: none !important;
+    }
+
+    /* --- 顶部栏：两行 --- */
+    #top-bar {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 6px 8px;
+        gap: 6px;
+        position: relative;
+        top: 0;
+        left: 0;
+        right: 0;
+        transform: none;
+        width: 100%;
+        max-width: none;
+        border-radius: 0;
+        z-index: 200;
+    }
+
+    /* 首页按钮 */
+    #top-bar .home-btn {
+        padding: 4px 10px;
+        font-size: 13px;
+        order: 1;
+    }
+
+    /* 移动端菜单按钮 */
+    #mobile-sidebar-toggle {
+        order: 0;
+        background: transparent;
+        border: 1px solid var(--border-color);
+        color: var(--text-primary);
+        width: 36px;
+        height: 32px;
+        font-size: 18px;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--radius-sm);
+        flex-shrink: 0;
+        padding: 0;
+    }
+
+    #mobile-timeline-toggle {
+        order: 3;
+        background: transparent;
+        border: 1px solid var(--border-color);
+        color: var(--text-primary);
+        width: 36px;
+        height: 32px;
+        font-size: 16px;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--radius-sm);
+        flex-shrink: 0;
+        padding: 0;
+    }
+
+    /* 搜索区域 */
+    #top-bar .search-area {
+        order: 2;
+        flex: 1;
+        width: auto;
+        min-width: 0;
+        max-width: none;
+    }
+
+    #top-bar .search-input-wrap {
+        flex: 1;
+        width: auto;
+        min-width: 0;
+    }
+
+    #search-type {
+        min-width: 72px;
+        font-size: 11px;
+        padding: 2px 4px;
+    }
+
+    .search-input-wrap input {
+        font-size: 16px;  /* 防止 iOS 放大 */
+        padding: 6px 8px;
+    }
+
+    /* 工具栏 — 第二行，滚动溢出 */
+    #top-bar .toolbar {
+        order: 10;
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        gap: 6px;
+        flex-wrap: nowrap;
+        padding-bottom: 2px;
+    }
+
+    /* 隐藏工具栏滚动条 */
+    #top-bar .toolbar::-webkit-scrollbar {
+        height: 0;
+    }
+
+    #top-bar .toolbar select,
+    #top-bar .toolbar button {
+        font-size: 11px;
+        padding: 3px 6px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .filter-type-btn {
+        font-size: 11px !important;
+        padding: 2px 6px !important;
+    }
+
+    .filter-ext-trigger {
+        font-size: 11px !important;
+        padding: 2px 6px !important;
+    }
+
+    .toolbar-separator {
+        display: none;
+    }
+
+    /* --- 主容器 --- */
+    #main-container {
+        flex: 1;
+        height: auto;
+        min-height: 0;
+        position: relative;
+    }
+
+    #compute-nodes-page {
+        flex: 1;
+        min-height: 0;
+        height: auto;
+        padding: var(--spacing-md);
+    }
+
+    /* --- 左侧边栏：抽屉 (Drawer) 模式 --- */
+    #sidebar,
+    #sidebar.desktop-collapsed {
+        position: fixed;
+        top: 0;
+        left: 0;
+        margin: 0 !important;
+        border-radius: 0 !important;
+        width: var(--sidebar-width) !important;
+        min-width: var(--sidebar-width) !important;
+        height: 100dvh;
+        z-index: 1100;
+        transform: translateX(-100%);
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: none;
+        will-change: transform;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        overflow-y: auto !important;
+    }
+
+    #sidebar.mobile-open {
+        transform: translateX(0);
+        box-shadow: var(--liquid-glass-shadow);
+    }
+
+    /* 抽屉遮罩层 */
+    #mobile-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: var(--bg-modal-overlay);
+        z-index: 1050;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    #mobile-overlay.show {
+        display: block;
+        opacity: 1;
+    }
+
+    /* --- 右侧时间线：抽屉模式 --- */
+    #timeline-panel,
+    #timeline-panel.desktop-collapsed {
+        position: fixed;
+        top: 0;
+        right: 0;
+        margin: 0 !important;
+        border-radius: 0 !important;
+        width: var(--timeline-width) !important;
+        min-width: var(--timeline-width) !important;
+        height: 100dvh;
+        z-index: 1100;
+        transform: translateX(100%);
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: none;
+        will-change: transform;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        overflow-y: auto !important;
+    }
+
+    #timeline-panel.mobile-open {
+        transform: translateX(0);
+        box-shadow: var(--liquid-glass-shadow);
+    }
+
+    /* 手机端完全使用顶部抽屉按钮，不显示桌面控制轨道。 */
+    .panel-resize-handle {
+        display: none !important;
+    }
+
+    /* --- 主内容区：全宽 --- */
+    #gallery-container {
+        padding: 4px;
+    }
+
+    /* --- 底部分页栏 --- */
+    #pagination-bar {
+        position: static;
+        bottom: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: none;
+        border-radius: 0;
+        height: var(--footer-height);
+        padding: 0 6px;
+        gap: 4px;
+        font-size: 11px;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+    }
+
+    #pagination-bar::-webkit-scrollbar {
+        height: 0;
+    }
+
+    #pagination-bar button {
+        min-width: 28px;
+        height: 24px;
+        font-size: 12px;
+        padding: 0 4px;
+    }
+
+    #page-info {
+        font-size: 11px;
+        white-space: nowrap;
+        margin: 0 2px;
+    }
+
+    .page-jump {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        white-space: nowrap;
+    }
+
+    .page-jump input {
+        width: 40px;
+        font-size: 11px;
+    }
+
+    .page-size {
+        white-space: nowrap;
+    }
+
+    .page-size select {
+        font-size: 11px;
+        padding: 1px 2px;
+    }
+
+    #total-info {
+        white-space: nowrap;
+        font-size: 10px;
+    }
+
+    /* --- 图库卡片 --- */
+    .layout-square {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 6px;
+    }
+
+    .layout-waterfall {
+        column-width: 150px;
+        column-gap: 6px;
+    }
+
+    .layout-justified {
+        padding: 0 4px;
+    }
+
+    .justified-date-header {
+        font-size: 12px;
+        padding: 14px 2px 6px;
+    }
+
+    .thumb-item .thumb-name {
+        font-size: 11px;
+    }
+
+    /* \u5360\u4f4d\u7b26\u9ad8\u5ea6 */
+    .thumb-item .thumb-placeholder {
+        height: 140px;
+    }
+
+    /* \u74f6\u5e03\u6d41\u5361\u7247\u95f4\u8ddd */
+    .layout-waterfall .thumb-item {
+        margin-bottom: 6px;
+    }
+
+    /* --- 查看器弹窗 --- */
+    .viewer-info-bar {
+        height: 36px;
+        padding: 0 44px 0 8px;
+        font-size: 11px;
+        gap: 6px;
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .viewer-info-bar .info-path {
+        display: none;   /* 移动端隐藏路径 */
+    }
+
+    .viewer-info-bar .info-name {
+        font-size: 12px;
+        max-width: 150px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .viewer-main {
+        flex-direction: column;
+    }
+
+    .viewer-sidebar {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0;
+        height: 40vh;
+        max-height: 40vh;
+        border-left: none;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .viewer-sidebar.collapsed {
+        height: 0 !important;
+        max-height: 0;
+        border-top: none;
+    }
+
+    .viewer-resize-handle {
+        display: none;  /* 移动端不需要左右拖拽 */
+    }
+
+    .viewer-sidebar-toggle {
+        right: 50%;
+        transform: translateX(50%);
+        top: auto;
+        bottom: 0;
+        width: 48px;
+        height: 24px;
+        border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+        border-bottom: none !important;
+        border-right: 1px solid var(--border-light) !important;
+    }
+
+    .viewer-close {
+        top: 6px;
+        right: 6px;
+        width: 30px;
+        height: 30px;
+        font-size: 16px;
+    }
+
+    /* --- 批量面板 --- */
+    .batch-desc-panel {
+        left: 8px;
+        right: 8px;
+        bottom: 48px;
+        width: auto;
+    }
+
+    /* --- 搜索相关 --- */
+    .image-search-upload {
+        min-width: unset;
+        width: calc(100vw - 32px);
+        max-width: 400px;
+    }
+
+    .color-palette {
+        min-width: unset;
+        width: calc(100vw - 32px);
+        max-width: 320px;
+        left: 50% !important;
+        transform: translateX(-50%);
+    }
+
+    /* --- 格式筛选下拉菜单 --- */
+    .filter-ext-menu {
+        position: fixed;
+        top: auto;
+        bottom: 50px;
+        left: 8px;
+        right: 8px;
+        min-width: unset;
+        max-height: 50vh;
+        border-radius: var(--radius-lg);
+    }
+
+    /* --- 主题切换菜单 --- */
+    .theme-menu.toolbar-popover {
+        position: fixed;
+        top: auto;
+        bottom: 50px;
+        right: 8px;
+        left: auto;
+    }
+
+    /* --- 更新下拉菜单 --- */
+    .update-menu {
+        position: fixed;
+        top: auto;
+        bottom: 50px;
+        right: 8px;
+        left: auto;
+        min-width: 200px;
+    }
+
+    /* --- 人脸扫描面板聚类参数 --- */
+    .fs-config-section {
+        font-size: 12px !important;
+        padding: 8px 10px !important;
+    }
+
+    .fs-config-section label {
+        width: 80px !important;
+        font-size: 12px !important;
+    }
+}
+
+/* ============================================================
+   三、极小屏幕 (≤480px)
+   ============================================================ */
+@media (max-width: 480px) {
+
+    /* 搜索类型选择器更紧凑 */
+    #search-type {
+        min-width: 56px;
+        font-size: 10px;
+    }
+
+    /* 以图搜图按钮紧凑保留，避免极小屏丢失以图搜图入口 */
+    #btn-image-search {
+        padding: 4px 6px;
+        font-size: 14px;
+        flex-shrink: 0;
+    }
+
+    /* 分页栏精简 */
+    .page-jump {
+        display: none;
+    }
+
+    /* 卡片更紧凑 */
+    .layout-square {
+        grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+        gap: 4px;
+    }
+
+    .layout-waterfall {
+        column-width: 120px;
+    }
+
+    /* 缩略图上的各种角标更小 */
+    .thumb-type-badge {
+        font-size: 8px !important;
+        padding: 1px 4px !important;
+    }
+
+    .thumb-item .thumb-name {
+        font-size: 10px;
+        padding: 2px 4px;
+    }
+
+    /* 批量面板 */
+    .batch-desc-panel {
+        left: 4px;
+        right: 4px;
+        bottom: 44px;
+    }
+
+    /* 查看器内信息栏 */
+    .viewer-info-bar {
+        height: 32px;
+        font-size: 10px;
+    }
+
+    .viewer-info-bar .viewer-btn {
+        padding: 2px 4px;
+        font-size: 14px;
+    }
+}
+
+/* Floating panels keep their natural width on small viewports.  When that
+   width cannot fit, the isolated panel layer scrolls horizontally; the
+   gallery page never becomes the scroll container. */
+.floating-panel-canvas > .batch-desc-panel {
+    left: 0;
+    right: auto;
+    bottom: auto;
+    width: var(--panel-width, 720px);
+    max-width: none;
+}
+
+/* ============================================================
+   四、桌面端隐藏移动端专用元素 / 移动端隐藏桌面专用元素
+   ============================================================ */
+
+/* 移动端专用按钮在桌面端隐藏 */
+#mobile-sidebar-toggle,
+#mobile-timeline-toggle,
+#mobile-overlay {
+    display: none;
+}
+
+/* 桌面端专用收起按钮在移动端隐藏 */
+@media (max-width: 768px) {
+    .desktop-panel-toggle {
+        display: none !important;
+    }
+}

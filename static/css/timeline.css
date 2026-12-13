@@ -1,0 +1,84 @@
+/* === 时间线样式 === */
+
+.timeline-header {
+    padding: var(--spacing-md) var(--spacing-lg);
+    font-size: var(--font-size-base);
+    color: var(--text-primary);
+    font-weight: 500;
+    border-bottom: 1px solid var(--border-color);
+}
+
+#timeline-list {
+    padding: var(--spacing-sm) 0;
+}
+
+.timeline-year {
+    user-select: none;
+}
+
+.timeline-year-header {
+    margin: 2px 8px;
+    padding: 7px 12px;
+    border-radius: 10px;
+    font-size: var(--font-size-base);
+    color: var(--text-primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    transition: background var(--transition-fast);
+}
+
+.timeline-year-header:hover {
+    background: var(--glass-hover-bg, var(--bg-hover));
+}
+
+.timeline-year-header .year-icon {
+    font-size: 10px;
+    color: var(--text-muted);
+    transition: transform var(--transition-fast);
+}
+
+.timeline-year.expanded .year-icon {
+    transform: rotate(90deg);
+}
+
+.timeline-months {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height var(--transition-base);
+}
+
+.timeline-year.expanded .timeline-months {
+    max-height: 1000px;
+}
+
+.timeline-month {
+    margin: 2px 8px;
+    padding: 6px 12px 6px 24px;
+    border-radius: 10px;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.timeline-month:hover {
+    background: var(--glass-hover-bg, var(--bg-hover));
+    color: var(--text-primary);
+}
+
+.timeline-month.selected {
+    background: var(--bg-active);
+    color: var(--text-accent);
+    font-weight: 500;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 0 0 1px color-mix(in srgb, var(--accent) 42%, transparent);
+}
+
+.timeline-month .month-count {
+    color: var(--text-muted);
+    font-size: 11px;
+}

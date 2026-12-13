@@ -1,0 +1,365 @@
+{"source":"scene","raw_name":"airfield","name_en":"airfield","name_zh":"飞机场","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"airplane_cabin","name_en":"airplane_cabin","name_zh":"飞机客舱","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"airport_terminal","name_en":"airport_terminal","name_zh":"机场航站楼","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"alcove","name_en":"alcove","name_zh":"凹室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"alley","name_en":"alley","name_zh":"小巷","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"amphitheater","name_en":"amphitheater","name_zh":"圆形剧场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"amusement_arcade","name_en":"amusement_arcade","name_zh":"电子游戏厅","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"amusement_park","name_en":"amusement_park","name_zh":"游乐园","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"apartment_building_outdoor","name_en":"apartment_building_outdoor","name_zh":"公寓楼外景","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"aquarium","name_en":"aquarium","name_zh":"水族馆","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"aqueduct","name_en":"aqueduct","name_zh":"高架水渠","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"arcade","name_en":"arcade","name_zh":"拱廊","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"arch","name_en":"arch","name_zh":"拱门","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"archaelogical_excavation","name_en":"archaelogical_excavation","name_zh":"考古发掘现场","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"archive","name_en":"archive","name_zh":"档案室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"arena_hockey","name_en":"arena_hockey","name_zh":"冰球竞技场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"arena_performance","name_en":"arena_performance","name_zh":"演出竞技场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"arena_rodeo","name_en":"arena_rodeo","name_zh":"牛仔竞技场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"army_base","name_en":"army_base","name_zh":"军事基地","category_key":"military_security","category_en":"Military / Security","category_zh":"军事与安防"}
+{"source":"scene","raw_name":"art_gallery","name_en":"art_gallery","name_zh":"艺术画廊","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"art_school","name_en":"art_school","name_zh":"艺术学校","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"art_studio","name_en":"art_studio","name_zh":"艺术工作室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"artists_loft","name_en":"artists_loft","name_zh":"艺术家阁楼","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"assembly_line","name_en":"assembly_line","name_zh":"装配线","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"athletic_field_outdoor","name_en":"athletic_field_outdoor","name_zh":"室外运动场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"atrium_public","name_en":"atrium_public","name_zh":"公共中庭","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"attic","name_en":"attic","name_zh":"阁楼","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"auditorium","name_en":"auditorium","name_zh":"礼堂","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"auto_factory","name_en":"auto_factory","name_zh":"汽车工厂","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"auto_showroom","name_en":"auto_showroom","name_zh":"汽车展厅","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"badlands","name_en":"badlands","name_zh":"荒地","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"bakery_shop","name_en":"bakery_shop","name_zh":"面包店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"balcony_exterior","name_en":"balcony_exterior","name_zh":"室外阳台","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"balcony_interior","name_en":"balcony_interior","name_zh":"室内阳台","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"ball_pit","name_en":"ball_pit","name_zh":"海洋球池","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"ballroom","name_en":"ballroom","name_zh":"舞厅","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"bamboo_forest","name_en":"bamboo_forest","name_zh":"竹林","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"bank_vault","name_en":"bank_vault","name_zh":"银行金库","category_key":"military_security","category_en":"Military / Security","category_zh":"军事与安防"}
+{"source":"scene","raw_name":"banquet_hall","name_en":"banquet_hall","name_zh":"宴会厅","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"bar","name_en":"bar","name_zh":"酒吧","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"barn","name_en":"barn","name_zh":"谷仓","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"barndoor","name_en":"barndoor","name_zh":"谷仓门","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"baseball_field","name_en":"baseball_field","name_zh":"棒球场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"basement","name_en":"basement","name_zh":"地下室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"basketball_court_indoor","name_en":"basketball_court_indoor","name_zh":"室内篮球场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"bathroom","name_en":"bathroom","name_zh":"浴室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"bazaar_indoor","name_en":"bazaar_indoor","name_zh":"室内集市","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"bazaar_outdoor","name_en":"bazaar_outdoor","name_zh":"室外集市","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"beach","name_en":"beach","name_zh":"海滩","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"beach_house","name_en":"beach_house","name_zh":"海滨住宅","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"beauty_salon","name_en":"beauty_salon","name_zh":"美容院","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"bedchamber","name_en":"bedchamber","name_zh":"寝室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"bedroom","name_en":"bedroom","name_zh":"卧室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"beer_garden","name_en":"beer_garden","name_zh":"啤酒花园","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"beer_hall","name_en":"beer_hall","name_zh":"啤酒大厅","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"berth","name_en":"berth","name_zh":"船舶泊位","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"biology_laboratory","name_en":"biology_laboratory","name_zh":"生物实验室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"boardwalk","name_en":"boardwalk","name_zh":"木板步道","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"boat_deck","name_en":"boat_deck","name_zh":"船甲板","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"boathouse","name_en":"boathouse","name_zh":"船库","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"bookstore","name_en":"bookstore","name_zh":"书店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"booth_indoor","name_en":"booth_indoor","name_zh":"室内摊位","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"botanical_garden","name_en":"botanical_garden","name_zh":"植物园","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"bow_window_indoor","name_en":"bow_window_indoor","name_zh":"室内凸窗","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"bowling_alley","name_en":"bowling_alley","name_zh":"保龄球馆","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"boxing_ring","name_en":"boxing_ring","name_zh":"拳击擂台","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"bridge","name_en":"bridge","name_zh":"桥","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"building_facade","name_en":"building_facade","name_zh":"建筑立面","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"bullring","name_en":"bullring","name_zh":"斗牛场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"burial_chamber","name_en":"burial_chamber","name_zh":"墓室","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"bus_interior","name_en":"bus_interior","name_zh":"公交车内部","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"bus_station_indoor","name_en":"bus_station_indoor","name_zh":"室内公交车站","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"butchers_shop","name_en":"butchers_shop","name_zh":"肉店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"butte","name_en":"butte","name_zh":"孤峰","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"cabin_outdoor","name_en":"cabin_outdoor","name_zh":"室外小屋","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"cafeteria","name_en":"cafeteria","name_zh":"自助餐厅","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"campsite","name_en":"campsite","name_zh":"露营地","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"campus","name_en":"campus","name_zh":"校园","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"canal_natural","name_en":"canal_natural","name_zh":"天然运河","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"canal_urban","name_en":"canal_urban","name_zh":"城市运河","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"candy_store","name_en":"candy_store","name_zh":"糖果店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"canyon","name_en":"canyon","name_zh":"峡谷","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"car_interior","name_en":"car_interior","name_zh":"汽车内部","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"carrousel","name_en":"carrousel","name_zh":"旋转木马","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"castle","name_en":"castle","name_zh":"城堡","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"catacomb","name_en":"catacomb","name_zh":"地下墓穴","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"cemetery","name_en":"cemetery","name_zh":"公墓","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"chalet","name_en":"chalet","name_zh":"木屋","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"chemistry_lab","name_en":"chemistry_lab","name_zh":"化学实验室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"childs_room","name_en":"childs_room","name_zh":"儿童房","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"church_indoor","name_en":"church_indoor","name_zh":"室内教堂","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"church_outdoor","name_en":"church_outdoor","name_zh":"室外教堂","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"classroom","name_en":"classroom","name_zh":"教室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"clean_room","name_en":"clean_room","name_zh":"无尘室","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"cliff","name_en":"cliff","name_zh":"悬崖","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"closet","name_en":"closet","name_zh":"壁橱","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"clothing_store","name_en":"clothing_store","name_zh":"服装店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"coast","name_en":"coast","name_zh":"海岸","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"cockpit","name_en":"cockpit","name_zh":"驾驶舱","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"coffee_shop","name_en":"coffee_shop","name_zh":"咖啡店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"computer_room","name_en":"computer_room","name_zh":"电脑室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"conference_center","name_en":"conference_center","name_zh":"会议中心","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"conference_room","name_en":"conference_room","name_zh":"会议室","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"construction_site","name_en":"construction_site","name_zh":"建筑工地","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"corn_field","name_en":"corn_field","name_zh":"玉米地","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"corral","name_en":"corral","name_zh":"畜栏","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"corridor","name_en":"corridor","name_zh":"走廊","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"cottage","name_en":"cottage","name_zh":"村舍","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"courthouse","name_en":"courthouse","name_zh":"法院","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"courtyard","name_en":"courtyard","name_zh":"庭院","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"creek","name_en":"creek","name_zh":"溪流","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"crevasse","name_en":"crevasse","name_zh":"冰裂隙","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"crosswalk","name_en":"crosswalk","name_zh":"人行横道","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"dam","name_en":"dam","name_zh":"水坝","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"delicatessen","name_en":"delicatessen","name_zh":"熟食店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"department_store","name_en":"department_store","name_zh":"百货商店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"desert_road","name_en":"desert_road","name_zh":"沙漠公路","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"desert_sand","name_en":"desert_sand","name_zh":"沙漠沙地","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"desert_vegetation","name_en":"desert_vegetation","name_zh":"沙漠植被","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"diner_outdoor","name_en":"diner_outdoor","name_zh":"室外小餐馆","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"dining_hall","name_en":"dining_hall","name_zh":"餐厅大厅","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"dining_room","name_en":"dining_room","name_zh":"餐厅","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"discotheque","name_en":"discotheque","name_zh":"迪斯科舞厅","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"doorway_outdoor","name_en":"doorway_outdoor","name_zh":"室外门道","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"dorm_room","name_en":"dorm_room","name_zh":"宿舍房间","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"downtown","name_en":"downtown","name_zh":"市中心","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"dressing_room","name_en":"dressing_room","name_zh":"更衣室","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"driveway","name_en":"driveway","name_zh":"车道","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"drugstore","name_en":"drugstore","name_zh":"药店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"elevator_door","name_en":"elevator_door","name_zh":"电梯门","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"elevator_lobby","name_en":"elevator_lobby","name_zh":"电梯大厅","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"elevator_shaft","name_en":"elevator_shaft","name_zh":"电梯井","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"embassy","name_en":"embassy","name_zh":"大使馆","category_key":"military_security","category_en":"Military / Security","category_zh":"军事与安防"}
+{"source":"scene","raw_name":"engine_room","name_en":"engine_room","name_zh":"机舱","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"entrance_hall","name_en":"entrance_hall","name_zh":"门厅","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"escalator_indoor","name_en":"escalator_indoor","name_zh":"室内扶梯","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"excavation","name_en":"excavation","name_zh":"挖掘现场","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"fabric_store","name_en":"fabric_store","name_zh":"布料店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"farm","name_en":"farm","name_zh":"农场","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"fastfood_restaurant","name_en":"fastfood_restaurant","name_zh":"快餐店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"field_cultivated","name_en":"field_cultivated","name_zh":"耕地","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"field_road","name_en":"field_road","name_zh":"田间道路","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"field_wild","name_en":"field_wild","name_zh":"荒野","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"fire_escape","name_en":"fire_escape","name_zh":"消防梯","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"fire_station","name_en":"fire_station","name_zh":"消防站","category_key":"military_security","category_en":"Military / Security","category_zh":"军事与安防"}
+{"source":"scene","raw_name":"fishpond","name_en":"fishpond","name_zh":"鱼塘","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"flea_market_indoor","name_en":"flea_market_indoor","name_zh":"室内跳蚤市场","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"florist_shop_indoor","name_en":"florist_shop_indoor","name_zh":"室内花店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"food_court","name_en":"food_court","name_zh":"美食广场","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"football_field","name_en":"football_field","name_zh":"橄榄球场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"forest_broadleaf","name_en":"forest_broadleaf","name_zh":"阔叶林","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"forest_path","name_en":"forest_path","name_zh":"林间小路","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"forest_road","name_en":"forest_road","name_zh":"林间公路","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"formal_garden","name_en":"formal_garden","name_zh":"正式花园","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"fountain","name_en":"fountain","name_zh":"喷泉","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"galley","name_en":"galley","name_zh":"船上厨房","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"garage_indoor","name_en":"garage_indoor","name_zh":"室内车库","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"garage_outdoor","name_en":"garage_outdoor","name_zh":"室外车库","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"gas_station","name_en":"gas_station","name_zh":"加油站","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"gazebo_exterior","name_en":"gazebo_exterior","name_zh":"室外凉亭","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"general_store_indoor","name_en":"general_store_indoor","name_zh":"室内杂货店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"general_store_outdoor","name_en":"general_store_outdoor","name_zh":"室外杂货店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"gift_shop","name_en":"gift_shop","name_zh":"礼品店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"glacier","name_en":"glacier","name_zh":"冰川","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"golf_course","name_en":"golf_course","name_zh":"高尔夫球场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"greenhouse_indoor","name_en":"greenhouse_indoor","name_zh":"室内温室","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"greenhouse_outdoor","name_en":"greenhouse_outdoor","name_zh":"室外温室","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"grotto","name_en":"grotto","name_zh":"石窟","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"gymnasium_indoor","name_en":"gymnasium_indoor","name_zh":"室内体育馆","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"hangar_indoor","name_en":"hangar_indoor","name_zh":"室内机库","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"hangar_outdoor","name_en":"hangar_outdoor","name_zh":"室外机库","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"harbor","name_en":"harbor","name_zh":"港湾","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"hardware_store","name_en":"hardware_store","name_zh":"五金店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"hayfield","name_en":"hayfield","name_zh":"干草地","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"heliport","name_en":"heliport","name_zh":"直升机停机坪","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"highway","name_en":"highway","name_zh":"高速公路","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"home_office","name_en":"home_office","name_zh":"家庭办公室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"home_theater","name_en":"home_theater","name_zh":"家庭影院","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"hospital","name_en":"hospital","name_zh":"医院","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"hospital_room","name_en":"hospital_room","name_zh":"病房","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"hot_spring","name_en":"hot_spring","name_zh":"温泉","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"hotel_outdoor","name_en":"hotel_outdoor","name_zh":"室外酒店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"hotel_room","name_en":"hotel_room","name_zh":"酒店房间","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"house","name_en":"house","name_zh":"房屋","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"hunting_lodge_outdoor","name_en":"hunting_lodge_outdoor","name_zh":"室外狩猎小屋","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"ice_cream_parlor","name_en":"ice_cream_parlor","name_zh":"冰淇淋店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"ice_floe","name_en":"ice_floe","name_zh":"浮冰","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"ice_shelf","name_en":"ice_shelf","name_zh":"冰架","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"ice_skating_rink_indoor","name_en":"ice_skating_rink_indoor","name_zh":"室内溜冰场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"ice_skating_rink_outdoor","name_en":"ice_skating_rink_outdoor","name_zh":"室外溜冰场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"iceberg","name_en":"iceberg","name_zh":"冰山","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"igloo","name_en":"igloo","name_zh":"冰屋","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"industrial_area","name_en":"industrial_area","name_zh":"工业区","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"inn_outdoor","name_en":"inn_outdoor","name_zh":"室外客栈","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"islet","name_en":"islet","name_zh":"小岛","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"jacuzzi_indoor","name_en":"jacuzzi_indoor","name_zh":"室内按摩浴缸","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"jail_cell","name_en":"jail_cell","name_zh":"牢房","category_key":"military_security","category_en":"Military / Security","category_zh":"军事与安防"}
+{"source":"scene","raw_name":"japanese_garden","name_en":"japanese_garden","name_zh":"日式花园","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"jewelry_shop","name_en":"jewelry_shop","name_zh":"珠宝店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"junkyard","name_en":"junkyard","name_zh":"废品场","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"kasbah","name_en":"kasbah","name_zh":"卡斯巴","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"kennel_outdoor","name_en":"kennel_outdoor","name_zh":"室外犬舍","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"kindergarden_classroom","name_en":"kindergarden_classroom","name_zh":"幼儿园教室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"kitchen","name_en":"kitchen","name_zh":"厨房","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"lagoon","name_en":"lagoon","name_zh":"泻湖","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"lake_natural","name_en":"lake_natural","name_zh":"天然湖泊","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"landfill","name_en":"landfill","name_zh":"垃圾填埋场","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"landing_deck","name_en":"landing_deck","name_zh":"着陆甲板","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"laundromat","name_en":"laundromat","name_zh":"自助洗衣店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"lawn","name_en":"lawn","name_zh":"草坪","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"lecture_room","name_en":"lecture_room","name_zh":"讲堂","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"legislative_chamber","name_en":"legislative_chamber","name_zh":"立法议事厅","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"library_indoor","name_en":"library_indoor","name_zh":"室内图书馆","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"library_outdoor","name_en":"library_outdoor","name_zh":"室外图书馆","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"lighthouse","name_en":"lighthouse","name_zh":"灯塔","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"living_room","name_en":"living_room","name_zh":"客厅","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"loading_dock","name_en":"loading_dock","name_zh":"装货码头","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"lobby","name_en":"lobby","name_zh":"大厅","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"lock_chamber","name_en":"lock_chamber","name_zh":"船闸室","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"locker_room","name_en":"locker_room","name_zh":"更衣室","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"mansion","name_en":"mansion","name_zh":"豪宅","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"manufactured_home","name_en":"manufactured_home","name_zh":"活动房屋","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"market_indoor","name_en":"market_indoor","name_zh":"室内市场","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"market_outdoor","name_en":"market_outdoor","name_zh":"室外市场","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"marsh","name_en":"marsh","name_zh":"沼泽","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"martial_arts_gym","name_en":"martial_arts_gym","name_zh":"武术馆","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"mausoleum","name_en":"mausoleum","name_zh":"陵墓","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"medina","name_en":"medina","name_zh":"麦地那老城","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"mezzanine","name_en":"mezzanine","name_zh":"夹层","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"moat_water","name_en":"moat_water","name_zh":"护城河","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"mosque_outdoor","name_en":"mosque_outdoor","name_zh":"室外清真寺","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"motel","name_en":"motel","name_zh":"汽车旅馆","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"mountain","name_en":"mountain","name_zh":"山","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"mountain_path","name_en":"mountain_path","name_zh":"山间小路","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"mountain_snowy","name_en":"mountain_snowy","name_zh":"雪山","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"movie_theater_indoor","name_en":"movie_theater_indoor","name_zh":"室内电影院","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"museum_indoor","name_en":"museum_indoor","name_zh":"室内博物馆","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"museum_outdoor","name_en":"museum_outdoor","name_zh":"室外博物馆","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"music_studio","name_en":"music_studio","name_zh":"音乐工作室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"natural_history_museum","name_en":"natural_history_museum","name_zh":"自然历史博物馆","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"nursery","name_en":"nursery","name_zh":"育儿室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"nursing_home","name_en":"nursing_home","name_zh":"养老院","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"oast_house","name_en":"oast_house","name_zh":"吐司店","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"ocean","name_en":"ocean","name_zh":"海洋","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"office","name_en":"office","name_zh":"办公室","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"office_building","name_en":"office_building","name_zh":"办公楼","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"office_cubicles","name_en":"office_cubicles","name_zh":"办公隔间","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"oilrig","name_en":"oilrig","name_zh":"石油钻井平台","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"operating_room","name_en":"operating_room","name_zh":"手术室","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"orchard","name_en":"orchard","name_zh":"果园","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"orchestra_pit","name_en":"orchestra_pit","name_zh":"管弦乐队乐池","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"pagoda","name_en":"pagoda","name_zh":"宝塔","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"palace","name_en":"palace","name_zh":"宫殿","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"pantry","name_en":"pantry","name_zh":"食品储藏室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"park","name_en":"park","name_zh":"公园","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"parking_garage_indoor","name_en":"parking_garage_indoor","name_zh":"室内停车楼","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"parking_garage_outdoor","name_en":"parking_garage_outdoor","name_zh":"室外停车楼","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"parking_lot","name_en":"parking_lot","name_zh":"停车场","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"pasture","name_en":"pasture","name_zh":"牧场","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"patio","name_en":"patio","name_zh":"露台","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"pavilion","name_en":"pavilion","name_zh":"亭子","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"pet_shop","name_en":"pet_shop","name_zh":"宠物店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"pharmacy","name_en":"pharmacy","name_zh":"药房","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"phone_booth","name_en":"phone_booth","name_zh":"电话亭","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"physics_laboratory","name_en":"physics_laboratory","name_zh":"物理实验室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"picnic_area","name_en":"picnic_area","name_zh":"野餐区","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"pier","name_en":"pier","name_zh":"码头","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"pizzeria","name_en":"pizzeria","name_zh":"披萨店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"playground","name_en":"playground","name_zh":"游乐场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"playroom","name_en":"playroom","name_zh":"游戏室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"plaza","name_en":"plaza","name_zh":"广场","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"pond","name_en":"pond","name_zh":"池塘","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"porch","name_en":"porch","name_zh":"门廊","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"promenade","name_en":"promenade","name_zh":"步行街","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"pub_indoor","name_en":"pub_indoor","name_zh":"室内酒吧","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"racecourse","name_en":"racecourse","name_zh":"赛马场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"raceway","name_en":"raceway","name_zh":"赛车场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"raft","name_en":"raft","name_zh":"木筏","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"railroad_track","name_en":"railroad_track","name_zh":"铁路轨道","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"rainforest","name_en":"rainforest","name_zh":"热带雨林","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"reception","name_en":"reception","name_zh":"接待处","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"recreation_room","name_en":"recreation_room","name_zh":"娱乐室","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"repair_shop","name_en":"repair_shop","name_zh":"修理店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"residential_neighborhood","name_en":"residential_neighborhood","name_zh":"住宅区","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"restaurant","name_en":"restaurant","name_zh":"餐馆","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"restaurant_kitchen","name_en":"restaurant_kitchen","name_zh":"餐馆厨房","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"restaurant_patio","name_en":"restaurant_patio","name_zh":"餐馆露台","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"rice_paddy","name_en":"rice_paddy","name_zh":"稻田","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"river","name_en":"river","name_zh":"河流","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"rock_arch","name_en":"rock_arch","name_zh":"岩石拱门","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"roof_garden","name_en":"roof_garden","name_zh":"屋顶花园","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"rope_bridge","name_en":"rope_bridge","name_zh":"绳桥","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"ruin","name_en":"ruin","name_zh":"废墟","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"runway","name_en":"runway","name_zh":"跑道","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"sandbox","name_en":"sandbox","name_zh":"沙坑","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"sauna","name_en":"sauna","name_zh":"桑拿房","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"schoolhouse","name_en":"schoolhouse","name_zh":"校舍","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"science_museum","name_en":"science_museum","name_zh":"科学博物馆","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"server_room","name_en":"server_room","name_zh":"服务器机房","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"shed","name_en":"shed","name_zh":"棚屋","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"shoe_shop","name_en":"shoe_shop","name_zh":"鞋店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"shopfront","name_en":"shopfront","name_zh":"商店门面","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"shopping_mall_indoor","name_en":"shopping_mall_indoor","name_zh":"室内购物中心","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"shower","name_en":"shower","name_zh":"淋浴间","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"ski_resort","name_en":"ski_resort","name_zh":"滑雪度假村","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"ski_slope","name_en":"ski_slope","name_zh":"滑雪坡","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"sky","name_en":"sky","name_zh":"天空","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"skyscraper","name_en":"skyscraper","name_zh":"摩天大楼","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"slum","name_en":"slum","name_zh":"贫民窟","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"snowfield","name_en":"snowfield","name_zh":"雪原","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"soccer_field","name_en":"soccer_field","name_zh":"足球场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"stable","name_en":"stable","name_zh":"马厩","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"stadium_baseball","name_en":"stadium_baseball","name_zh":"棒球体育场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"stadium_football","name_en":"stadium_football","name_zh":"橄榄球体育场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"stadium_soccer","name_en":"stadium_soccer","name_zh":"足球体育场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"stage_indoor","name_en":"stage_indoor","name_zh":"室内舞台","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"stage_outdoor","name_en":"stage_outdoor","name_zh":"室外舞台","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"staircase","name_en":"staircase","name_zh":"楼梯","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"storage_room","name_en":"storage_room","name_zh":"储藏室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"street","name_en":"street","name_zh":"街道","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"subway_station_platform","name_en":"subway_station_platform","name_zh":"地铁站站台","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"supermarket","name_en":"supermarket","name_zh":"超市","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"sushi_bar","name_en":"sushi_bar","name_zh":"寿司店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"swamp","name_en":"swamp","name_zh":"湿地","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"swimming_hole","name_en":"swimming_hole","name_zh":"野外泳池","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"swimming_pool_indoor","name_en":"swimming_pool_indoor","name_zh":"室内游泳池","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"swimming_pool_outdoor","name_en":"swimming_pool_outdoor","name_zh":"室外游泳池","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"synagogue_outdoor","name_en":"synagogue_outdoor","name_zh":"室外犹太会堂","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"television_room","name_en":"television_room","name_zh":"电视室","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"television_studio","name_en":"television_studio","name_zh":"电视演播室","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"temple_asia","name_en":"temple_asia","name_zh":"亚洲寺庙","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"throne_room","name_en":"throne_room","name_zh":"王座室","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}
+{"source":"scene","raw_name":"ticket_booth","name_en":"ticket_booth","name_zh":"售票亭","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"topiary_garden","name_en":"topiary_garden","name_zh":"造型植物花园","category_key":"education_culture","category_en":"Education / Culture","category_zh":"教育与文化"}
+{"source":"scene","raw_name":"tower","name_en":"tower","name_zh":"塔","category_key":"urban","category_en":"Urban","category_zh":"城市"}
+{"source":"scene","raw_name":"toyshop","name_en":"toyshop","name_zh":"玩具店","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"train_interior","name_en":"train_interior","name_zh":"火车内部","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"train_station_platform","name_en":"train_station_platform","name_zh":"火车站站台","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"tree_farm","name_en":"tree_farm","name_zh":"树木农场","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"tree_house","name_en":"tree_house","name_zh":"树屋","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"trench","name_en":"trench","name_zh":"战壕","category_key":"military_security","category_en":"Military / Security","category_zh":"军事与安防"}
+{"source":"scene","raw_name":"tundra","name_en":"tundra","name_zh":"苔原","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"underwater_ocean_deep","name_en":"underwater_ocean_deep","name_zh":"深海","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"utility_room","name_en":"utility_room","name_zh":"设备间","category_key":"indoor_home","category_en":"Indoor Home","category_zh":"室内住宅"}
+{"source":"scene","raw_name":"valley","name_en":"valley","name_zh":"山谷","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"vegetable_garden","name_en":"vegetable_garden","name_zh":"菜园","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"veterinarians_office","name_en":"veterinarians_office","name_zh":"兽医诊所","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"viaduct","name_en":"viaduct","name_zh":"高架桥","category_key":"transport","category_en":"Transport","category_zh":"交通"}
+{"source":"scene","raw_name":"village","name_en":"village","name_zh":"村庄","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"vineyard","name_en":"vineyard","name_zh":"葡萄园","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"volcano","name_en":"volcano","name_zh":"火山","category_key":"natural","category_en":"Natural","category_zh":"自然环境"}
+{"source":"scene","raw_name":"volleyball_court_outdoor","name_en":"volleyball_court_outdoor","name_zh":"室外排球场","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"waiting_room","name_en":"waiting_room","name_zh":"等候室","category_key":"indoor_public","category_en":"Indoor Public","category_zh":"室内公共场所"}
+{"source":"scene","raw_name":"water_park","name_en":"water_park","name_zh":"水上乐园","category_key":"sports_entertainment","category_en":"Sports / Entertainment","category_zh":"体育与娱乐"}
+{"source":"scene","raw_name":"water_tower","name_en":"water_tower","name_zh":"水塔","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"waterfall","name_en":"waterfall","name_zh":"瀑布","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"watering_hole","name_en":"watering_hole","name_zh":"动物饮水处","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"wave","name_en":"wave","name_zh":"波浪","category_key":"water_coast","category_en":"Water / Coast","category_zh":"水域与海岸"}
+{"source":"scene","raw_name":"wet_bar","name_en":"wet_bar","name_zh":"湿吧","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"wheat_field","name_en":"wheat_field","name_zh":"麦田","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"wind_farm","name_en":"wind_farm","name_zh":"风力发电场","category_key":"industrial","category_en":"Industrial","category_zh":"工业"}
+{"source":"scene","raw_name":"windmill","name_en":"windmill","name_zh":"风车","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"yard","name_en":"yard","name_zh":"院子","category_key":"rural","category_en":"Rural","category_zh":"乡村"}
+{"source":"scene","raw_name":"youth_hostel","name_en":"youth_hostel","name_zh":"青年旅舍","category_key":"commercial","category_en":"Commercial","category_zh":"商业场所"}
+{"source":"scene","raw_name":"zen_garden","name_en":"zen_garden","name_zh":"禅意花园","category_key":"religious_historic","category_en":"Religious / Historic","category_zh":"宗教与历史"}

@@ -1,0 +1,900 @@
+{"source": "ram", "raw_name": "city skyline", "name_en": "city skyline", "name_zh": "城市天际线", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "city square", "name_en": "city square", "name_zh": "城市广场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "city street", "name_en": "city street", "name_zh": "城市街道", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "city view", "name_en": "city view", "name_zh": "城市景观", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "city wall", "name_en": "city wall", "name_zh": "城墙", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "clam", "name_en": "clam", "name_zh": "蛤蜊", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "clarinet", "name_en": "clarinet", "name_zh": "单簧管", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clasp", "name_en": "clasp", "name_zh": "扣子", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "class", "name_en": "class", "name_zh": "班级", "category_key": "general", "category_en": "General", "category_zh": "通用"}
+{"source": "ram", "raw_name": "classic", "name_en": "classic", "name_zh": "经典", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "classroom", "name_en": "classroom", "name_zh": "教室", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "clavicle", "name_en": "clavicle", "name_zh": "锁骨", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "claw", "name_en": "claw", "name_zh": "爪子", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "clay", "name_en": "clay", "name_zh": "黏土", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "clean", "name_en": "clean", "name_zh": "清洁", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "clean room", "name_en": "clean room", "name_zh": "洁净室", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "cleaner", "name_en": "cleaner", "name_zh": "清洁工人", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cleaning product", "name_en": "cleaning product", "name_zh": "清洁用品", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clear", "name_en": "clear", "name_zh": "清晰的", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "cleat", "name_en": "cleat", "name_zh": "栓", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "clementine", "name_en": "clementine", "name_zh": "克莱门氏小柑橘", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "client", "name_en": "client", "name_zh": "客户端", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cliff", "name_en": "cliff", "name_zh": "悬崖", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "climb", "name_en": "climb", "name_zh": "爬", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "climb mountain", "name_en": "climb mountain", "name_zh": "爬山", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "climber", "name_en": "climber", "name_zh": "登山者", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "clinic", "name_en": "clinic", "name_zh": "诊所", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "clip", "name_en": "clip", "name_zh": "夹子", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clip art", "name_en": "clip art", "name_zh": "剪贴画", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "clipboard", "name_en": "clipboard", "name_zh": "剪贴板", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clipper", "name_en": "clipper", "name_zh": "快速帆船", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "clivia", "name_en": "clivia", "name_zh": "君子兰", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "cloak", "name_en": "cloak", "name_zh": "斗篷", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "clock", "name_en": "clock", "name_zh": "时钟", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clogs", "name_en": "clogs", "name_zh": "木底鞋", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "close-up", "name_en": "close-up", "name_zh": "特写", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "closet", "name_en": "closet", "name_zh": "壁橱", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "cloth", "name_en": "cloth", "name_zh": "布", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clothe", "name_en": "clothe", "name_zh": "穿衣", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "clothesline", "name_en": "clothesline", "name_zh": "晒衣绳", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clothespin", "name_en": "clothespin", "name_zh": "晒衣夹", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clothing", "name_en": "clothing", "name_zh": "衣服", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "clothing store", "name_en": "clothing store", "name_zh": "服装店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "cloud", "name_en": "cloud", "name_zh": "云", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "cloud forest", "name_en": "cloud forest", "name_zh": "云雾森林", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "cloudy", "name_en": "cloudy", "name_zh": "多云", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "clover", "name_en": "clover", "name_zh": "三叶草", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "clown fish", "name_en": "clown fish", "name_zh": "小丑鱼", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "club", "name_en": "club", "name_zh": "俱乐部", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "clutch", "name_en": "clutch", "name_zh": "离合器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "clutch bag", "name_en": "clutch bag", "name_zh": "手拿包", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "coach", "name_en": "coach", "name_zh": "长途客车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "coal", "name_en": "coal", "name_zh": "煤炭", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "coast", "name_en": "coast", "name_zh": "海岸", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "coaster", "name_en": "coaster", "name_zh": "过山车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "coat", "name_en": "coat", "name_zh": "外套", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "coatrack", "name_en": "coatrack", "name_zh": "衣帽架", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cob", "name_en": "cob", "name_zh": "玉米", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "cock", "name_en": "cock", "name_zh": "公鸡", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "cockatoo", "name_en": "cockatoo", "name_zh": "凤头鹦鹉", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "cocker", "name_en": "cocker", "name_zh": "可卡犬", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "cockpit", "name_en": "cockpit", "name_zh": "驾驶", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "cocktail", "name_en": "cocktail", "name_zh": "鸡尾酒", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "cocktail dress", "name_en": "cocktail dress", "name_zh": "小礼服", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "cocktail shaker", "name_en": "cocktail shaker", "name_zh": "鸡尾酒调制器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cocktail table", "name_en": "cocktail table", "name_zh": "鸡尾酒桌", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cocoa", "name_en": "cocoa", "name_zh": "可可", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "coconut", "name_en": "coconut", "name_zh": "椰子", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "coconut tree", "name_en": "coconut tree", "name_zh": "椰子树", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "coffee", "name_en": "coffee", "name_zh": "咖啡", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "coffee bean", "name_en": "coffee bean", "name_zh": "咖啡豆", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "coffee cup", "name_en": "coffee cup", "name_zh": "咖啡杯", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "coffee machine", "name_en": "coffee machine", "name_zh": "咖啡机", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "coffee shop", "name_en": "coffee shop", "name_zh": "咖啡店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "coffeepot", "name_en": "coffeepot", "name_zh": "咖啡壶", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "coffin", "name_en": "coffin", "name_zh": "棺材", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cognac", "name_en": "cognac", "name_zh": "法国白兰地", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "coin", "name_en": "coin", "name_zh": "硬币", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "coke", "name_en": "coke", "name_zh": "可口可乐", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "colander", "name_en": "colander", "name_zh": "滤器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cold", "name_en": "cold", "name_zh": "冷的", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "collaboration", "name_en": "collaboration", "name_zh": "合作", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "collage", "name_en": "collage", "name_zh": "拼贴画", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "collect", "name_en": "collect", "name_zh": "收集", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "collection", "name_en": "collection", "name_zh": "收藏品", "category_key": "general", "category_en": "General", "category_zh": "通用"}
+{"source": "ram", "raw_name": "college student", "name_en": "college student", "name_zh": "大学生", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "color", "name_en": "color", "name_zh": "颜色", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "coloring book", "name_en": "coloring book", "name_zh": "涂色书", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "coloring material", "name_en": "coloring material", "name_zh": "染色材料", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "comb", "name_en": "comb", "name_zh": "梳子", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "combination lock", "name_en": "combination lock", "name_zh": "密码锁", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "comedy", "name_en": "comedy", "name_zh": "喜剧", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "comedy film", "name_en": "comedy film", "name_zh": "喜剧电影", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "comet", "name_en": "comet", "name_zh": "彗星", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "comfort", "name_en": "comfort", "name_zh": "舒服", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "comfort food", "name_en": "comfort food", "name_zh": "安慰食物", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "comic", "name_en": "comic", "name_zh": "喜剧演员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "comic book", "name_en": "comic book", "name_zh": "漫画书", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "comic book character", "name_en": "comic book character", "name_zh": "漫画人物", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "comic strip", "name_en": "comic strip", "name_zh": "连环画", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "commander", "name_en": "commander", "name_zh": "指挥官", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "commentator", "name_en": "commentator", "name_zh": "评论员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "community", "name_en": "community", "name_zh": "社区", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "commuter", "name_en": "commuter", "name_zh": "通勤", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "company", "name_en": "company", "name_zh": "公司", "category_key": "general", "category_en": "General", "category_zh": "通用"}
+{"source": "ram", "raw_name": "compass", "name_en": "compass", "name_zh": "指南针", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "compete", "name_en": "compete", "name_zh": "比赛", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "competitor", "name_en": "competitor", "name_zh": "竞争者", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "composer", "name_en": "composer", "name_zh": "作曲家", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "composition", "name_en": "composition", "name_zh": "作文", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "compost", "name_en": "compost", "name_zh": "堆肥", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "computer", "name_en": "computer", "name_zh": "电脑", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "computer box", "name_en": "computer box", "name_zh": "电脑机箱", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "computer chair", "name_en": "computer chair", "name_zh": "电脑椅", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "computer desk", "name_en": "computer desk", "name_zh": "电脑桌", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "computer monitor", "name_en": "computer monitor", "name_zh": "计算机显示器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "computer room", "name_en": "computer room", "name_zh": "计算机房", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "computer screen", "name_en": "computer screen", "name_zh": "电脑屏幕", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "computer tower", "name_en": "computer tower", "name_zh": "机箱", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "concept car", "name_en": "concept car", "name_zh": "概念车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "concert", "name_en": "concert", "name_zh": "音乐会", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "concert hall", "name_en": "concert hall", "name_zh": "音乐厅", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "conch", "name_en": "conch", "name_zh": "贝壳", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "concrete", "name_en": "concrete", "name_zh": "混凝土", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "condiment", "name_en": "condiment", "name_zh": "调味品", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "condom", "name_en": "condom", "name_zh": "避孕套", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "condominium", "name_en": "condominium", "name_zh": "独立产权的公寓", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "conductor", "name_en": "conductor", "name_zh": "指挥", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cone", "name_en": "cone", "name_zh": "锥形物", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "conference center", "name_en": "conference center", "name_zh": "会议中心", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "conference hall", "name_en": "conference hall", "name_zh": "会议厅", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "confetti", "name_en": "confetti", "name_zh": "五彩纸屑", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "conflict", "name_en": "conflict", "name_zh": "冲突", "category_key": "general", "category_en": "General", "category_zh": "通用"}
+{"source": "ram", "raw_name": "confluence", "name_en": "confluence", "name_zh": "合流", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "connect", "name_en": "connect", "name_zh": "连接", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "connector", "name_en": "connector", "name_zh": "连接器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "conservatory", "name_en": "conservatory", "name_zh": "温室", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "constellation", "name_en": "constellation", "name_zh": "星座", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "construction site", "name_en": "construction site", "name_zh": "建筑工地", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "construction worker", "name_en": "construction worker", "name_zh": "建筑工人", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "contain", "name_en": "contain", "name_zh": "包含", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "container", "name_en": "container", "name_zh": "容器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "container ship", "name_en": "container ship", "name_zh": "集装箱船", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "contest", "name_en": "contest", "name_zh": "比赛", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "continent", "name_en": "continent", "name_zh": "大陆", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "contract", "name_en": "contract", "name_zh": "合同", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "control", "name_en": "control", "name_zh": "控制", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "control tower", "name_en": "control tower", "name_zh": "控制塔", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "convenience store", "name_en": "convenience store", "name_zh": "便利店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "convention", "name_en": "convention", "name_zh": "集会", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "conversation", "name_en": "conversation", "name_zh": "交谈", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "converter", "name_en": "converter", "name_zh": "转换器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "convertible", "name_en": "convertible", "name_zh": "可转换的", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "cook", "name_en": "cook", "name_zh": "厨师/烹饪", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "cooker", "name_en": "cooker", "name_zh": "炊具", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cooking", "name_en": "cooking", "name_zh": "烹饪", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "cooking spray", "name_en": "cooking spray", "name_zh": "烹饪喷雾剂", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "cool", "name_en": "cool", "name_zh": "凉的", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "cooler", "name_en": "cooler", "name_zh": "冷却器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "copper", "name_en": "copper", "name_zh": "铜", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "copy", "name_en": "copy", "name_zh": "一本/一册", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "coral", "name_en": "coral", "name_zh": "珊瑚", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "coral reef", "name_en": "coral reef", "name_zh": "珊瑚礁", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "corded phone", "name_en": "corded phone", "name_zh": "有线电话", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "corgi", "name_en": "corgi", "name_zh": "威尔士矮脚狗", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "cork", "name_en": "cork", "name_zh": "瓶塞", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "corkboard", "name_en": "corkboard", "name_zh": "软木板", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cormorant", "name_en": "cormorant", "name_zh": "鸬鹚", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "corn", "name_en": "corn", "name_zh": "玉米", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "corn field", "name_en": "corn field", "name_zh": "玉米田", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "cornbread", "name_en": "cornbread", "name_zh": "玉米面包", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "corner", "name_en": "corner", "name_zh": "角落", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "cornice", "name_en": "cornice", "name_zh": "飞檐", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "cornmeal", "name_en": "cornmeal", "name_zh": "燕麦片", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "corral", "name_en": "corral", "name_zh": "围栏", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "corridor", "name_en": "corridor", "name_zh": "走廊", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "corset", "name_en": "corset", "name_zh": "紧身衣", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "cosmetic", "name_en": "cosmetic", "name_zh": "化妆品", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "cosmetics brush", "name_en": "cosmetics brush", "name_zh": "化妆刷", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cosmetics mirror", "name_en": "cosmetics mirror", "name_zh": "化妆镜", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cosplay", "name_en": "cosplay", "name_zh": "角色扮演", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "costume", "name_en": "costume", "name_zh": "服装", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "costumer film designer", "name_en": "costumer film designer", "name_zh": "服装电影设计师", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cottage", "name_en": "cottage", "name_zh": "小屋", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "cotton", "name_en": "cotton", "name_zh": "棉花", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "cotton candy", "name_en": "cotton candy", "name_zh": "棉花糖", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "couch", "name_en": "couch", "name_zh": "沙发", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "countdown", "name_en": "countdown", "name_zh": "倒计时", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "counter", "name_en": "counter", "name_zh": "柜台", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "counter top", "name_en": "counter top", "name_zh": "台面", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "country artist", "name_en": "country artist", "name_zh": "最佳乡村歌手", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "country house", "name_en": "country house", "name_zh": "乡村别墅", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "country lane", "name_en": "country lane", "name_zh": "乡村公路", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "country pop artist", "name_en": "country pop artist", "name_zh": "乡村流行歌手", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "countryside", "name_en": "countryside", "name_zh": "农村", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "coupe", "name_en": "coupe", "name_zh": "双门小轿车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "couple", "name_en": "couple", "name_zh": "夫妇/两人/几个", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "couple photo", "name_en": "couple photo", "name_zh": "情侣写真", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "courgette", "name_en": "courgette", "name_zh": "小胡瓜", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "course", "name_en": "course", "name_zh": "课程", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "court", "name_en": "court", "name_zh": "球场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "courthouse", "name_en": "courthouse", "name_zh": "法院", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "courtyard", "name_en": "courtyard", "name_zh": "院子", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "cousin", "name_en": "cousin", "name_zh": "堂兄弟", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "coverall", "name_en": "coverall", "name_zh": "工作服", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "cow", "name_en": "cow", "name_zh": "奶牛", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "cowbell", "name_en": "cowbell", "name_zh": "母牛的颈铃", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cowboy", "name_en": "cowboy", "name_zh": "牛仔", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cowboy boot", "name_en": "cowboy boot", "name_zh": "牛仔靴", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "cowboy hat", "name_en": "cowboy hat", "name_zh": "牛仔帽", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "coyote", "name_en": "coyote", "name_zh": "郊狼", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "crab", "name_en": "crab", "name_zh": "螃蟹", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "crabmeat", "name_en": "crabmeat", "name_zh": "蟹肉", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "crack", "name_en": "crack", "name_zh": "裂纹", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cradle", "name_en": "cradle", "name_zh": "摇篮", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "craft", "name_en": "craft", "name_zh": "工艺", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "craftsman", "name_en": "craftsman", "name_zh": "工匠", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cranberry", "name_en": "cranberry", "name_zh": "蔓越莓", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "crane", "name_en": "crane", "name_zh": "起重机", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "crape", "name_en": "crape", "name_zh": "黑纱", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "crapper", "name_en": "crapper", "name_zh": "厕所", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "crash", "name_en": "crash", "name_zh": "碰撞", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "crate", "name_en": "crate", "name_zh": "板条箱", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "crater lake", "name_en": "crater lake", "name_zh": "火山口湖", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "crayon", "name_en": "crayon", "name_zh": "蜡笔", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cream", "name_en": "cream", "name_zh": "奶油", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "cream cheese", "name_en": "cream cheese", "name_zh": "奶油乳酪", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "cream pitcher", "name_en": "cream pitcher", "name_zh": "奶油罐", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "create", "name_en": "create", "name_zh": "创建", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "creature", "name_en": "creature", "name_zh": "生物", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "credit card", "name_en": "credit card", "name_zh": "信用卡", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "creek", "name_en": "creek", "name_zh": "小溪", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "crescent", "name_en": "crescent", "name_zh": "新月形", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "crest", "name_en": "crest", "name_zh": "山顶", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "crew", "name_en": "crew", "name_zh": "全体船员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cricket", "name_en": "cricket", "name_zh": "蟋蟀", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "cricket ball", "name_en": "cricket ball", "name_zh": "板球用球", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cricket team", "name_en": "cricket team", "name_zh": "板球队", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cricketer", "name_en": "cricketer", "name_zh": "板球队员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "crochet", "name_en": "crochet", "name_zh": "钩边", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "crock pot", "name_en": "crock pot", "name_zh": "克罗克电锅", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "crocodile", "name_en": "crocodile", "name_zh": "鳄鱼", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "croissant", "name_en": "croissant", "name_zh": "新月形面包", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "crop", "name_en": "crop", "name_zh": "庄稼", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "crop top", "name_en": "crop top", "name_zh": "露脐上衣", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "cross", "name_en": "cross", "name_zh": "交叉", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "crossbar", "name_en": "crossbar", "name_zh": "横木", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "crossroad", "name_en": "crossroad", "name_zh": "十字路口", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "crosstalk", "name_en": "crosstalk", "name_zh": "相声", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "crosswalk", "name_en": "crosswalk", "name_zh": "人行横道", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "crouton", "name_en": "crouton", "name_zh": "油煎面包块", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "crow", "name_en": "crow", "name_zh": "乌鸦", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "crowbar", "name_en": "crowbar", "name_zh": "撬棍", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "crowd", "name_en": "crowd", "name_zh": "人群", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "crowded", "name_en": "crowded", "name_zh": "拥挤的", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "crown", "name_en": "crown", "name_zh": "皇冠", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "crt screen", "name_en": "crt screen", "name_zh": "阴极射线管屏幕", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "crucifix", "name_en": "crucifix", "name_zh": "耶稣受难像", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cruise", "name_en": "cruise", "name_zh": "巡游", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "cruise ship", "name_en": "cruise ship", "name_zh": "游轮", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "cruiser", "name_en": "cruiser", "name_zh": "巡洋艇", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "crumb", "name_en": "crumb", "name_zh": "面包屑", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "crush", "name_en": "crush", "name_zh": "压坏", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "crutch", "name_en": "crutch", "name_zh": "拐杖", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "crystal", "name_en": "crystal", "name_zh": "水晶", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cub", "name_en": "cub", "name_zh": "幼兽", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "cube", "name_en": "cube", "name_zh": "立方体", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cucumber", "name_en": "cucumber", "name_zh": "黄瓜", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "cue", "name_en": "cue", "name_zh": "球杆", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cuff", "name_en": "cuff", "name_zh": "袖口", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "cufflink", "name_en": "cufflink", "name_zh": "袖扣", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "cuisine", "name_en": "cuisine", "name_zh": "烹饪", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "cup", "name_en": "cup", "name_zh": "杯子", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cupcake", "name_en": "cupcake", "name_zh": "纸杯蛋糕", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "cupid", "name_en": "cupid", "name_zh": "丘比特", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "curb", "name_en": "curb", "name_zh": "马路牙子", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "curl", "name_en": "curl", "name_zh": "旋度", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "currant", "name_en": "currant", "name_zh": "无籽葡萄干", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "currency", "name_en": "currency", "name_zh": "货币", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "curry", "name_en": "curry", "name_zh": "咖喱", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "curtain", "name_en": "curtain", "name_zh": "窗帘", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "curve", "name_en": "curve", "name_zh": "曲线", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "customer", "name_en": "customer", "name_zh": "顾客", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "cut", "name_en": "cut", "name_zh": "切", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "cutlery", "name_en": "cutlery", "name_zh": "餐具", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cutting board", "name_en": "cutting board", "name_zh": "砧板", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cycle", "name_en": "cycle", "name_zh": "自行车", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "cycling", "name_en": "cycling", "name_zh": "骑自行车", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "cyclone", "name_en": "cyclone", "name_zh": "龙卷风", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "cylinder", "name_en": "cylinder", "name_zh": "汽缸", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cymbal", "name_en": "cymbal", "name_zh": "铙钹", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "cypress", "name_en": "cypress", "name_zh": "柏树", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "cypress tree", "name_en": "cypress tree", "name_zh": "柏树", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "dachshund", "name_en": "dachshund", "name_zh": "达克斯猎狗", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "daffodil", "name_en": "daffodil", "name_zh": "水仙花", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "dagger", "name_en": "dagger", "name_zh": "匕首", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dahlia", "name_en": "dahlia", "name_zh": "大丽花", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "daikon", "name_en": "daikon", "name_zh": "萝卜", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "dairy", "name_en": "dairy", "name_zh": "乳制品", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "daisy", "name_en": "daisy", "name_zh": "雏菊", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "dalmatian", "name_en": "dalmatian", "name_zh": "斑点狗", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "dam", "name_en": "dam", "name_zh": "大坝", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "damage", "name_en": "damage", "name_zh": "损害", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "damp", "name_en": "damp", "name_zh": "潮湿的", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "dance", "name_en": "dance", "name_zh": "跳舞", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "dance floor", "name_en": "dance floor", "name_zh": "舞池", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "dance room", "name_en": "dance room", "name_zh": "舞蹈室", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "dancer", "name_en": "dancer", "name_zh": "舞者", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "dandelion", "name_en": "dandelion", "name_zh": "蒲公英", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "dark", "name_en": "dark", "name_zh": "黑暗", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "darkness", "name_en": "darkness", "name_zh": "黑暗", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "dart", "name_en": "dart", "name_zh": "飞镖", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "dartboard", "name_en": "dartboard", "name_zh": "圆靶", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "dashboard", "name_en": "dashboard", "name_zh": "指示板", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "date", "name_en": "date", "name_zh": "日期", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "daughter", "name_en": "daughter", "name_zh": "女儿", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "dawn", "name_en": "dawn", "name_zh": "黎明", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "day bed", "name_en": "day bed", "name_zh": "天床上", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "daybed", "name_en": "daybed", "name_zh": "躺椅", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "daylight", "name_en": "daylight", "name_zh": "日光", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "deadbolt", "name_en": "deadbolt", "name_zh": "门栓", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "death", "name_en": "death", "name_zh": "死亡", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "debate", "name_en": "debate", "name_zh": "辩论", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "debris", "name_en": "debris", "name_zh": "碎片", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "decanter", "name_en": "decanter", "name_zh": "玻璃水瓶", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "deck", "name_en": "deck", "name_zh": "甲板", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "decker bus", "name_en": "decker bus", "name_zh": "双层巴士", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "decor", "name_en": "decor", "name_zh": "装饰", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "decorate", "name_en": "decorate", "name_zh": "装修/装饰", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "decorative picture", "name_en": "decorative picture", "name_zh": "装饰画", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "deer", "name_en": "deer", "name_zh": "鹿", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "defender", "name_en": "defender", "name_zh": "后卫", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "deity", "name_en": "deity", "name_zh": "神", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "delicatessen", "name_en": "delicatessen", "name_zh": "熟食", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "deliver", "name_en": "deliver", "name_zh": "投递", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "demolition", "name_en": "demolition", "name_zh": "拆迁", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "demonstration", "name_en": "demonstration", "name_zh": "演示", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "den", "name_en": "den", "name_zh": "兽窝/休闲室", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "denim jacket", "name_en": "denim jacket", "name_zh": "牛仔夹克", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "dentist", "name_en": "dentist", "name_zh": "牙医", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "department store", "name_en": "department store", "name_zh": "百货商店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "depression", "name_en": "depression", "name_zh": "抑郁症", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "derby", "name_en": "derby", "name_zh": "德比", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "dermopathy", "name_en": "dermopathy", "name_zh": "皮肤病", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "desert", "name_en": "desert", "name_zh": "沙漠", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "desert road", "name_en": "desert road", "name_zh": "沙漠公路", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "design", "name_en": "design", "name_zh": "设计", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "designer", "name_en": "designer", "name_zh": "设计师", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "desktop", "name_en": "desktop", "name_zh": "桌面", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "desktop computer", "name_en": "desktop computer", "name_zh": "台式电脑", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dessert", "name_en": "dessert", "name_zh": "甜点", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "destruction", "name_en": "destruction", "name_zh": "破坏", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "detective", "name_en": "detective", "name_zh": "侦探", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "detergent", "name_en": "detergent", "name_zh": "洗涤剂", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dew", "name_en": "dew", "name_zh": "露水", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "dial", "name_en": "dial", "name_zh": "仪表盘", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "diamond", "name_en": "diamond", "name_zh": "钻石", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "diaper", "name_en": "diaper", "name_zh": "尿布", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "diaper bag", "name_en": "diaper bag", "name_zh": "尿布包", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "die", "name_en": "die", "name_zh": "死", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "diet", "name_en": "diet", "name_zh": "饮食", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "digital clock", "name_en": "digital clock", "name_zh": "数字时钟", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dill", "name_en": "dill", "name_zh": "莳萝", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "dining room", "name_en": "dining room", "name_zh": "餐厅", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "dinner", "name_en": "dinner", "name_zh": "晚餐", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "dinner party", "name_en": "dinner party", "name_zh": "晚宴", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "dinning table", "name_en": "dinning table", "name_zh": "餐桌", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dinosaur", "name_en": "dinosaur", "name_zh": "恐龙", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "dip", "name_en": "dip", "name_zh": "浸", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "diploma", "name_en": "diploma", "name_zh": "文凭", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "direct", "name_en": "direct", "name_zh": "指引", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "director", "name_en": "director", "name_zh": "导演", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "dirt", "name_en": "dirt", "name_zh": "尘埃", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "dirt bike", "name_en": "dirt bike", "name_zh": "越野摩托车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "dirt field", "name_en": "dirt field", "name_zh": "泥土地", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "dirt road", "name_en": "dirt road", "name_zh": "泥土路", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "dirt track", "name_en": "dirt track", "name_zh": "泥路/土路", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "disaster", "name_en": "disaster", "name_zh": "灾难", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "disciple", "name_en": "disciple", "name_zh": "信徒", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "disco", "name_en": "disco", "name_zh": "迪斯科舞厅", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "disco ball", "name_en": "disco ball", "name_zh": "迪斯科灯秋", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "discotheque", "name_en": "discotheque", "name_zh": "迪斯科舞厅", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "disease", "name_en": "disease", "name_zh": "疾病", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "dish antenna", "name_en": "dish antenna", "name_zh": "碟形天线", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dish washer", "name_en": "dish washer", "name_zh": "洗碗机", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dishes", "name_en": "dishes", "name_zh": "菜肴", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "dishrag", "name_en": "dishrag", "name_zh": "抹布", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dishsoap", "name_en": "dishsoap", "name_zh": "洗碗液", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dispenser", "name_en": "dispenser", "name_zh": "自动售货机", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "display", "name_en": "display", "name_zh": "展示", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "display window", "name_en": "display window", "name_zh": "陈列窗", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dive", "name_en": "dive", "name_zh": "潜水", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "diver", "name_en": "diver", "name_zh": "潜水员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "diving board", "name_en": "diving board", "name_zh": "跳水板", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "dj", "name_en": "dj", "name_zh": "流行音乐播音员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "doberman", "name_en": "doberman", "name_zh": "杜宾犬", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "dock", "name_en": "dock", "name_zh": "码头", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "doctor", "name_en": "doctor", "name_zh": "医生", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "document", "name_en": "document", "name_zh": "文件", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "documentary", "name_en": "documentary", "name_zh": "纪录片", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "dog", "name_en": "dog", "name_zh": "狗", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "dog bed", "name_en": "dog bed", "name_zh": "狗窝", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dog breed", "name_en": "dog breed", "name_zh": "犬种", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "dog collar", "name_en": "dog collar", "name_zh": "狗项圈", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "dog food", "name_en": "dog food", "name_zh": "狗粮", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "dog house", "name_en": "dog house", "name_zh": "狗窝", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "doll", "name_en": "doll", "name_zh": "洋娃娃", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dollar", "name_en": "dollar", "name_zh": "美元", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "dollhouse", "name_en": "dollhouse", "name_zh": "玩偶之家", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "dolly", "name_en": "dolly", "name_zh": "洋娃娃", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dolphin", "name_en": "dolphin", "name_zh": "海豚", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "dome", "name_en": "dome", "name_zh": "穹顶", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "domicile", "name_en": "domicile", "name_zh": "住宅", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "domino", "name_en": "domino", "name_zh": "多米诺骨牌", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "donkey", "name_en": "donkey", "name_zh": "驴", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "donut", "name_en": "donut", "name_zh": "甜甜圈", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "doodle", "name_en": "doodle", "name_zh": "涂鸦", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "door", "name_en": "door", "name_zh": "门", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "door handle", "name_en": "door handle", "name_zh": "门把手", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "doormat", "name_en": "doormat", "name_zh": "受气包", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "doorplate", "name_en": "doorplate", "name_zh": "门牌", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "doorway", "name_en": "doorway", "name_zh": "门口", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "dormitory", "name_en": "dormitory", "name_zh": "宿舍", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "dot", "name_en": "dot", "name_zh": "点", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "dough", "name_en": "dough", "name_zh": "面团", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "downtown", "name_en": "downtown", "name_zh": "市中心", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "dozer", "name_en": "dozer", "name_zh": "推土机", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "drag", "name_en": "drag", "name_zh": "拖", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "dragon", "name_en": "dragon", "name_zh": "龙", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "dragonfly", "name_en": "dragonfly", "name_zh": "蜻蜓", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "drain", "name_en": "drain", "name_zh": "排水沟", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "drama", "name_en": "drama", "name_zh": "剧本", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "drama film", "name_en": "drama film", "name_zh": "戏剧电影", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "draw", "name_en": "draw", "name_zh": "画", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "drawer", "name_en": "drawer", "name_zh": "抽屉里", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "drawing", "name_en": "drawing", "name_zh": "图画/画画", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "drawing pin", "name_en": "drawing pin", "name_zh": "图钉", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dress", "name_en": "dress", "name_zh": "连衣裙/特定场合的服装", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "dress hat", "name_en": "dress hat", "name_zh": "礼帽", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "dress shirt", "name_en": "dress shirt", "name_zh": "正装衬衫", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "dress shoe", "name_en": "dress shoe", "name_zh": "皮鞋", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "dress suit", "name_en": "dress suit", "name_zh": "大礼服", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "dresser", "name_en": "dresser", "name_zh": "梳妆台", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dressing room", "name_en": "dressing room", "name_zh": "更衣室", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "dribble", "name_en": "dribble", "name_zh": "运球", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "drift", "name_en": "drift", "name_zh": "漂移", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "driftwood", "name_en": "driftwood", "name_zh": "浮木", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "drill", "name_en": "drill", "name_zh": "钻", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "drink", "name_en": "drink", "name_zh": "饮品/喝", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "drinking water", "name_en": "drinking water", "name_zh": "饮用水", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "drive", "name_en": "drive", "name_zh": "开车", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "driver", "name_en": "driver", "name_zh": "司机", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "driveway", "name_en": "driveway", "name_zh": "车道", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "drone", "name_en": "drone", "name_zh": "无人机", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "drop", "name_en": "drop", "name_zh": "水滴/下降", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "droplight", "name_en": "droplight", "name_zh": "吊灯", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dropper", "name_en": "dropper", "name_zh": "滴管", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "drought", "name_en": "drought", "name_zh": "干旱", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "drum", "name_en": "drum", "name_zh": "鼓", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "drummer", "name_en": "drummer", "name_zh": "鼓手", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "drumstick", "name_en": "drumstick", "name_zh": "鸡腿", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "dry", "name_en": "dry", "name_zh": "干的", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "duchess", "name_en": "duchess", "name_zh": "公爵夫人", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "duck", "name_en": "duck", "name_zh": "鸭子", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "duckbill", "name_en": "duckbill", "name_zh": "鸭嘴兽", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "duckling", "name_en": "duckling", "name_zh": "小鸭子", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "duct tape", "name_en": "duct tape", "name_zh": "布基胶带", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dude", "name_en": "dude", "name_zh": "伙计", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "duet", "name_en": "duet", "name_zh": "二重唱", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "duffel", "name_en": "duffel", "name_zh": "粗呢", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "dumbbell", "name_en": "dumbbell", "name_zh": "哑铃", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dumpling", "name_en": "dumpling", "name_zh": "饺子", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "dune", "name_en": "dune", "name_zh": "沙丘", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "dunk", "name_en": "dunk", "name_zh": "扣篮", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "durian", "name_en": "durian", "name_zh": "榴莲", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "dusk", "name_en": "dusk", "name_zh": "黄昏", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "dust", "name_en": "dust", "name_zh": "灰尘", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "dustpan", "name_en": "dustpan", "name_zh": "簸箕", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "duvet", "name_en": "duvet", "name_zh": "羽绒被", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "dye", "name_en": "dye", "name_zh": "染料", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "eagle", "name_en": "eagle", "name_zh": "鹰", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "ear", "name_en": "ear", "name_zh": "耳朵", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "earmuff", "name_en": "earmuff", "name_zh": "御寒耳罩", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "earphone", "name_en": "earphone", "name_zh": "耳机", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "earplug", "name_en": "earplug", "name_zh": "耳塞", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "earring", "name_en": "earring", "name_zh": "耳环", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "earth", "name_en": "earth", "name_zh": "地球", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "earthquake", "name_en": "earthquake", "name_zh": "地震", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "easel", "name_en": "easel", "name_zh": "画架", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "easter", "name_en": "easter", "name_zh": "复活节", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "easter bunny", "name_en": "easter bunny", "name_zh": "复活节兔子", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "easter egg", "name_en": "easter egg", "name_zh": "复活节彩蛋", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "eat", "name_en": "eat", "name_zh": "吃", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "eclair", "name_en": "eclair", "name_zh": "泡芙", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "eclipse", "name_en": "eclipse", "name_zh": "日食", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "ecosystem", "name_en": "ecosystem", "name_zh": "生态系统", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "edit", "name_en": "edit", "name_zh": "编辑", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "education", "name_en": "education", "name_zh": "教育", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "educator", "name_en": "educator", "name_zh": "教育家", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "eel", "name_en": "eel", "name_zh": "鳗鱼", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "egg", "name_en": "egg", "name_zh": "蛋", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "egg roll", "name_en": "egg roll", "name_zh": "蛋卷", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "egg tart", "name_en": "egg tart", "name_zh": "蛋挞", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "eggbeater", "name_en": "eggbeater", "name_zh": "打蛋器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "eggplant", "name_en": "eggplant", "name_zh": "茄子", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "egret", "name_en": "egret", "name_zh": "白鹭", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "elastic band", "name_en": "elastic band", "name_zh": "橡皮筋", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "electric chair", "name_en": "electric chair", "name_zh": "电椅", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "electric drill", "name_en": "electric drill", "name_zh": "电钻", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "electric outlet", "name_en": "electric outlet", "name_zh": "电源插头", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "electrician", "name_en": "electrician", "name_zh": "电工", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "electricity", "name_en": "electricity", "name_zh": "电", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "electron", "name_en": "electron", "name_zh": "电子", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "electronic", "name_en": "electronic", "name_zh": "电子器件", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "elephant", "name_en": "elephant", "name_zh": "大象", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "elevation map", "name_en": "elevation map", "name_zh": "高度图", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "elevator", "name_en": "elevator", "name_zh": "电梯", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "elevator car", "name_en": "elevator car", "name_zh": "电梯轿厢", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "elevator door", "name_en": "elevator door", "name_zh": "电梯门", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "elevator lobby", "name_en": "elevator lobby", "name_zh": "电梯大堂", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "elevator shaft", "name_en": "elevator shaft", "name_zh": "电梯井", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "embankment", "name_en": "embankment", "name_zh": "路堤", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "embassy", "name_en": "embassy", "name_zh": "大使馆", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "embellishment", "name_en": "embellishment", "name_zh": "装饰", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "ember", "name_en": "ember", "name_zh": "灰烬", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "emblem", "name_en": "emblem", "name_zh": "会徽", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "embroidery", "name_en": "embroidery", "name_zh": "刺绣", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "emerald", "name_en": "emerald", "name_zh": "翡翠", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "emergency", "name_en": "emergency", "name_zh": "紧急", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "emergency service", "name_en": "emergency service", "name_zh": "紧急服务", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "emergency vehicle", "name_en": "emergency vehicle", "name_zh": "紧急车辆", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "emotion", "name_en": "emotion", "name_zh": "情感", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "enamel", "name_en": "enamel", "name_zh": "搪瓷", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "enclosure", "name_en": "enclosure", "name_zh": "外壳/围墙", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "energy", "name_en": "energy", "name_zh": "能源", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "engagement", "name_en": "engagement", "name_zh": "订婚", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "engagement ring", "name_en": "engagement ring", "name_zh": "订婚戒指", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "engine", "name_en": "engine", "name_zh": "引擎", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "engine room", "name_en": "engine room", "name_zh": "机舱", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "engineer", "name_en": "engineer", "name_zh": "工程师", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "engineering", "name_en": "engineering", "name_zh": "工程", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "english shorthair", "name_en": "english shorthair", "name_zh": "英国短毛猫", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "ensemble", "name_en": "ensemble", "name_zh": "乐团", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "enter", "name_en": "enter", "name_zh": "回车键", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "entertainer", "name_en": "entertainer", "name_zh": "演艺人员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "entertainment", "name_en": "entertainment", "name_zh": "娱乐", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "entertainment center", "name_en": "entertainment center", "name_zh": "娱乐中心", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "entrance", "name_en": "entrance", "name_zh": "入口", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "entrance hall", "name_en": "entrance hall", "name_zh": "入口大厅", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "envelope", "name_en": "envelope", "name_zh": "信封", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "equestrian", "name_en": "equestrian", "name_zh": "马术", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "equipment", "name_en": "equipment", "name_zh": "设备", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "eraser", "name_en": "eraser", "name_zh": "橡皮擦", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "erhu", "name_en": "erhu", "name_zh": "二胡", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "erosion", "name_en": "erosion", "name_zh": "侵蚀", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "escalator", "name_en": "escalator", "name_zh": "自动扶梯", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "escargot", "name_en": "escargot", "name_zh": "食用蜗牛", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "espresso", "name_en": "espresso", "name_zh": "浓缩咖啡", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "estate", "name_en": "estate", "name_zh": "房地产", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "estuary", "name_en": "estuary", "name_zh": "河口", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "eucalyptus tree", "name_en": "eucalyptus tree", "name_zh": "桉树", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "evening", "name_en": "evening", "name_zh": "晚上", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "evening dress", "name_en": "evening dress", "name_zh": "晚礼服", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "evening light", "name_en": "evening light", "name_zh": "夜光", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "evening sky", "name_en": "evening sky", "name_zh": "傍晚天空", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "evening sun", "name_en": "evening sun", "name_zh": "晚上的太阳", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "event", "name_en": "event", "name_zh": "事件", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "evergreen", "name_en": "evergreen", "name_zh": "常绿的", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "ewe", "name_en": "ewe", "name_zh": "母羊", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "excavation", "name_en": "excavation", "name_zh": "挖掘", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "excavator", "name_en": "excavator", "name_zh": "挖掘机", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "exercise", "name_en": "exercise", "name_zh": "运动", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "exhaust hood", "name_en": "exhaust hood", "name_zh": "排气罩", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "exhibition", "name_en": "exhibition", "name_zh": "展览", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "exit", "name_en": "exit", "name_zh": "出口", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "explorer", "name_en": "explorer", "name_zh": "探险者", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "explosion", "name_en": "explosion", "name_zh": "爆炸", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "extension cord", "name_en": "extension cord", "name_zh": "延长线", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "extinguisher", "name_en": "extinguisher", "name_zh": "灭火器", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "extractor", "name_en": "extractor", "name_zh": "排气扇", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "extrude", "name_en": "extrude", "name_zh": "挤压", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "eye", "name_en": "eye", "name_zh": "眼睛", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "eye mask", "name_en": "eye mask", "name_zh": "眼罩", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "eye shadow", "name_en": "eye shadow", "name_zh": "眼影", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "eyebrow", "name_en": "eyebrow", "name_zh": "眉", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "eyeliner", "name_en": "eyeliner", "name_zh": "眼线笔", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fabric", "name_en": "fabric", "name_zh": "布料", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fabric store", "name_en": "fabric store", "name_zh": "纺织品商店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "facade", "name_en": "facade", "name_zh": "外观", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "face", "name_en": "face", "name_zh": "脸", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "face close-up", "name_en": "face close-up", "name_zh": "脸部特写", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "face powder", "name_en": "face powder", "name_zh": "蜜粉", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "face towel", "name_en": "face towel", "name_zh": "毛巾", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "facial tissue holder", "name_en": "facial tissue holder", "name_zh": "面巾纸架", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "facility", "name_en": "facility", "name_zh": "设施", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "factory", "name_en": "factory", "name_zh": "工厂", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "factory workshop", "name_en": "factory workshop", "name_zh": "工厂车间", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fair", "name_en": "fair", "name_zh": "集市", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fairground", "name_en": "fairground", "name_zh": "露天市场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fairy", "name_en": "fairy", "name_zh": "仙女", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "falcon", "name_en": "falcon", "name_zh": "猎鹰", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "fall", "name_en": "fall", "name_zh": "秋天", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "family", "name_en": "family", "name_zh": "家庭", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "family car", "name_en": "family car", "name_zh": "家庭轿车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "family photo", "name_en": "family photo", "name_zh": "全家福", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "family room", "name_en": "family room", "name_zh": "家庭房", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fan", "name_en": "fan", "name_zh": "风扇/扇子", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fang", "name_en": "fang", "name_zh": "尖牙", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "farm", "name_en": "farm", "name_zh": "农场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "farmer", "name_en": "farmer", "name_zh": "农民", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "farmer market", "name_en": "farmer market", "name_zh": "农民市场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "farmhouse", "name_en": "farmhouse", "name_zh": "农舍", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "farmland", "name_en": "farmland", "name_zh": "农田", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fashion", "name_en": "fashion", "name_zh": "时尚", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "fashion accessory", "name_en": "fashion accessory", "name_zh": "时尚配饰", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "fashion designer", "name_en": "fashion designer", "name_zh": "时装设计师", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "fashion girl", "name_en": "fashion girl", "name_zh": "时尚的女孩", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "fashion illustration", "name_en": "fashion illustration", "name_zh": "时装插图", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "fashion look", "name_en": "fashion look", "name_zh": "时装大片", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "fashion model", "name_en": "fashion model", "name_zh": "时装模特", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "fashion show", "name_en": "fashion show", "name_zh": "时装表演", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "fast food", "name_en": "fast food", "name_zh": "快餐", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "fastfood restaurant", "name_en": "fastfood restaurant", "name_zh": "西式快餐", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "father", "name_en": "father", "name_zh": "父亲", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "faucet", "name_en": "faucet", "name_zh": "水龙头", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fault", "name_en": "fault", "name_zh": "故障", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "fauna", "name_en": "fauna", "name_zh": "动物", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "fawn", "name_en": "fawn", "name_zh": "小鹿", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "fax", "name_en": "fax", "name_zh": "传真", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "feast", "name_en": "feast", "name_zh": "宴会", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "feather", "name_en": "feather", "name_zh": "羽毛", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "fedora", "name_en": "fedora", "name_zh": "软呢帽", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "feed", "name_en": "feed", "name_zh": "饲料", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "feedbag", "name_en": "feedbag", "name_zh": "一餐", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "feeding", "name_en": "feeding", "name_zh": "饲养", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "feeding chair", "name_en": "feeding chair", "name_zh": "喂养的椅子", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "feline", "name_en": "feline", "name_zh": "猫科", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "fence", "name_en": "fence", "name_zh": "栅栏", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "fender", "name_en": "fender", "name_zh": "芬达", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fern", "name_en": "fern", "name_zh": "蕨类植物", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "ferret", "name_en": "ferret", "name_zh": "雪貂", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "ferris wheel", "name_en": "ferris wheel", "name_zh": "摩天轮", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "ferry", "name_en": "ferry", "name_zh": "渡船", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "fertilizer", "name_en": "fertilizer", "name_zh": "肥料", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "festival", "name_en": "festival", "name_zh": "节日", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "fiber", "name_en": "fiber", "name_zh": "纤维", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "fiction", "name_en": "fiction", "name_zh": "小说", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "fiction book", "name_en": "fiction book", "name_zh": "小说书", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "field", "name_en": "field", "name_zh": "田野/场地/野外", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "field road", "name_en": "field road", "name_zh": "田间道路", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fig", "name_en": "fig", "name_zh": "无花果", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "fight", "name_en": "fight", "name_zh": "打架", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "fighter jet", "name_en": "fighter jet", "name_zh": "战斗机", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "figure skater", "name_en": "figure skater", "name_zh": "花样滑冰运动员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "figurine", "name_en": "figurine", "name_zh": "小雕像", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "file", "name_en": "file", "name_zh": "文件", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "file cabinet", "name_en": "file cabinet", "name_zh": "文件柜", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "file photo", "name_en": "file photo", "name_zh": "档案照片", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "fill", "name_en": "fill", "name_zh": "填满", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "film camera", "name_en": "film camera", "name_zh": "胶片相机", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "film director", "name_en": "film director", "name_zh": "电影导演", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "film format", "name_en": "film format", "name_zh": "电影格式", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "film premiere", "name_en": "film premiere", "name_zh": "电影首映礼", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "film producer", "name_en": "film producer", "name_zh": "电影制片人", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "filming", "name_en": "filming", "name_zh": "拍摄", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "filter", "name_en": "filter", "name_zh": "过滤器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fin", "name_en": "fin", "name_zh": "鳍", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "finish line", "name_en": "finish line", "name_zh": "终点线", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "fir", "name_en": "fir", "name_zh": "冷杉", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "fir tree", "name_en": "fir tree", "name_zh": "冷杉树", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "fire", "name_en": "fire", "name_zh": "火", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "fire alarm", "name_en": "fire alarm", "name_zh": "火灾报警", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "fire department", "name_en": "fire department", "name_zh": "消防部门", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fire escape", "name_en": "fire escape", "name_zh": "消防通道", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fire hose", "name_en": "fire hose", "name_zh": "消防水带", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "fire pit", "name_en": "fire pit", "name_zh": "火坑", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "fire station", "name_en": "fire station", "name_zh": "消防站", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fire truck", "name_en": "fire truck", "name_zh": "消防车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "firecracker", "name_en": "firecracker", "name_zh": "爆竹", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "fireman", "name_en": "fireman", "name_zh": "消防队员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "fireplace", "name_en": "fireplace", "name_zh": "壁炉", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "firework", "name_en": "firework", "name_zh": "烟花", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "firework display", "name_en": "firework display", "name_zh": "烟花表演", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "first-aid kit", "name_en": "first-aid kit", "name_zh": "急救箱", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fish", "name_en": "fish", "name_zh": "鱼", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "fish boat", "name_en": "fish boat", "name_zh": "鱼船", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "fish market", "name_en": "fish market", "name_zh": "海鲜市场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fish pond", "name_en": "fish pond", "name_zh": "鱼塘", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fishbowl", "name_en": "fishbowl", "name_zh": "鱼缸", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fisherman", "name_en": "fisherman", "name_zh": "渔夫", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "fishing", "name_en": "fishing", "name_zh": "钓鱼", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "fishing boat", "name_en": "fishing boat", "name_zh": "渔船", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "fishing net", "name_en": "fishing net", "name_zh": "渔网", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "fishing pole", "name_en": "fishing pole", "name_zh": "钓鱼", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "fishing village", "name_en": "fishing village", "name_zh": "渔村", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fitness", "name_en": "fitness", "name_zh": "健身", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "fitness course", "name_en": "fitness course", "name_zh": "健身课程", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "five", "name_en": "five", "name_zh": "五个", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "fixture", "name_en": "fixture", "name_zh": "固定装置", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fjord", "name_en": "fjord", "name_zh": "峡湾", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "flag", "name_en": "flag", "name_zh": "国旗", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "flag pole", "name_en": "flag pole", "name_zh": "旗杆", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "flake", "name_en": "flake", "name_zh": "小薄片", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "flame", "name_en": "flame", "name_zh": "火焰", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "flamingo", "name_en": "flamingo", "name_zh": "火烈鸟", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "flannel", "name_en": "flannel", "name_zh": "法兰绒", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "flap", "name_en": "flap", "name_zh": "拍打", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "flare", "name_en": "flare", "name_zh": "耀斑", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "flash", "name_en": "flash", "name_zh": "闪光", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "flasher", "name_en": "flasher", "name_zh": "闪光", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "flask", "name_en": "flask", "name_zh": "烧瓶", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "flat", "name_en": "flat", "name_zh": "平", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "flatfish", "name_en": "flatfish", "name_zh": "比目鱼", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "flavor", "name_en": "flavor", "name_zh": "风味", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "flea", "name_en": "flea", "name_zh": "跳蚤", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "flea market", "name_en": "flea market", "name_zh": "跳蚤市场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fleet", "name_en": "fleet", "name_zh": "舰队", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "flight", "name_en": "flight", "name_zh": "飞行", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "flight attendant", "name_en": "flight attendant", "name_zh": "空中乘务员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "flip", "name_en": "flip", "name_zh": "翻转", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "flip-flop", "name_en": "flip-flop", "name_zh": "触发器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "flipchart", "name_en": "flipchart", "name_zh": "翻转图", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "float", "name_en": "float", "name_zh": "浮动", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "flock", "name_en": "flock", "name_zh": "群", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "flood", "name_en": "flood", "name_zh": "洪水", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "floor", "name_en": "floor", "name_zh": "地板/地面", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "floor fan", "name_en": "floor fan", "name_zh": "落地扇", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "floor mat", "name_en": "floor mat", "name_zh": "脚垫", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "floor plan", "name_en": "floor plan", "name_zh": "楼层平面图", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "floor window", "name_en": "floor window", "name_zh": "落地窗", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "floral arrangement", "name_en": "floral arrangement", "name_zh": "插花艺术", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "florist", "name_en": "florist", "name_zh": "花店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "floss", "name_en": "floss", "name_zh": "牙线", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "flour", "name_en": "flour", "name_zh": "面粉", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "flow", "name_en": "flow", "name_zh": "流动", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "flower", "name_en": "flower", "name_zh": "花", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "flower basket", "name_en": "flower basket", "name_zh": "花篮", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "flower bed", "name_en": "flower bed", "name_zh": "花坛", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "flower box", "name_en": "flower box", "name_zh": "花箱", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "flower field", "name_en": "flower field", "name_zh": "花田", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "flower girl", "name_en": "flower girl", "name_zh": "花童", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "flower market", "name_en": "flower market", "name_zh": "花卉市场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fluid", "name_en": "fluid", "name_zh": "流体", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "flush", "name_en": "flush", "name_zh": "冲洗", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "flute", "name_en": "flute", "name_zh": "长笛", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fly", "name_en": "fly", "name_zh": "飞", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "fly fishing", "name_en": "fly fishing", "name_zh": "飞行钓鱼", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "flyer", "name_en": "flyer", "name_zh": "传单", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "foam", "name_en": "foam", "name_zh": "泡沫", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fog", "name_en": "fog", "name_zh": "雾", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "foggy", "name_en": "foggy", "name_zh": "多雾的", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "foie gra", "name_en": "foie gra", "name_zh": "鹅肝酱", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "foil", "name_en": "foil", "name_zh": "箔纸", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "folder", "name_en": "folder", "name_zh": "文件夹", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "folding chair", "name_en": "folding chair", "name_zh": "折椅", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "folk artist", "name_en": "folk artist", "name_zh": "民间艺术家", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "folk dance", "name_en": "folk dance", "name_zh": "民间舞蹈", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "folk rock artist", "name_en": "folk rock artist", "name_zh": "民间摇滚艺术家", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "fondant", "name_en": "fondant", "name_zh": "方旦糖", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "font", "name_en": "font", "name_zh": "圣洗池", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "food", "name_en": "food", "name_zh": "食物", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "food coloring", "name_en": "food coloring", "name_zh": "食用色素", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "food court", "name_en": "food court", "name_zh": "美食广场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "food processor", "name_en": "food processor", "name_zh": "食品加工机", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "food stand", "name_en": "food stand", "name_zh": "小吃摊", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "food truck", "name_en": "food truck", "name_zh": "快餐车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "foosball", "name_en": "foosball", "name_zh": "桌上足球", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "foot", "name_en": "foot", "name_zh": "脚", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "foot bridge", "name_en": "foot bridge", "name_zh": "人行桥", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "football", "name_en": "football", "name_zh": "足球", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "football coach", "name_en": "football coach", "name_zh": "足球教练", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "football college game", "name_en": "football college game", "name_zh": "大学橄榄球赛", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "football field", "name_en": "football field", "name_zh": "足球场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "football game", "name_en": "football game", "name_zh": "足球比赛", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "football helmet", "name_en": "football helmet", "name_zh": "橄榄球头盔", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "football match", "name_en": "football match", "name_zh": "足球比赛", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "football player", "name_en": "football player", "name_zh": "足球运动员", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "football stadium", "name_en": "football stadium", "name_zh": "足球场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "football team", "name_en": "football team", "name_zh": "足球队", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "footprint", "name_en": "footprint", "name_zh": "脚印", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "footrest", "name_en": "footrest", "name_zh": "脚踏板", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "footstall", "name_en": "footstall", "name_zh": "台座", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "footwear", "name_en": "footwear", "name_zh": "鞋子", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "forbidden city", "name_en": "forbidden city", "name_zh": "故宫", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "ford", "name_en": "ford", "name_zh": "浅滩", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "forehead", "name_en": "forehead", "name_zh": "额头", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "forest", "name_en": "forest", "name_zh": "森林", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "forest fire", "name_en": "forest fire", "name_zh": "森林大火", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "forest floor", "name_en": "forest floor", "name_zh": "森林地面", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "forest path", "name_en": "forest path", "name_zh": "森林小路", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "forest road", "name_en": "forest road", "name_zh": "森林公路", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "forge", "name_en": "forge", "name_zh": "锻造", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "fork", "name_en": "fork", "name_zh": "餐叉", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "forklift", "name_en": "forklift", "name_zh": "叉车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "form", "name_en": "form", "name_zh": "表格", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "formal garden", "name_en": "formal garden", "name_zh": "园林", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "formation", "name_en": "formation", "name_zh": "队列/形成物", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "formula 1", "name_en": "formula 1", "name_zh": "一级方程式", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "fort", "name_en": "fort", "name_zh": "堡垒", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fortification", "name_en": "fortification", "name_zh": "碉堡", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "forward", "name_en": "forward", "name_zh": "追逐", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "fossil", "name_en": "fossil", "name_zh": "化石", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "foundation", "name_en": "foundation", "name_zh": "粉底", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "fountain", "name_en": "fountain", "name_zh": "喷泉", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fountain pen", "name_en": "fountain pen", "name_zh": "钢笔", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fox", "name_en": "fox", "name_zh": "狐狸", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "frame", "name_en": "frame", "name_zh": "框架", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "freckle", "name_en": "freckle", "name_zh": "雀斑", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "freshener", "name_en": "freshener", "name_zh": "化妆水", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "fridge", "name_en": "fridge", "name_zh": "冰箱", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fried chicken", "name_en": "fried chicken", "name_zh": "炸鸡", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "fried egg", "name_en": "fried egg", "name_zh": "煎蛋", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "fried rice", "name_en": "fried rice", "name_zh": "炒饭", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "friendship", "name_en": "friendship", "name_zh": "友谊", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "frisbee", "name_en": "frisbee", "name_zh": "飞盘", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "frog", "name_en": "frog", "name_zh": "青蛙", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "frost", "name_en": "frost", "name_zh": "霜", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "frosting", "name_en": "frosting", "name_zh": "结霜", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "frosty", "name_en": "frosty", "name_zh": "严寒", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "frozen", "name_en": "frozen", "name_zh": "结冰", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "fruit", "name_en": "fruit", "name_zh": "水果", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "fruit cake", "name_en": "fruit cake", "name_zh": "水果蛋糕", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "fruit dish", "name_en": "fruit dish", "name_zh": "水果盘", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fruit market", "name_en": "fruit market", "name_zh": "水果市场", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fruit salad", "name_en": "fruit salad", "name_zh": "水果沙拉", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "fruit stand", "name_en": "fruit stand", "name_zh": "水果摊", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fruit tree", "name_en": "fruit tree", "name_zh": "果树", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "fruits shop", "name_en": "fruits shop", "name_zh": "水果商店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "fry", "name_en": "fry", "name_zh": "油炸食品", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "frying pan", "name_en": "frying pan", "name_zh": "煎锅", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fudge", "name_en": "fudge", "name_zh": "软糖", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "fuel", "name_en": "fuel", "name_zh": "燃料", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "fume hood", "name_en": "fume hood", "name_zh": "吸烟罩", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fun", "name_en": "fun", "name_zh": "有趣的", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "funeral", "name_en": "funeral", "name_zh": "葬礼", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "fungi", "name_en": "fungi", "name_zh": "真菌", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "funnel", "name_en": "funnel", "name_zh": "漏斗", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "fur", "name_en": "fur", "name_zh": "毛皮衣服", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "fur coat", "name_en": "fur coat", "name_zh": "毛皮大衣", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "furniture", "name_en": "furniture", "name_zh": "家具", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "futon", "name_en": "futon", "name_zh": "蒲团", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gadget", "name_en": "gadget", "name_zh": "小工具", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "galaxy", "name_en": "galaxy", "name_zh": "星云/星系", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "gallery", "name_en": "gallery", "name_zh": "美术馆", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "game", "name_en": "game", "name_zh": "游戏", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "game board", "name_en": "game board", "name_zh": "游戏棋盘", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "game controller", "name_en": "game controller", "name_zh": "游戏手柄", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gang", "name_en": "gang", "name_zh": "团伙", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "garage", "name_en": "garage", "name_zh": "车库", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "garage door", "name_en": "garage door", "name_zh": "车库门", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "garage kit", "name_en": "garage kit", "name_zh": "手工模型", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "garbage", "name_en": "garbage", "name_zh": "垃圾", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "garbage truck", "name_en": "garbage truck", "name_zh": "垃圾车", "category_key": "vehicle", "category_en": "Vehicle", "category_zh": "交通工具"}
+{"source": "ram", "raw_name": "garbanzo", "name_en": "garbanzo", "name_zh": "鹰嘴豆", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "garden", "name_en": "garden", "name_zh": "花园", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "garden asparagus", "name_en": "garden asparagus", "name_zh": "花园芦笋", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "garden hose", "name_en": "garden hose", "name_zh": "橡胶软管", "category_key": "outdoor_object", "category_en": "Outdoor Object", "category_zh": "室外物品"}
+{"source": "ram", "raw_name": "garden spider", "name_en": "garden spider", "name_zh": "花园蜘蛛", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "gardener", "name_en": "gardener", "name_zh": "园丁", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "gardening", "name_en": "gardening", "name_zh": "园艺", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "garfield", "name_en": "garfield", "name_zh": "加菲猫", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "gargoyle", "name_en": "gargoyle", "name_zh": "滴水嘴", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "garlic", "name_en": "garlic", "name_zh": "大蒜", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "garment", "name_en": "garment", "name_zh": "衣服", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "gas", "name_en": "gas", "name_zh": "气体", "category_key": "attribute", "category_en": "Attribute", "category_zh": "属性"}
+{"source": "ram", "raw_name": "gas station", "name_en": "gas station", "name_zh": "加油站", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "gas stove", "name_en": "gas stove", "name_zh": "煤气炉", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gasmask", "name_en": "gasmask", "name_zh": "防毒面具", "category_key": "accessory", "category_en": "Accessory", "category_zh": "配饰"}
+{"source": "ram", "raw_name": "gathering", "name_en": "gathering", "name_zh": "聚集", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "gauge", "name_en": "gauge", "name_zh": "测量仪器", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gazebo", "name_en": "gazebo", "name_zh": "露台", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "gear", "name_en": "gear", "name_zh": "齿轮", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gecko", "name_en": "gecko", "name_zh": "壁虎", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "geisha", "name_en": "geisha", "name_zh": "艺妓", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "gel", "name_en": "gel", "name_zh": "凝胶", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "general store", "name_en": "general store", "name_zh": "百货商店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "generator", "name_en": "generator", "name_zh": "发电机", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "geranium", "name_en": "geranium", "name_zh": "天竺葵", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "german shepherd", "name_en": "german shepherd", "name_zh": "德国牧羊犬", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "ghost", "name_en": "ghost", "name_zh": "幽灵", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "gift", "name_en": "gift", "name_zh": "礼物", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gift bag", "name_en": "gift bag", "name_zh": "礼品袋", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gift basket", "name_en": "gift basket", "name_zh": "礼品篮", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gift box", "name_en": "gift box", "name_zh": "礼物盒", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "gift card", "name_en": "gift card", "name_zh": "礼品卡", "category_key": "text_symbol", "category_en": "Text / Symbol", "category_zh": "文字与符号"}
+{"source": "ram", "raw_name": "gift shop", "name_en": "gift shop", "name_zh": "礼品商店", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "gift wrap", "name_en": "gift wrap", "name_zh": "礼物包装", "category_key": "clothing", "category_en": "Clothing", "category_zh": "服饰"}
+{"source": "ram", "raw_name": "gig", "name_en": "gig", "name_zh": "演唱会", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "gin", "name_en": "gin", "name_zh": "杜松子酒", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "ginger", "name_en": "ginger", "name_zh": "姜", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "gingerbread", "name_en": "gingerbread", "name_zh": "姜饼", "category_key": "food", "category_en": "Food", "category_zh": "食物"}
+{"source": "ram", "raw_name": "gingerbread house", "name_en": "gingerbread house", "name_zh": "姜饼屋", "category_key": "building_place", "category_en": "Building / Place", "category_zh": "建筑与地点"}
+{"source": "ram", "raw_name": "ginkgo tree", "name_en": "ginkgo tree", "name_zh": "银杏树", "category_key": "plant", "category_en": "Plant", "category_zh": "植物"}
+{"source": "ram", "raw_name": "giraffe", "name_en": "giraffe", "name_zh": "长颈鹿", "category_key": "animal", "category_en": "Animal", "category_zh": "动物"}
+{"source": "ram", "raw_name": "girl", "name_en": "girl", "name_zh": "女孩", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "give", "name_en": "give", "name_zh": "给", "category_key": "activity", "category_en": "Activity", "category_zh": "活动"}
+{"source": "ram", "raw_name": "glacier", "name_en": "glacier", "name_zh": "冰川", "category_key": "nature", "category_en": "Nature", "category_zh": "自然"}
+{"source": "ram", "raw_name": "gladiator", "name_en": "gladiator", "name_zh": "角斗士", "category_key": "people", "category_en": "People", "category_zh": "人物"}
+{"source": "ram", "raw_name": "glass bead", "name_en": "glass bead", "name_zh": "玻璃珠", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}
+{"source": "ram", "raw_name": "glass bottle", "name_en": "glass bottle", "name_zh": "玻璃瓶", "category_key": "indoor_object", "category_en": "Indoor Object", "category_zh": "室内物品"}

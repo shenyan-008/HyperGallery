@@ -1,0 +1,6 @@
+# PURPOSE: Record the excluded Birder 0.6.0 compatibility experiment for audit only.
+# WHEN: Review why the existing Places365 checkpoint must use a different loader path.
+# MAINTAIN: Preserve the exact failed package pin without treating this file as installable input.
+# DO NOT: Install this file, import Birder 0.6.0, use --no-deps, or replace shared Torch and NumPy.
+# EXCLUDED: Birder 0.6.0 requires Torch >=2.10 and NumPy >=2.2, outside the P100 baseline.
+birder==0.6.0

@@ -1,0 +1,12 @@
+# PURPOSE: Pin shared non-container dependencies for Gallery GPU workloads except Places365.
+# WHEN: Install into an isolated Python 3.11 environment with CUDA Torch 2.5.1 already present.
+# MAINTAIN: Keep NumPy compatible with ONNX Runtime, InsightFace, and GPU FAISS environments.
+# DO NOT: Install or replace Torch, download model weights, or use this as Docker evidence.
+numpy==1.26.4
+onnxruntime-gpu==1.24.4
+insightface==0.7.3
+opencv-python-headless==4.11.0.86
+open-clip-torch==2.32.0
+fairscale==0.4.4
+ram @ git+https://github.com/xinyu1205/recognize-anything.git@7cb804a8609e9f4b1a50b7f31436d2df40bb9481
+transformers==4.57.6

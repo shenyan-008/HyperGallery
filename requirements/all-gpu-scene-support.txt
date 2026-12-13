@@ -1,0 +1,14 @@
+# PURPOSE: Record support packages from the excluded Birder 0.6.0 experiment for audit only.
+# WHEN: Review the two failed Places365 compatibility attempts and avoid repeating them.
+# MAINTAIN: Preserve the attempted pins as historical evidence, not executable requirements.
+# DO NOT: Install this file or use it to force Birder into the Torch 2.5.1 P100 environment.
+# EXCLUDED: Adding these packages did not resolve Birder's incompatible Torch and NumPy baseline.
+onnxscript==0.7.0
+polars==1.31.0
+pyarrow==20.0.0
+pycocotools==2.0.11
+rich==14.0.0
+tensorboard==2.19.0
+torchinfo==1.8.0
+torchmetrics==1.9.0
+webdataset==0.2.111

@@ -1,0 +1,35 @@
+# PURPOSE: Exact live-verified Python dependencies for the universal multi-GPU (1-10 GPUs) + CPU media Worker image.
+# WHEN: Installed inside docker/worker-all-gpu.Dockerfile on top of pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime.
+# MAINTAIN: Pin numpy/opencv/onnx bounds to prevent pip resolver backtracking; install insightface & onnxruntime-gpu explicitly in Dockerfile.
+anyio==4.16.0
+einops==0.8.2
+fairscale==0.4.13
+faiss-cpu==1.16.0
+fastapi==0.165.0
+filetype==1.2.0
+flatbuffers==25.12.19
+ftfy==6.3.1
+httpx==0.29.0
+huggingface_hub==0.36.2
+numpy==1.26.4
+onnx==1.23.2
+open_clip_torch==2.32.0
+opencv-python-headless==4.11.0.86
+pillow==11.3.0
+pillow-avif-plugin==1.6.0
+protobuf>=4.25,<8
+pydantic==2.14.4
+python-dotenv==1.2.4
+python-multipart==0.0.34
+PyYAML==6.0.4
+regex>=2024.5.15
+requests>=2.31
+safetensors==0.8.0
+scikit-image==0.26.0
+scikit-learn==1.6.1
+scipy==1.15.3
+timm==1.0.15
+tokenizers==0.21.4
+tqdm>=4.66
+transformers==4.48.3
+uvicorn[standard]==0.55.0

@@ -1,0 +1,16 @@
+# PURPOSE: Locked Python runtime dependencies for the universal CUDA 12 NVIDIA Worker.
+# WHEN: Build docker/worker-cuda12-universal.Dockerfile for GPU face inference and FAISS clustering.
+# MAINTAIN: Keep NumPy below 2 and CUDA/cuDNN consumers aligned with the PyTorch base image.
+# DO NOT: Install alternate Torch, cuDNN, or prebuilt Faiss packages here.
+fastapi==0.115.14
+uvicorn==0.34.3
+numpy==1.26.4
+scipy==1.16.3
+onnxruntime-gpu==1.24.4
+insightface==0.7.3
+opencv-python-headless==4.11.0.86
+pillow==11.3.0
+stringzilla==4.0.14
+transformers==4.57.6
+timm==1.0.28
+fairscale==0.4.4

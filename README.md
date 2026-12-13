@@ -43,6 +43,13 @@ Or run Docker Compose directly after copying `deploy/docker/.env.example` to `de
 docker compose -f compose.unified.yaml --env-file deploy/docker/.env --profile all-in-one up -d --build
 ```
 
+Pre-built images are published automatically to GitHub Container Registry (GHCR):
+
+```bash
+docker pull ghcr.io/shenyan-008/hypergallery-nas:latest
+docker pull ghcr.io/shenyan-008/hypergallery-worker-gpu:latest
+```
+
 ### 2. Local Python CLI
 
 ```powershell
